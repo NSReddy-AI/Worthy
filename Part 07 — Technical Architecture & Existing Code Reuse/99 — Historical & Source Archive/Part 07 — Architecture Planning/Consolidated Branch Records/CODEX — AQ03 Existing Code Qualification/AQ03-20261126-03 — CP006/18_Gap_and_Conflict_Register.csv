@@ -1,0 +1,7 @@
+﻿ID,Scope,Status,Evidence or next action
+G1,Document authority,Open,"EVD-02 vs EVD-05–07; compare identity, approval and round-trip semantics"
+G2,Grapheme-safe timeline,Open,EVD-04; source uses JS string slicing; runtime qualification deferred
+G3,Brand background policy,Conflict,EVD-10 and EVD-11; confirm owner authority
+G4,Eight expert lenses,Unknown,Recover original authoritative identities; do not infer from route names
+G5,Source coverage,Partial,Complete tree inventories; body coverage limited to enumerated files
+G6,Dependency closure and licenses,Open,All manifest paths inventoried; exact resolved graph and license verification pending

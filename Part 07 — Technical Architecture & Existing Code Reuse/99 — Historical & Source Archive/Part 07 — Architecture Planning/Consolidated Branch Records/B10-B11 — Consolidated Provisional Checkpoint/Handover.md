@@ -1,0 +1,5 @@
+# B10/B11 provisional integration checkpoint
+
+All 160 functions and 162 acceptance proposals applied exactly from verified archives to a new master. 2697 original records retained; 2375 untouched rows. All other worksheet cell values/formulas/caches compared against B09. No approval or dashboard promotion. Original B09 and prior branches remain authoritative for their respective states.
+
+Historical contract evidence includes exact Part04 workflow/invocation definitions, gate definitions, P06 CPI historical candidates and V0.21 typed contracts, and C06 RM46 definitions where existing proposal IDs are present. This is source recovery, not semantic closure. C05 CPI applicability and exact Part01 links, original eight expert identities (G05-01), executable guards, historical CPI equivalence, exact Part07 mapping beyond D68 static audit, owner approval and original agent unpublished decisions remain open. Prior semantic QA is retained; new QA is structural verification plus historical evidence extraction, not independent or runtime tests. C07 and production untouched.

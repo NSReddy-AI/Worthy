@@ -1,0 +1,6 @@
+AIWO-03 milestone checkpoint — partial reconciliation; not final approval.
+1244 unique source keys mapped by group and title; semantic review outstanding.
+27 new UXR contracts; exact historical HRA-01–27 texts unavailable.
+23 slides rendered and montage inspected; historical slides retained including outdated gate and performance proposals. Workbook visual render not performed.
+20 workbook sheets, zero Excel error cells; ZIP CRC checks passed. 36 pre-change manifest hashes matched. Drive file size readback confirmed for register, deck and pre-change ZIP; remote hash and full restore not tested.
+Continuation: recover exact HRA source, crosswalk findings, individually validate classifications and discoverability, reconcile full token/component mapping, inspect individual historical masters and workbook layouts, correct historical gate labeling, complete Master/owner review. Part04 not initiated.

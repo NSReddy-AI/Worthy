@@ -1,0 +1,80 @@
+Function ID,finding,status
+F-C06.01.001,Prior CPI list overbroad; no depth/lighting/matte required for inspection.,Proposed correction; owner review pending
+F-C06.01.002,Separate type detection from general inspection and decoder qualification.,Proposed correction; owner review pending
+F-C06.01.003,"D65 export resolution is a dependency, not authority to resample source.",Proposed correction; owner review pending
+F-C06.01.004,Metadata presence does not establish rights or authorize disclosure.,Proposed correction; owner review pending
+F-C06.01.005,Do not conflate native editability and reconstruction.,Proposed correction; owner review pending
+F-C06.01.006,D50 supports evaluation; no automatic restoration or objective taste score.,Proposed correction; owner review pending
+F-C06.01.007,Do not infer original compression history solely from appearance.,Proposed correction; owner review pending
+F-C06.01.008,Region graph is not a completed matte or reconstructed layer.,Proposed correction; owner review pending
+F-C06.01.009,D57 production consumes analysis; no mandatory virtual camera/depth.,Proposed correction; owner review pending
+F-C06.01.010,D51 is conditional on consent; style analysis is not preference learning.,Proposed correction; owner review pending
+F-C06.01.011,Suitability assessment is not reconstruction or execution authorization.,Proposed correction; owner review pending
+F-C06.01.012,Confidence is not certainty; preserve unknown state.,Proposed correction; owner review pending
+F-C06.01.013,Final UX mapping is bulk candidate; exact command and accessibility remain qualification obligations.,Proposed correction; owner review pending
+F-C06.02.001,OCR recognition is not text reconstruction; C03/C04/C06/C08 not necessary.,Proposed correction; owner review pending
+F-C06.02.002,Region detection is distinct from segmentation/alpha and OCR accuracy.,Proposed correction; owner review pending
+F-C06.02.003,D58 supports later text shaping; WDC Telugu fallback is not proof of OCR coverage.,Proposed correction; owner review pending
+F-C06.02.004,D58 proposed supporting dependency for shaping; source P06 only lists D60.,Proposed correction; owner review pending
+F-C06.02.005,Font identification is not licensing or editable text generation; exact-family inference may be unsupported.,Proposed correction; owner review pending
+F-C06.02.006,Object labels are not independent layers or segmentation masks.,Proposed correction; owner review pending
+F-C06.02.007,Recognition must not promise vectorization; C06.04 owns proposed reconstruction.,Proposed correction; owner review pending
+F-C06.02.008,"Decorative role is inferred, not authorization to remove or reuse.",Proposed correction; owner review pending
+F-C06.02.009,D51 historical link preserved but actual brand match ownership unresolved; WF35 only downstream authorized transform.,Proposed correction; owner review pending
+F-C06.02.010,C04 only when actual segmentation/matting requested; protected masks separate.,Proposed correction; owner review pending
+F-C06.02.011,"Hierarchy is inferred creative interpretation, not owner intent or a quality score.",Proposed correction; owner review pending
+F-C06.02.012,C03 depth not required for 2D relationships; metric depth needs calibrated evidence.,Proposed correction; owner review pending
+F-C06.02.013,Historical broad CPI mapping does not establish calibration; thresholds require qualification.,Proposed correction; owner review pending
+F-C06.02.014,"RM46-10/12 conditional for scoped patch/recovery; CPI-C12 only for consequential project treatment, not ordinary analysis correction.",Proposed correction; owner review pending
+F-C06.03.001,Existing D60 owner retained; D46 perception supports production; depth and lighting not mandatory.,Proposed correction; owner review pending
+F-C06.03.002,Background mask is not a completed background plate.,Proposed correction; owner review pending
+F-C06.03.003,Class recognition alone does not supply instance masks.,Proposed correction; owner review pending
+F-C06.03.004,Text extraction and editable typography reconstruction remain separate.,Proposed correction; owner review pending
+F-C06.03.005,CPI-C03 only if a separate depth task is invoked.,Proposed correction; owner review pending
+F-C06.03.006,Preserve historical D56/D57 support and D53 intelligence candidate; C09 only compositing.,Proposed correction; owner review pending
+F-C06.03.007,D50 candidate retained; thresholds require owner/feasibility review.,Proposed correction; owner review pending
+F-C06.03.008,C10 only if layered scene disocclusion requested.,Proposed correction; owner review pending
+F-C06.03.009,D65 preview dependency retained; unrelated optical/temporal CPI not required.,Proposed correction; owner review pending
+F-C06.03.010,D52 candidate preserved; CPI-C12 mandatory for consequential commit.,Proposed correction; owner review pending
+F-C06.03.011,"Source integrity is an automatic guard, not a separate required UI action.",Proposed correction; owner review pending
+F-C06.03.012,Disclosure is intelligence-led; production supplies actual mask limitations.,Proposed correction; owner review pending
+F-C06.04.001,"Historical D60 candidate is execution dependency; approval inspection is an intelligence gate, not a reconstruction engine.",Proposed correction; owner review pending
+F-C06.04.002,Plan is not a committed project; D53 candidate remains dependency pending contract review.,Proposed correction; owner review pending
+F-C06.04.003,D67 provenance dependency retained; inferred geometry cannot count as recovered.,Proposed correction; owner review pending
+F-C06.04.004,"OCR recognition is upstream; editable typography requires actual text objects, not raster labels.",Proposed correction; owner review pending
+F-C06.04.005,Visual shape detection alone does not establish vector editability.,Proposed correction; owner review pending
+F-C06.04.006,Region extraction does not imply recovered hidden pixels or vectorization.,Proposed correction; owner review pending
+F-C06.04.007,Inference is intelligence; production may consume approved hypothesis only.,Proposed correction; owner review pending
+F-C06.04.008,Historical D57 production layout candidate retained; no metric depth implied by 2D layout.,Proposed correction; owner review pending
+F-C06.04.009,D56 layer model dependency retained; CPI-C03 only if actual depth task exists.,Proposed correction; owner review pending
+F-C06.04.010,Background restoration is synthesis where evidence absent; matte and policy remain separate.,Proposed correction; owner review pending
+F-C06.04.011,"Replacement is newly generated, not recovered; generation not blanket authorization.",Proposed correction; owner review pending
+F-C06.04.012,D57 retained; CPI-C10 only where virtual camera/depth layers are actually requested.,Proposed correction; owner review pending
+F-C06.04.013,D67 evidence dependency retained; recovered status is not synonymous with editable.,Proposed correction; owner review pending
+F-C06.04.014,"Classification must preserve unknown and inferred, not collapse into recovered.",Proposed correction; owner review pending
+F-C06.04.015,Regeneration provenance is permanent; owner approval changes authorization not origin.,Proposed correction; owner review pending
+F-C06.04.016,Quality comparison cannot prove native editability or source reconstruction certainty.,Proposed correction; owner review pending
+F-C06.04.017,Selection-first UX is not implicit authority; stale or broader scope must reauthorize.,Proposed correction; owner review pending
+F-C06.04.018,Recovery and history are independent of successful visual reconstruction; preserve both.,Proposed correction; owner review pending
+F-C06.05.001,D59 executes treatments; assessment belongs to D46.,Proposed correction; owner review pending
+F-C06.05.002,Clarity must not imply lost detail recovery.,Proposed correction; owner review pending
+F-C06.05.003,Noise reduction is not a license to smooth identity.,Proposed correction; owner review pending
+F-C06.05.004,Compression diagnosis does not prove original encoding history.,Proposed correction; owner review pending
+F-C06.05.005,Color correction differs from measured relighting; C06 conditional only.,Proposed correction; owner review pending
+F-C06.05.006,"D65 owns export sizing dependency, not recovery of original pixels.",Proposed correction; owner review pending
+F-C06.05.007,Damage repair differs from filling absent regions.,Proposed correction; owner review pending
+F-C06.05.008,D53 generation support; no historical authenticity claim.,Proposed correction; owner review pending
+F-C06.05.009,Alternatives are not automatic iterative mutation.,Proposed correction; owner review pending
+F-C06.05.010,Preview is not approval; D65 conditional for output fidelity.,Proposed correction; owner review pending
+F-C06.05.011,Preservation is distinct from retention of every derivative.,Proposed correction; owner review pending
+F-C06.06.001,D59 production candidate is downstream; inspiration differs from copying.,Proposed correction; owner review pending
+F-C06.06.002,D57 composition implementation downstream.,Proposed correction; owner review pending
+F-C06.06.003,Extraction not CPI-C07 transformation; brand application conditional.,Proposed correction; owner review pending
+F-C06.06.004,D58 shapes text; D46 infers direction.,Proposed correction; owner review pending
+F-C06.06.005,D53 generates; direction and originality review stay separate.,Proposed correction; owner review pending
+F-C06.06.006,Alternative direction is not auto-refinement.,Proposed correction; owner review pending
+F-C06.06.007,Historical 51/52/54 candidates preserved; exact expert boundary open.,Proposed correction; owner review pending
+F-C06.06.008,Thresholds require qualification; no legal certification.,Proposed correction; owner review pending
+F-C06.06.009,Explanation differs from provenance ledger.,Proposed correction; owner review pending
+F-C06.06.010,Provenance not authorization to reproduce or transfer.,Proposed correction; owner review pending
+F-C06.06.011,G01 direction approval distinct from G02 transformation/G04 final approval.,Proposed correction; owner review pending

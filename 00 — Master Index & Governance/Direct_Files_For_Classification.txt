@@ -1,0 +1,189 @@
+WORTHY — Professional Project Planning Bible/00 — Master Index & Governance/Direct_Files_For_Classification.txt
+WORTHY — Professional Project Planning Bible/00 — Master Index & Governance/Professional_Planning_Structure.txt
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Final_Package.zip
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Milestone_Checkpoint.zip
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Outstanding_Requirements_and_Closure.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Prechange_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Reconciled_UX_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/AIWO03_Reconciled_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/Part03_Consolidated_Master_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/Part03_Unified_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG-001_Permanent_Review_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG-001_Visual_Corrections.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.2.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.3.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.4.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.5.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.6.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/QG_Permanent_Review_Register_V1.7.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-017_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-017_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-018_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-018_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-019_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-019_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-020_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-020_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-021_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-021_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-022_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-022_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-023_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-023_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-024_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-024_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-025_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-025_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-026_Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/UX-026_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 03 — Website & User Experience/Worthy_Master_Design_Constitution.md
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO05_Master_V0.21_Compatibility.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.2.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.3_checkpoint.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.4_checkpoint.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.5_checkpoint.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/AIWO_Part02_Reconciled_v1.6_checkpoint.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Review.md
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Slide_QA.png
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Technical_Master.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Visual_Master.pptx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Part08_Consolidated_Workbook_QA.png
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_Baseline_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.2.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.3.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.4.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.5.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.6.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.7.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.8.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v0.9.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v1.0.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Consolidation_v1.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_C12_Registry_Supplement_v0.12_draft.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_FastTrack_01.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_Integrated_Master.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_Integrated_Master_Acceptance.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_P04_Workflow_Architecture_Master_v0.3.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_P04_Workflow_Architecture_Master_v0.4.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_P04_Workflow_Architecture_Master_v0.6.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_P04_Workflow_Architecture_Master_v0.7.xlsx
+WORTHY — Professional Project Planning Bible/Part 04 — Complete Workflow Architecture/Worthy_Part02_Consolidation_Control_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 05 — AI & Creative Intelligence/README.md
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_Consolidated_Handover_V0.4_PROVISIONAL.zip
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_Consolidated_Visual_Master_V0.4_PROVISIONAL.pptx
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_Historical_Recovery_V0.2.zip
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_Reconciliation_V0.3.zip
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_Source_Register_V0.2.csv
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_V0.4_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_V0.4_Staging.xlsx
+WORTHY — Professional Project Planning Bible/Part 06 — Creative Production Engineering/AIWO06_V0.4_verification.json
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B09_Master.xlsx
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B09_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B09_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B10_C05_PROVISIONAL_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B10_C05_PROVISIONAL_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0601_PARTIAL_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0602_PARTIAL_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0602_PARTIAL_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0603_PARTIAL_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0603_PARTIAL_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0604_PARTIAL_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C0604_PARTIAL_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C06_Recovery.copy.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/AIWO_R03_B11_C06_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/B09_SHA256_manifest.json
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/B09_verification.json
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/R03_C05_C06_all_findings.zip
+WORTHY — Professional Project Planning Bible/Part 07 — Technical Architecture & Existing Code Reuse/R03_reconciliation_candidate.zip
+WORTHY — Professional Project Planning Bible/Part 08 — Brand, Library & Creative Knowledge/README.md
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO-02 Pre-reconciliation recovery checkpoint.xlsx
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO05_Compatibility_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO05_History_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO05_Integrated_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_AQ03_Final_Consolidation.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_AQ03_Final_Consolidation.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP018_Independent_Review.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP018_Independent_Review.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch02.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch02.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch03.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch03.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch04.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch04.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch05.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batch05.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batches06-10_Consolidated.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Batches06-10_Consolidated.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Independent_Supplement.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP019_Independent_Supplement.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Bounded_Closure.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Bounded_Closure.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v2.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v2.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v3.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v3.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v4.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v4.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v5.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Consolidated_v5.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Qualification.copy.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_CP020_Qualification.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_Part02_Final_Recovery_v1.2.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/AIWO_Part02_Recovery.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_Cloud_Recovery_Handover.md
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_Cloud_Recovery_Verification.csv
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_P07_Atlas_Recovery_secondary_v0.3.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_P07_Atlas_Recovery_v0.3.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_P07_Atlas_SHA256_v0.3.json
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/WORTHY_P07_Independent_Resource_Atlas_v0.3.xlsx
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P04_Recovery_Package_v0.6.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P04_Recovery_Package_v0.7.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Chunk01_Preliminary_Visual.png
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Chunk02_Preliminary_Visual.png
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Recovery_v0.7_REBUILT.zip
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Release_Manifest_v0.7_REBUILT.txt
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Technical_Master_v0.7_REBUILT.xlsx
+WORTHY — Professional Project Planning Bible/Part 09 — Security, Rights & Reliability/Worthy_P09_Visual_Master_v0.7_REBUILT.pptx
+WORTHY — Professional Project Planning Bible/Part 10 — Quality Assurance & Validation/README.md
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/01 - Source Inventory and Handover Index.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/07 - Strategic Decisions and Approval Register.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/08 - Existing Review Findings and Unresolved Issues.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/10 - Handover Summary and Limitations.txt
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/AI-Native Intelligent Creative Studio.txt
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Copy of 01 — Master Product Vision Map — V1.0 Strategic Baseline.docx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Copy of 02 — Product Objectives & Principles — V1.0 Strategic Baseline.docx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_09_Use_Case_Inventory_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_10_Relationship_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_11_Dependency_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_12_Priority_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_13_Screen_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_14_Engine_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Acceptance_Criteria_Register_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_C12_Registry_Supplement_v0.12_draft.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_CF01_Security_Inventory_and_Acceptance_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.10.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.11.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.5.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.6.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.7.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.8.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Master_Functionality_Registry_v0.9.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Part01_Visual_Bible.pdf
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Part01_Visual_Bible.pptx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Part02_Consolidation_Control_v0.1.xlsx
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_QA_Protocol_v1.0.txt
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/Worthy_Source_Handover_v0.1.zip
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_detailed_colorful_infographic_no_people_except.png
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_detailed_infographic_poster_in_a_clean_high_con.png
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_high_detail_infographic_in_a_purple_white_modern.png
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_highly_detailed_infographic_poster_flat_vector.png
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_highly_detailed_infographic_poster_landscape_r.png
+WORTHY — Professional Project Planning Bible/Part 11 — Development & Implementation Planning/a_wide_detailed_colorful_infographic_split_into.png
+WORTHY — Professional Project Planning Bible/Part 12 — Project Governance & Documentation/AI-Native Intelligent Creative Studio.txt
+WORTHY — Professional Project Planning Bible/README.md
+WORTHY — Professional Project Planning Bible/inventory_project.py
+WORTHY — Professional Project Planning Bible/project_inventory.txt

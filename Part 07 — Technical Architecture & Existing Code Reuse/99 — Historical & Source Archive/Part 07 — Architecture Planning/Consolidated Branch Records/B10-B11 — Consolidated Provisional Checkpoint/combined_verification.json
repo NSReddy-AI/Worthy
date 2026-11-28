@@ -1,0 +1,24 @@
+{
+  "status": "provisional structural merge; not approved",
+  "source_hashes": [
+    "536e69b945889bd315821eb88e26244ec422764047c49ec74ca4e11527db2bd6",
+    "492317a36047f5d26a08b9ab98a1e74a68bc80a7f6846878266b8d694258203a",
+    "947c252106bb9839f42eabd109a067f8595e95e91c17070421d277e98e905cc3"
+  ],
+  "workbook_sha256": "367bd1422c54a4c38b0002ca2cc94997205103dc5ad1643a632c1c341217ca90",
+  "records": {
+    "Functions": {
+      "total": 1244,
+      "proposal_rows": 160,
+      "untouched_rows": 1084
+    },
+    "Acceptance": {
+      "total": 1453,
+      "proposal_rows": 162,
+      "untouched_rows": 1291
+    }
+  },
+  "original_total": 2697,
+  "all_other_cells_and_formulas_equal": true,
+  "historical_gates": "open; no semantic closure claimed"
+}

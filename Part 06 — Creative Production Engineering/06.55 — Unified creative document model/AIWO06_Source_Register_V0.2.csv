@@ -1,0 +1,18 @@
+Source,Version,Identity,Recovery,Evidence,Authority
+Scope,PRO v1.1,1hUTYudECm3bmlcpQB0LdscMQXpTw5Vve,Local uploaded original,Local SHA256,Primary
+Protocol,UOP v1.1,AIWO-UOP-001,Local uploaded original,Local SHA256,Operating methodology
+Vision,Original,AI-Native Intelligent Creative Studio.txt,Local uploaded original,Local SHA256,Original requirements
+Part01 register,V1.1,1WAaQ-p4rZU4KsmGngOU2IxT0MoIx59Cr,Drive bytes,OOXML CRC and local hash,Strategic handover only
+Part01 visual,V1.1,1U_Z34ralbOFUtEFVQ8CDJ8oZb5TI-OUn,Drive bytes,OOXML CRC and local hash,Strategic handover only
+Part02 registry,V1.6,1uljDdD8TjK6M7hVn7X6W0ueP5e6dSoXV,Embedded P03 archive and Drive text,Historical SHA256 match embedded copy; direct bytes not compared,Provisional
+Part03 final package,Final,1-LPrdbb1QjhMPKuQU7Usmcs1Q-DrZWZz,Drive bytes,6 historical member hashes match,Provisional
+Part03 closure,Final,14175Cc2dFo_24eUe3GH0cNFkKpyak27O,Drive bytes,OOXML CRC and local hash,Open gates
+WDC,1.0,1Qvzy1_zSGswgpdrQtzbBA8k-ne3nKXgl,Drive text,Content inspected; standalone bytes not archived,Approved direction
+Part04 workbook,V0.7,1bQxhBqOmGB01Me7wI0HGDfB4FDM5b76S,Drive bytes and archive,Historical SHA256 and direct/archive equality,HOLD
+Part04 visual,V0.7,1Oj8kNterHfYutXBwk3UiQHnuZzLEuxuF,Drive bytes and archive,Historical SHA256 and direct/archive equality,HOLD
+Part04 report,V0.7,1509Gq4Y-6nT8tZvIv7JTAFKWcA6vd8gn,Drive text and archive bytes,Historical SHA256 match archive,HOLD
+Part04 manifest,V0.7,1IvwC5xzgWEkKO7p63i4-GPDBPQgVOKaC,Drive text and archive bytes,Historical digests inspected,HOLD
+Part04 recovery,V0.7,10um6aMh4pPXfXioD0yH2uWYYmaqaQQsh,Drive bytes,CRC and selected member hashes,HOLD
+Part05 visual,V0.12,file_00000000ff0c81f68d0738a220f11a9b,Library indexed content only,Raw materialization failed,Provisional
+Part05 workbook,V0.12,AIWO05_Master_V0.12_CPI_Consolidated.xlsx,Prior conversation reference only,Original bytes unavailable,Reported provisional
+Part05 recovery,V0.12,AIWO05_CPI_Consolidated_Recovery.zip,Prior conversation reference only,Original bytes unavailable,Reported provisional

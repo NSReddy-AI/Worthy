@@ -1,0 +1,50 @@
+Requirement ID,Capability,Functions represented,Candidate names,Candidate IDs,Qualification,Source
+C01.01,Intent understanding,15,Pydantic AI; MLX-VLM,WT-037; WT-038,Proposed; not tested,Worthy Integrated Master Acceptance
+C01.02,Creative direction,14,Pydantic AI,WT-037,Proposed; not tested,Worthy Integrated Master Acceptance
+C01.03,Expertise,13,Hermes Agent,WT-001,Proposed; not tested,Worthy Integrated Master Acceptance
+C01.04,Evaluation,21,Pydantic AI; MLX-VLM,WT-037; WT-038,Proposed; not tested,Worthy Integrated Master Acceptance
+C01.05,Continuity,12,LangGraph; SQLite,WT-036; WT-031,Proposed; not tested,Worthy Integrated Master Acceptance
+C01.06,Authorized learning,10,Hermes Agent; SQLite,WT-001; WT-031,Proposed; not tested,Worthy Integrated Master Acceptance
+C02.01,Asset generation,8,ComfyUI; Graphite,WT-028; WT-040,Proposed; not tested,Worthy Integrated Master Acceptance
+C02.02,Editable composition,9,OpenPencil,WT-004,Proposed; not tested,Worthy Integrated Master Acceptance
+C02.04,Layout,10,OpenPencil,WT-004,Proposed; not tested,Worthy Integrated Master Acceptance
+C02.05,Design formats,8,OpenPencil,WT-004,Proposed; not tested,Worthy Integrated Master Acceptance
+C02.06,Effects,9,Skia; Graphite,WT-018; WT-040,Proposed; not tested,Worthy Integrated Master Acceptance
+C03,Multi-page content,55,OpenPencil; Penpot,WT-004; WT-015,Proposed; not tested,Worthy Integrated Master Acceptance
+C09,Professional editing,110,OpenPencil; Graphite,WT-004; WT-040,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.001,Multilingual text,1,HarfBuzz,WT-005,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.002,RTL layout,1,ICU; FriBiDi,WT-050; WT-059,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.003,Mixed direction,1,ICU,WT-050,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.004,Script shaping,1,HarfBuzz,WT-005,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.005,Font fallback,1,Skia; Noto Fonts,WT-018; WT-055,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.006,Hierarchy,1,Worthy-owned logic,,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.007,Text fitting,1,SkParagraph,WT-060,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.008,Paragraph flow,1,SkParagraph; ICU,WT-060; WT-050,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.009,Styles,1,OpenPencil; Tiptap,WT-004; WT-048,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.010,Editable text,1,Worthy-owned logic,,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C02.03.011,Missing glyphs and overflow,1,Fontkit; SkParagraph,WT-014; WT-060,Proposed; not tested,Worthy Integrated Master Acceptance
+F-C06.01.009,Analyze reference composition,1,OpenCV; MLX-VLM,WT-029; WT-038,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.01.010,Analyze visual style,1,MLX-VLM,WT-038,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.02.006,Identify visual objects,1,Grounding DINO,WT-084,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.03.003,Segment objects,1,SAM2; SAM3,WT-026; WT-078,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.03.006,Editable masks,1,SAM2; OpenPencil,WT-026; WT-004,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.03.007,Refine masks,1,BiRefNet; OpenCV,WT-079; WT-029,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.04.006,Reconstruct visible regions,1,LaMa; FLUX.2,WT-083; WT-074,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.05.002,Improve clarity,1,Real-ESRGAN,WT-082,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.05.007,Restore damaged regions,1,LaMa; Real-ESRGAN,WT-083; WT-082,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C06.06.005,Original reference-informed concepts,1,FLUX.2; ComfyUI,WT-074; WT-028,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C09.02.010,Regenerate selected region,1,ComfyUI; FLUX.2,WT-028; WT-074,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C09.04.001,Preserve originals,1,OpenPencil; SQLite,WT-004; WT-031,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+F-C09.04.005,Editable crop and mask,1,OpenPencil; SAM2,WT-004; WT-026,Proposed; not tested,https://docs.google.com/spreadsheets/d/1FKRcrx5LD2b2i6w-slnB0OXjgYK8v1YA/edit
+C04.01,Motion direction and planning,12,OpenMontage; cstack,WT-012; WT-009,Proposed; not tested,Worthy Integrated Master Acceptance
+C04.02,Layer animation,12,Motion Canvas; Theatre.js; OpenVideo,WT-088; WT-021; WT-085,Proposed; not tested,Worthy Integrated Master Acceptance
+C04.03,Keyframes and motion paths,12,Motion Canvas; Theatre.js; MLT,WT-088; WT-021; WT-062,Proposed; not tested,Worthy Integrated Master Acceptance
+C04.04,Effects and transitions,10,MLT; FFmpeg; Motion Canvas,WT-062; WT-006; WT-088,Proposed; not tested,Worthy Integrated Master Acceptance
+C04.05,Preview and motion quality,11,OpenVideo; MLT,WT-085; WT-062,Proposed; not tested,Worthy Integrated Master Acceptance
+C04.06,Animated compositions,9,OpenPencil; Motion Canvas; Lottie,WT-004; WT-088; WT-020,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.01,Scripts and storyboards,14,OpenMontage; cstack,WT-012; WT-009,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.02,Scene generation,14,ComfyUI; Wan2.2; LTX-2,WT-028; WT-089; WT-090,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.03,Footage analysis and editing,14,PySceneDetect; MLT; FFmpeg,WT-093; WT-062; WT-006,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.04,Audio and narration,13,FFmpeg; Piper; Indic Parler-TTS; RNNoise,WT-006; WT-072; WT-096; WT-094,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.05,Captions and synchronization,12,whisper.cpp; libass; HarfBuzz,WT-063; WT-057; WT-005,Proposed; not tested,Worthy Integrated Master Acceptance
+C05.06,Multi-scene video production,14,MLT; OpenVideo; OpenTimelineIO; FFmpeg,WT-062; WT-085; WT-022; WT-006,Proposed; not tested,Worthy Integrated Master Acceptance

@@ -1,0 +1,169 @@
+/* Worthy — generated from tokens.json */
+:root, [data-theme="light"] {
+  --ds-page: #f5f5f5; /* Page behind everything. Dark is true black (owner, 19 Nov). */
+  --ds-panel: #ffffff; /* Stage panels and cards. */
+  --ds-raised: #ffffff; /* Raised surfaces above panels. */
+  --ds-menu: #ffffff; /* Solid menus and dropdown lists. */
+  --ds-sunken: #efefef; /* Rows, dropdown buttons, fact cards (inset with line-soft). */
+  --ds-canvas: #e9e9e9; /* Behind the artwork canvas. */
+  --ds-text: #111111; /* Primary text (17:1 light, 18:1 dark). */
+  --ds-text-2: #4d4d4d; /* Secondary text, quiet buttons, menu icons. */
+  --ds-text-3: #666666; /* Captions, labels, notes (5.2:1 on page light; 6.6:1 dark). */
+  --ds-icon: #111111; /* Icons at rest — same as text. */
+  --ds-line: rgba(0,0,0,.18); /* Control boundaries, hover outline on dropdowns. */
+  --ds-line-soft: rgba(0,0,0,.07); /* Inset hairline on rows, quiet buttons, facts. */
+  --ds-fill: #eaeaea; /* Soft fill: quiet buttons, segmented track, badges. */
+  --ds-fill-hover: #e0e0e0; /* Hover of fill; toggle track when off. */
+  --ds-hover: rgba(0,0,0,.05); /* Hover wash on ghost buttons, icon buttons, menu items. */
+  --ds-scrim: rgba(10,10,10,.32); /* Behind dialogs. */
+  --ds-ring: #111111; /* Keyboard focus. */
+  --ds-quiet: #f4f4f5; /* Quiet surface for the brand/AI tokens and panes. */
+  --ds-quiet-line: #d4d4d8; /* Edge of quiet surfaces. */
+  --ds-sel-soft: rgba(10,10,10,.05); /* Faint selected tint. */
+  --ds-sel-tint: rgba(10,10,10,.08); /* Text selection and larger selected blocks. */
+  --ds-sel-line: #0a0a0a; /* Selected outline; toggle track when on. */
+  --ds-sel-ink: #ffffff; /* Ink on the glossy selected surface. */
+  --ds-cta-ink: #ffffff; /* Ink on the primary button (white on black; black on white in dark). */
+  --ds-primary-hover: #2a2a2a; /* Primary hover. */
+  --ds-glass-bg: rgba(255,255,255,.96); /* Panel glass (dark becomes .80 with the default glass finish). */
+  --ds-bar-line: rgba(0,0,0,.07); /* Dividers inside floating bars. */
+  --ds-ok-ink: #1f8a4c; /* Success ink: Saved dot, ✓ checks. Light 4.0:1 on page — below AA for small text. */
+  --ds-warn-ink: #b26a00; /* Warning / optional ink: ! and ○ checks, empty facts. Light 3.9:1 on page — below AA for small text. */
+  --ds-err-ink: #b42318; /* Destructive actions; armed delete fills with it. */
+  --ds-rec: #e5484d; /* Recording indicator (both themes). */
+  --ds-bar-shadow: 0 1px 1px rgba(0,0,0,.04), 0 6px 14px rgba(0,0,0,.06), 0 18px 36px -12px rgba(0,0,0,.12); /* Elevation 1 · bars and chips. */
+  --ds-panel-shadow: 0 1px 1px rgba(0,0,0,.04), 0 12px 40px rgba(0,0,0,.10); /* Elevation 2 · panels and cards. */
+  --ds-pop-shadow: 0 2px 4px rgba(0,0,0,.06), 0 18px 40px -14px rgba(0,0,0,.2); /* Elevation 3 · menus and dialogs. */
+  --ds-art-shadow: 0 2px 6px rgba(0,0,0,.12), 0 18px 40px -16px rgba(0,0,0,.35); /* Under artwork previews. */
+}
+[data-theme="dark"] {
+  --ds-page: #050505;
+  --ds-panel: #0e0e0f;
+  --ds-raised: #151516;
+  --ds-menu: #161617;
+  --ds-sunken: #000000;
+  --ds-canvas: #000000;
+  --ds-text: #f5f5f5;
+  --ds-text-2: #bdbdc2;
+  --ds-text-3: #94949a;
+  --ds-icon: #f5f5f5;
+  --ds-line: rgba(255,255,255,.14);
+  --ds-line-soft: rgba(255,255,255,.07);
+  --ds-fill: rgba(255,255,255,.06);
+  --ds-fill-hover: rgba(255,255,255,.10);
+  --ds-hover: rgba(255,255,255,.07);
+  --ds-scrim: rgba(0,0,0,.72);
+  --ds-ring: #f5f5f5;
+  --ds-quiet: #121214;
+  --ds-quiet-line: #2a2a2e;
+  --ds-sel-soft: rgba(250,250,250,.05);
+  --ds-sel-tint: rgba(250,250,250,.08);
+  --ds-sel-line: #fafafa;
+  --ds-sel-ink: #ffffff;
+  --ds-cta-ink: #0a0a0a;
+  --ds-primary-hover: #e6e6e6;
+  --ds-glass-bg: rgba(16,16,17,.97);
+  --ds-bar-line: rgba(255,255,255,.08);
+  --ds-ok-ink: #3ccb7f;
+  --ds-warn-ink: #f0a43a;
+  --ds-err-ink: #f97066;
+  --ds-bar-shadow: 0 1px 1px rgba(0,0,0,.6), 0 10px 24px rgba(0,0,0,.6);
+  --ds-panel-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 16px 48px rgba(0,0,0,.6);
+  --ds-pop-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 20px 44px -16px rgba(0,0,0,.9);
+}
+:root {
+  --ds-s1: 4px; /* Tight gaps. */
+  --ds-s2: 8px; /* Between controls; button icon gap. */
+  --ds-s3: 12px; /* Menu item padding, row gap. */
+  --ds-s4: 16px; /* Button side padding, row padding. */
+  --ds-s5: 24px; /* Panel side padding; large buttons. */
+  --ds-s6: 32px; /* Section spacing. */
+  --ds-s7: 48px; /* Large spacing. */
+  --ds-s8: 72px; /* Empty-state spacing. */
+  --ds-ctl-sm: 30px; /* Small buttons, tokens. */
+  --ds-ctl: 36px; /* Default control height. */
+  --ds-ctl-lg: 44px; /* Primary actions. */
+  --ds-bar-h: 52px; /* Floating bars. */
+  --ds-panel-side: 380px; /* Right-hand stage panel. */
+  --ds-panel-dock: 360px; /* Docked editor panels (AIWO, Brand). */
+  --ds-r-xs: 8px; /* Smallest corners. */
+  --ds-r-sm: 10px; /* Thumbnails. */
+  --ds-r-ctl: 12px; /* Menu items. */
+  --ds-r-md: 16px; /* Medium blocks. */
+  --ds-r-card: 18px; /* Rows, dropdown buttons, menus, facts. */
+  --ds-r-panel: 22px; /* Stage panels. */
+  --ds-r-bar: 26px; /* Floating bars. */
+  --ds-r-lg: 28px; /* Large surfaces. */
+  --ds-r-pill: 999px; /* Buttons, segmented, toggles, next bar. */
+  --ds-z-fade: 15; /* Fade behind the dock. */
+  --ds-z-flow: 16; /* Next-action bar. */
+  --ds-z-top: 25; /* Top bars. */
+  --ds-z-menu: 30; /* Menus. */
+  --ds-z-dialog: 60; /* Dialogs. */
+  --ds-z-toast: 80; /* Toasts. */
+  --font-base: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Telugu", sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Hanken Grotesk", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --text-title: 400 1.75rem/1.1 var(--font-base); /* --ds-fs-title · page titles (28 at a 16px root). */
+  --text-section: 400 1.25rem/1.3 var(--font-base); /* --ds-fs-section · panel titles (20). */
+  --text-em: 400 1rem/1.5 var(--font-base); /* --ds-fs-em · emphasised body, fact values (16). */
+  --text-body: 400 0.9375rem/1.5 var(--font-base); /* --ds-fs-body · body, menu items, rows (15). */
+  --text-label: 500 0.875rem/1.3 var(--font-base); /* --ds-fs-label · buttons, controls, notes (14). */
+  --text-caption: 400 0.8125rem/1.3 var(--font-base); /* --ds-fs-caption / --ds-fs-floor · captions and badges (13). Nothing smaller — except the 11px “soon” tag and 10px badge initials, which break the floor. */
+}
+.title {
+  font-family: var(--font-base);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+.section {
+  font-family: var(--font-base);
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.em {
+  font-family: var(--font-base);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-base);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-base);
+  font-size: 0.875rem;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-base);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

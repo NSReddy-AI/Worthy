@@ -1,0 +1,26 @@
+Worksheet,Row,ID,Source record,Disposition
+38 Outstanding gates,2,G1,"{""A"": ""G1"", ""B"": ""Full acceptance text"", ""C"": ""Compare each linked criterion and record exact evidence before merging""}",Open or partial as source states; no promotion
+38 Outstanding gates,3,G2,"{""A"": ""G2"", ""B"": ""Legacy and document model"", ""C"": ""Read-only inventory and authority decision before dependent architecture""}",Open or partial as source states; no promotion
+38 Outstanding gates,4,G3,"{""A"": ""G3"", ""B"": ""Planning Bible mapping"", ""C"": ""Recover original index; no guessed Part 05–12 assignments""}",Open or partial as source states; no promotion
+38 Outstanding gates,5,G4,"{""A"": ""G4"", ""B"": ""Guard consistency"", ""C"": ""Executable event predicates and exhaustive bounded-state tests still required""}",Open or partial as source states; no promotion
+38 Outstanding gates,6,G5,"{""A"": ""G5"", ""B"": ""Recipe typing"", ""C"": ""Field-level schemas and per-task branch contracts still required""}",Open or partial as source states; no promotion
+38 Outstanding gates,7,G6,"{""A"": ""G6"", ""B"": ""Visual QA"", ""C"": ""Inspect all slides at full size and measure visual-first target""}",Open or partial as source states; no promotion
+38 Outstanding gates,8,G7,"{""A"": ""G7"", ""B"": ""Product feasibility"", ""C"": ""Benchmark quality thresholds and WDC accessibility before implementation acceptance""}",Open or partial as source states; no promotion
+Integrated gates,2,G05-01,"{""A"": ""G05-01"", ""B"": ""Open"", ""C"": ""Original eight lens names unavailable"", ""D"": ""Recover original transcript or master""}",Open or partial as source states; no promotion
+Integrated gates,3,G05-02,"{""A"": ""G05-02"", ""B"": ""Partial"", ""C"": ""1244 candidate keys; C12 126 vs 86; CF02–10"", ""D"": ""Exact Part02 comparison and semantic review""}",Open or partial as source states; no promotion
+Integrated gates,4,G05-03,"{""A"": ""G05-03"", ""B"": ""Partial"", ""C"": ""WDC and AIWO03 inspected; QG not tested"", ""D"": ""Full visual/accessibility/workflow QA""}",Open or partial as source states; no promotion
+Integrated gates,5,G05-04,"{""A"": ""G05-04"", ""B"": ""Partial"", ""C"": ""WF27–40 recovered; 16 calls/12 outlines reported"", ""D"": ""Retrieve exact call/recipe definitions and bind schemas""}",Open or partial as source states; no promotion
+Integrated gates,6,G05-05,"{""A"": ""G05-05"", ""B"": ""Open"", ""C"": ""Historical Part05 transcripts incomplete"", ""D"": ""Recover original decisions and D41–44 details""}",Open or partial as source states; no promotion
+Integrated gates,7,G05-06,"{""A"": ""G05-06"", ""B"": ""Open"", ""C"": ""Legacy authority unresolved"", ""D"": ""Read-only Worthy/Robot/IDEAFRAME audit""}",Open or partial as source states; no promotion
+Integrated gates,8,G05-07,"{""A"": ""G05-07"", ""B"": ""Open"", ""C"": ""CPI and ABCE tests not executed"", ""D"": ""Artifact/license/hardware and quality experiments""}",Open or partial as source states; no promotion
+Integrated gates,9,G05-08,"{""A"": ""G05-08"", ""B"": ""Open"", ""C"": ""Provisional decisions only"", ""D"": ""Owner integrated determination""}",Open or partial as source states; no promotion
+CPI Approval Gates,2,G05-01,"{""A"": ""G05-01"", ""B"": ""Open"", ""C"": ""Original eight lenses""}",Open or partial as source states; no promotion
+CPI Approval Gates,3,G05-02,"{""A"": ""G05-02"", ""B"": ""Partial"", ""C"": ""Exact Part02 semantic mapping""}",Open or partial as source states; no promotion
+CPI Approval Gates,4,G05-03,"{""A"": ""G05-03"", ""B"": ""Partial"", ""C"": ""WDC/UX full quality gate""}",Open or partial as source states; no promotion
+CPI Approval Gates,5,G05-04,"{""A"": ""G05-04"", ""B"": ""Open"", ""C"": ""Original Part04 recipes and invocations""}",Open or partial as source states; no promotion
+CPI Approval Gates,6,G05-05,"{""A"": ""G05-05"", ""B"": ""Open"", ""C"": ""Historical intelligence audit""}",Open or partial as source states; no promotion
+CPI Approval Gates,7,G05-06,"{""A"": ""G05-06"", ""B"": ""Open"", ""C"": ""Legacy document model authority""}",Open or partial as source states; no promotion
+CPI Approval Gates,8,G05-07,"{""A"": ""G05-07"", ""B"": ""Open"", ""C"": ""Licenses, hardware, ACES/HDR, experiments""}",Open or partial as source states; no promotion
+CPI Approval Gates,9,G05-08,"{""A"": ""G05-08"", ""B"": ""Open"", ""C"": ""Final owner approval""}",Open or partial as source states; no promotion
+CPI Approval Gates,10,QA-01 pass 1,"{""A"": ""QA-01 pass 1"", ""B"": ""Planning review"", ""C"": ""Prevent approval spillover; preserve prior registers and exact CPI IDs; shared interfaces explicitly mapped""}",Open or partial as source states; no promotion
+CPI Approval Gates,11,QA-01 pass 2,"{""A"": ""QA-01 pass 2"", ""B"": ""Planning review"", ""C"": ""Keep G05-08 open; distinguish local hash verification from cloud and application restore; no test claims""}",Open or partial as source states; no promotion

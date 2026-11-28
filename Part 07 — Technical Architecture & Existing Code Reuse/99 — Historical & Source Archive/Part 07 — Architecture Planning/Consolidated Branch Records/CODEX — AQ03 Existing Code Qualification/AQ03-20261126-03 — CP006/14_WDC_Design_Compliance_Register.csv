@@ -1,0 +1,12 @@
+﻿WDC dimension,Observation,State,Repository,Commit,Path,Lines,Date,Grade
+Typography,Hanken Grotesk and Telugu fallback declarations present,Source-observed only,worthy-ai-studio,a1f56777b128c3f727bc4ce157677a0ed8a26dec,app/src/design-system/tokens.css,25–30,2026-11-26,E3
+Monochrome,Neutral palette tokens observed; screen dominance requires rendered evidence,Source-observed only,worthy-ai-studio,a1f56777b128c3f727bc4ce157677a0ed8a26dec,app/src/design-system/tokens.css,245–250,2026-11-26,E3
+Reduced motion,Preference media query present; flow coverage not qualified,Source-observed only,worthy-ai-studio,a1f56777b128c3f727bc4ce157677a0ed8a26dec,app/src/design-system/tokens.css,195–200,2026-11-26,E3
+Lucide use,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Touch targets,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Three visibility levels,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Stable interaction state,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Keyboard navigation,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Selection-first,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Contextual controls,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0
+Responsive layouts,Assessment remains open,Not yet assessed,,,,,2026-11-26,E0

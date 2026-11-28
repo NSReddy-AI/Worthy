@@ -1,0 +1,5 @@
+﻿Domain,Pinned route,Evidence,Qualification gate
+Robot generation,Direct button → generateDirect → generateRecipeVariations → nativeRecipeProvider → native.chat → aiwo_chat,EVD-49; EVD-77; EVD-78; EVD-79,No consent receipt or cancel signal at native boundary; UI selection and consent semantics remain separately scoped.
+Recipe repair,generateRecipeVariations → recoverRecipeResponse → normalizeRecipeV1 → checkRecipeRepairIntegrity,EVD-79; EVD-80; EVD-81,Bounded per-response repair; retained authority and external retry accounting unresolved.
+Brand approval and reel export,Store.command approval → pinned bindings → export_engine_brand → Store.eligibility,EVD-82; EVD-84; EVD-85,Current rights hashes are rechecked for reel. Reviewer identity and propagation to other destinations remain open.
+Worthy autosave,Session.enqueue → Session.flush → storage.commit → Rust Store::commit,EVD-21; EVD-70; EVD-71; EVD-72,Native branch compare and publish observed. Uncertain result reconciliation and fallback promotion remain open.

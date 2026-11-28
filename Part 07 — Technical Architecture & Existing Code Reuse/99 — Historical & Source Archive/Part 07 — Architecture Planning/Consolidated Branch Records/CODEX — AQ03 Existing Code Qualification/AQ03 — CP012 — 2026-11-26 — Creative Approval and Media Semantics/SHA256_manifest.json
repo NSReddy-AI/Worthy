@@ -1,0 +1,206 @@
+{
+  "01_Executive_Visual_Audit_Report.md": {
+    "sha256": "dbbab665b09198cc5308d07f50820f3d3c554dc1b53e47dc620c1c8a1ac4582a",
+    "size": 1438
+  },
+  "02_Repository_Inventory.csv": {
+    "sha256": "7985544a6f93a2d02ec870b4c2b5cb52f1ccebd7924e44a4dcbf394a598ed2a5",
+    "size": 987
+  },
+  "03_Complete_Branch_Register.csv": {
+    "sha256": "e5da13502d76c6f71d8adb0a92f9028ee91485f47d9ed9295e50cd88ab6b6669",
+    "size": 16978
+  },
+  "04_Source_File_Inventory.csv": {
+    "sha256": "4c4797032d1d09f5ccf19b9cb47ec92d523d829ab804bf488db4b61f2105ae82",
+    "size": 5823714
+  },
+  "05_Cross_Repository_Duplicate_Register.csv": {
+    "sha256": "e982714a5415cff338dd2ab4fef15f96c64f63ef2f8544ada444342e8f47d720",
+    "size": 38174
+  },
+  "06_Architecture_and_Module_Register.csv": {
+    "sha256": "b7a72a37453be07049cf304c8c40d95de44628ec2f4fbacf04a1ce6fe63a1249",
+    "size": 40462
+  },
+  "07_Reusable_Component_Register.csv": {
+    "sha256": "216228b0c3c70f16a99b6c9ab0a1db249a42f35fa5a5c95a5dfff6e6ebe1ec2a",
+    "size": 16929
+  },
+  "08_Function_and_Element_Register.csv": {
+    "sha256": "bdb86f1afadc4ed793ba4447df43ea2776df70931b15f2002c66cb90264bd6ed",
+    "size": 18227
+  },
+  "09_Worthy_Robot_Qualification.md": {
+    "sha256": "d2f977d8b857de80228653d6fd3efd6967491d8bb9269b3e82c85a04b10d14e9",
+    "size": 1096
+  },
+  "10_Creative_Document_Model_Audit.md": {
+    "sha256": "8c05645b152729fcea50f68fd2af4e00fc4fdb0a843aaf78b566f423d4d60c86",
+    "size": 824
+  },
+  "11_Dependency_and_License_Register.csv": {
+    "sha256": "1ef12cabe2a40e7fd87993230a372c8fe44a40cf595d476c7caed8bd96a49c22",
+    "size": 61062
+  },
+  "12_Open_Source_Resource_Candidate_Register.csv": {
+    "sha256": "b9526d152290bafa9a94c59b9b9f9a2188c4cec75629b0edbd17c4fed8d82f19",
+    "size": 3111
+  },
+  "13_Security_and_Integrity_Findings.csv": {
+    "sha256": "2b89ef7eb96ebcac41271118e37ac5dc7257df5513bcd16af0605e7fe9caa174",
+    "size": 4357
+  },
+  "14_WDC_Design_Compliance_Register.csv": {
+    "sha256": "1bbbad3429aa0ca1eca8d23ff31b79dc25bd9dd2cbdcf16b527b456bd56c6189",
+    "size": 1344
+  },
+  "15_Device_and_Platform_Mapping.csv": {
+    "sha256": "ee013becb3506378a1eb329a6ce71460868d763eb61cc2554d85f4fbba5bcebc",
+    "size": 375
+  },
+  "16_Requirement_to_Source_Traceability.csv": {
+    "sha256": "a9c6d5efbc9e178102f18a170302828f1f35233f1907a73f685c05bd10aa63e7",
+    "size": 208929
+  },
+  "17_Acceptance_to_Evidence_Traceability.csv": {
+    "sha256": "99941a132dbdead4976e40e8de4561413c9d71485c4af1ac694107288f8a83c6",
+    "size": 719291
+  },
+  "18_Gap_and_Conflict_Register.csv": {
+    "sha256": "7986675b4a278633534b1b0d4c6cf035d09d176f0e68d835d663fca61496e506",
+    "size": 660
+  },
+  "19_Reuse_Adapt_Refactor_Replace_Decisions.csv": {
+    "sha256": "2fff6d6f23c74f82d4e11342897c071689f3e05c820b691488dc8591f1e39095",
+    "size": 17453
+  },
+  "20_D69_D82_Historical_Recovery_Register.csv": {
+    "sha256": "f0eebc3e9421f1d30b8494ae633822cbea975c7ef13cf8ab836e6dcec86565cc",
+    "size": 1765
+  },
+  "21_Architecture_Alternatives_Comparison.md": {
+    "sha256": "ed3637f9f45f5de8e60965c656463ddc9fe0ec14bfbb962c621e51c7570d830f",
+    "size": 1644
+  },
+  "22_Visual_Architecture_Diagrams.md": {
+    "sha256": "fc9c30b9259f77f6477486eaa74ade702d5612812b1da832cecb80a3f3c37635",
+    "size": 512
+  },
+  "23_Independent_QA_and_Critical_Review.md": {
+    "sha256": "6abd908005230e7cdad8cdff820e1805e313163c34fa0712ee0a7ce67a1ca7a4",
+    "size": 940
+  },
+  "24_Continuation_and_Handover.md": {
+    "sha256": "4e7ba10f70e4e291cc59caa7b2e6fa54e09de92a03a05444e197b6f5ae0b2b85",
+    "size": 1202
+  },
+  "25_Missing_Sources_and_Coverage_Register.csv": {
+    "sha256": "a52c94d8c7175963051b35b4574205e2d42245ce65a47478bb99d253bdc56fc5",
+    "size": 1620
+  },
+  "Ancestry_Edges.csv": {
+    "sha256": "76b4410bab3700d32ba7538a4cc5d0f6c56d77027500ad85b26b418824895255",
+    "size": 62615
+  },
+  "Ancestry_Traversal_Coverage.csv": {
+    "sha256": "52256ae1c3ca49307029df791ca7fca067b2958f7eaa363e4f215cd5c0ae0f13",
+    "size": 708
+  },
+  "Authority_Call_Chains.csv": {
+    "sha256": "48cdad041c7d803b9757b39a7c4307f753797746355934f37285eaa36e369c1c",
+    "size": 708
+  },
+  "Blob_Class_Coverage.csv": {
+    "sha256": "c5281f2816a4392c87c030a02dfb847953188539aa463a694aa2d2e39c9a1ae6",
+    "size": 407
+  },
+  "CP010_Coverage_Correction.md": {
+    "sha256": "2c3938b2ac6a7d17b5cbe3c902e16fe9194454f956e63e6abc36326f8584f1f0",
+    "size": 400
+  },
+  "CP012_Additional_Qualification.md": {
+    "sha256": "f62895879eb8413c0cb54c834eaa594a89f6423671ef17d7a9b318c1aa396c70",
+    "size": 379
+  },
+  "CP012_Incremental_Coverage.md": {
+    "sha256": "cc57598b9693ccf64374af22c484b7dcfe3dd5b8221120ef5eaf2c2ac2031a9b",
+    "size": 2391
+  },
+  "Cargo_Resolved_Lock_Entries.csv": {
+    "sha256": "8440ba6c997261e39d1ae3e77344b70e5523bd4a884409b28d9017351d42dd81",
+    "size": 607604
+  },
+  "Consolidated_Master_Audit.xlsx": {
+    "sha256": "565589dc64f111785f426cca1c53a73f5d8eaf023d30ec694b9337004468869d",
+    "size": 3616237
+  },
+  "Dependency_Blob_Coverage.csv": {
+    "sha256": "981f984625a426e9e114fa360ef8866b7720fc29feee8bc3f57b6c6bee5d0047",
+    "size": 6609
+  },
+  "Dependency_Notice_Qualification.md": {
+    "sha256": "c1034975276fc2e599c273f1b74d56c7c75f012cb341912a977d03a4ce088d6f",
+    "size": 454
+  },
+  "Engineering_Body_Classification.csv": {
+    "sha256": "14584e576060dac7e78c2fb6df00d135a00c7c92afea440ded466bbaf07a5304",
+    "size": 240355
+  },
+  "Engineering_Hierarchy_Review.csv": {
+    "sha256": "814044a33600ae220e922b76abb75baf354711aad224d1decfec42a77e950612",
+    "size": 11785
+  },
+  "Historical_Candidate_Hits.csv": {
+    "sha256": "578cd5ad75803b70204bdb9e193da16692f3e2e43d6a2400dc751d68debc9749",
+    "size": 52
+  },
+  "Master_Existing_Code_Resource_Atlas.csv": {
+    "sha256": "4a30457b7133a0b4cc9a695ddd9adb94f59a8152710d025b846ff123546cdac6",
+    "size": 428805
+  },
+  "NPM_Resolved_Lock_Entries.csv": {
+    "sha256": "a545bef93c280f1d26082f2bb5e2695784fd06e44c323998a351a11ca627cbec",
+    "size": 459538
+  },
+  "Notice_to_Lock_Comparison.csv": {
+    "sha256": "728354540f09cc5fa070527c4f231ffc8b9048cc69a04fdec4a345c64fca3e99",
+    "size": 340691
+  },
+  "PARTIAL": {
+    "sha256": "8ea5b27accdc80775e90422811114312ffada199e50f2269426b89a24e81ba20",
+    "size": 59
+  },
+  "Protected_Subgroup_Queue.csv": {
+    "sha256": "b70ef0c5cb617b7b0646a64b38326c2b90bb8b2fa8d15a0268a0819e874511f3",
+    "size": 6116
+  },
+  "Python_Exact_Declared_Pins.csv": {
+    "sha256": "9cdf253443a58b9186f5a3460ead7e623b52172681bbeec13ffef31bb7327ead",
+    "size": 72
+  },
+  "Semantic_Qualification_CP012.md": {
+    "sha256": "9fc8f26b77ef0f810c236151923e9ef5a0485cf2458fdea7f7564c85a73e5238",
+    "size": 2007
+  },
+  "Source_Read_Exceptions.csv": {
+    "sha256": "e2923a5bc912532110822e3c58fb3d89f38e21190282fec0930201dcbd1ad669",
+    "size": 55
+  },
+  "Source_Readback_Inventory.csv": {
+    "sha256": "9fcf78e5de9b4c33e81f80dc7c7b243f7b0f0ed4ddb8c7edd600687a6cf6aac5",
+    "size": 425677
+  },
+  "Static_Symbol_Index.csv": {
+    "sha256": "7d7dba4df5f16ca60b01c74dc86eb5a69caaf0a124d5edd38b2b6a40dc83b348",
+    "size": 1834845
+  },
+  "WP_Status.md": {
+    "sha256": "9b7a1a6aa60fa3b0c5c22936c760d9768bb943ecf4f6434ca4c5a7e3d9921c60",
+    "size": 1618
+  },
+  "audit_manifest.json": {
+    "sha256": "be7468fc142b311c6b4666dfe2fca6cc37edb1824f37a8628c8b444e4d64876c",
+    "size": 970
+  }
+}

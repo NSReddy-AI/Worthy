@@ -1,0 +1,187 @@
+{
+  "folder_id": "1vs3mNEqhmtrD7UHzF6NU_Iy1MR8PT699",
+  "folder_url": "https://drive.google.com/drive/folders/1vs3mNEqhmtrD7UHzF6NU_Iy1MR8PT699",
+  "required_payload_and_inherited_gate_file": [
+    {
+      "name": "AIWO_R03_B12_C07_Master.xlsx",
+      "id": "1zHMc4hZAvAqCw31uajs7f8pFEq-tpxun",
+      "url": "https://docs.google.com/spreadsheets/d/1zHMc4hZAvAqCw31uajs7f8pFEq-tpxun/edit?usp=drivesdk&ouid=115068276834440042721&rtpof=true&sd=true",
+      "size_bytes": 527653,
+      "verified_parent": true,
+      "remote_sha256": "0605e330400708f871c1946b9d2e94eb8a1760d04be9750ec76a944eb8bda30a",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "AIWO_R03_B12_C07_Recovery.copy.zip",
+      "id": "1eLGgCD-YlTM45JTTgbno4a56QEQLWpxm",
+      "url": "https://drive.google.com/file/d/1eLGgCD-YlTM45JTTgbno4a56QEQLWpxm/view?usp=drivesdk",
+      "size_bytes": 600069,
+      "verified_parent": true,
+      "remote_sha256": "533b25dd0ce0bc9bda40718d20c7a1afa8cb848224a2cd40cb087b17207d2c9e",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "AIWO_R03_B12_C07_Recovery.zip",
+      "id": "1rWcuPA2HBvIIm9mUzMoiZG5q6T5UJMzP",
+      "url": "https://drive.google.com/file/d/1rWcuPA2HBvIIm9mUzMoiZG5q6T5UJMzP/view?usp=drivesdk",
+      "size_bytes": 600069,
+      "verified_parent": true,
+      "remote_sha256": "533b25dd0ce0bc9bda40718d20c7a1afa8cb848224a2cd40cb087b17207d2c9e",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "B12_Handover.md",
+      "id": "1T1jdvVNg__QoxYStEJRA_Dkg5c69s1vC",
+      "url": "https://docs.google.com/document/d/1T1jdvVNg__QoxYStEJRA_Dkg5c69s1vC/edit?usp=drivesdk&ouid=115068276834440042721&rtpof=true&sd=true",
+      "size_bytes": 3422,
+      "verified_parent": true,
+      "remote_sha256": "81e71da8b4f8abd35363a30bc889a38f11a4d260f8b45385b33c7441fdd8b625",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "B12_Verification.json",
+      "id": "1uPpZ-VzdBHAYqyWluPOEl3rpztUDsr5o",
+      "url": "https://drive.google.com/file/d/1uPpZ-VzdBHAYqyWluPOEl3rpztUDsr5o/view?usp=drivesdk",
+      "size_bytes": 7071,
+      "verified_parent": true,
+      "remote_sha256": "914160e073d782ac013f0533f24966bb755e2f49e04689f9fc96e509cb1767aa",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Acceptance_Delta.csv",
+      "id": "1NapVkLOmqzg1Zy9b_bKR_AANt1Ms3K0z",
+      "url": "https://drive.google.com/file/d/1NapVkLOmqzg1Zy9b_bKR_AANt1Ms3K0z/view?usp=drivesdk",
+      "size_bytes": 138360,
+      "verified_parent": true,
+      "remote_sha256": "44e2855ec5d289440eea0705f6157ef68a570bbf9c18881981424eae1b563edf",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_CPI_Contract_Applicability.csv",
+      "id": "1XdCGgSaAAuGKY6JHEoEP1YdCdfLDiH_p",
+      "url": "https://drive.google.com/file/d/1XdCGgSaAAuGKY6JHEoEP1YdCdfLDiH_p/view?usp=drivesdk",
+      "size_bytes": 71146,
+      "verified_parent": true,
+      "remote_sha256": "10b8858fa925c8e7927abcc1bc5e86c624938b0a2c4ff46962561d60caf82c83",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Cross_Part_Traceability.csv",
+      "id": "1nTiBjuKMroeNHYV0734X45x4O8US-rv8",
+      "url": "https://drive.google.com/file/d/1nTiBjuKMroeNHYV0734X45x4O8US-rv8/view?usp=drivesdk",
+      "size_bytes": 453853,
+      "verified_parent": true,
+      "remote_sha256": "0a39ad40369a743e95b3ad42edf853f27c8b0020366b5ad9a0e24440941344ca",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Findings_and_Open_Gates.csv",
+      "id": "1sZou9iR0eO5q8c7teDjiLBru8zkELFgB",
+      "url": "https://drive.google.com/file/d/1sZou9iR0eO5q8c7teDjiLBru8zkELFgB/view?usp=drivesdk",
+      "size_bytes": 2404,
+      "verified_parent": true,
+      "remote_sha256": "f8463f060d5256aa341443680cd586f42cff75fa2d9462f87bf72b840a93f33a",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Function_Delta.csv",
+      "id": "1IjDfCUQmsKRep49yX0SVfAZ_S04eQZjg",
+      "url": "https://drive.google.com/file/d/1IjDfCUQmsKRep49yX0SVfAZ_S04eQZjg/view?usp=drivesdk",
+      "size_bytes": 167324,
+      "verified_parent": true,
+      "remote_sha256": "f1fd06dadc2451784893c2a2527467f98ee13a4653a8518e7990d47e34337215",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Function_Inventory.csv",
+      "id": "1RF8HwYgTmR7DCLBjcGvKCErMfUfWbn7t",
+      "url": "https://drive.google.com/file/d/1RF8HwYgTmR7DCLBjcGvKCErMfUfWbn7t/view?usp=drivesdk",
+      "size_bytes": 90726,
+      "verified_parent": true,
+      "remote_sha256": "31ad3cf1388d5de2913861aa3f2e54d686491712d89f92a180a0384a1ed1ecc9",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Historical_Reconciliation.csv",
+      "id": "1Eij6rFYKJntAh26NMkvMzmcyTmrfaccx",
+      "url": "https://drive.google.com/file/d/1Eij6rFYKJntAh26NMkvMzmcyTmrfaccx/view?usp=drivesdk",
+      "size_bytes": 110146,
+      "verified_parent": true,
+      "remote_sha256": "a0300997a9707566f27d84b76c97238195ac331e4ca1ce80044e714388b7d8c8",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Individual_Semantic_Adjudication.csv",
+      "id": "1BztYsLiycNtEeZz62-L3qtnXJGFyPEmL",
+      "url": "https://drive.google.com/file/d/1BztYsLiycNtEeZz62-L3qtnXJGFyPEmL/view?usp=drivesdk",
+      "size_bytes": 214480,
+      "verified_parent": true,
+      "remote_sha256": "0db6acdf353b4a2156b404875e5ddba0ed0f6e55f6e407561c79abab52694fb2",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Part07_Engineering_Evidence.csv",
+      "id": "1ZsR8LCgASX4pV7DF5ozXSbzaSrhiMvc2",
+      "url": "https://drive.google.com/file/d/1ZsR8LCgASX4pV7DF5ozXSbzaSrhiMvc2/view?usp=drivesdk",
+      "size_bytes": 50813,
+      "verified_parent": true,
+      "remote_sha256": "db51386f2a33c704c9a8f0bde64a549363b0577bbb162e622408317f99cc78f9",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_Positive_Negative_Acceptance_Oracles.csv",
+      "id": "1nMLyIf4Gy8j6FVkC0eEfg_USj8Y3id2-",
+      "url": "https://drive.google.com/file/d/1nMLyIf4Gy8j6FVkC0eEfg_USj8Y3id2-/view?usp=drivesdk",
+      "size_bytes": 145161,
+      "verified_parent": true,
+      "remote_sha256": "112462a625c70549ffe53339fc52bc84cd3cc4ccbb6ddeb62fa0ff4d9db0c2a5",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_QA_Pass01.csv",
+      "id": "1iui4kQQzfUrAq_xgGeap8RCdQqg1V0tv",
+      "url": "https://drive.google.com/file/d/1iui4kQQzfUrAq_xgGeap8RCdQqg1V0tv/view?usp=drivesdk",
+      "size_bytes": 33660,
+      "verified_parent": true,
+      "remote_sha256": "0c8b28a8ae3c8d2b98f19d15f208ce332d8593a6af7c3ba5f1bf9ebcf5ca4f8a",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "C07_QA_Pass02.csv",
+      "id": "1Mp9lKc1LXmdSnsmlCeXA0y5HFWTlsxdE",
+      "url": "https://drive.google.com/file/d/1Mp9lKc1LXmdSnsmlCeXA0y5HFWTlsxdE/view?usp=drivesdk",
+      "size_bytes": 1789,
+      "verified_parent": true,
+      "remote_sha256": "22dbe8253a21ef07f16735645c8b5af4f31e59f51b38aefde1aa24a6bd1323f8",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "Inherited_B10_B11_Open_Gates.csv",
+      "id": "175l_mzzB1tBK3A7awpUexKHgevZDg5UC",
+      "url": "https://drive.google.com/file/d/175l_mzzB1tBK3A7awpUexKHgevZDg5UC/view?usp=drivesdk",
+      "size_bytes": 5014,
+      "verified_parent": true,
+      "remote_sha256": "649087570c595ccd40d219bf02a6eaf2bcdc2974cd0609023969695b31f3bd93",
+      "remote_bytes_match": true
+    },
+    {
+      "name": "SHA256_manifest.json",
+      "id": "1PAZa2BG6Vbz3uHhZYZXlkIw5ZyP372rp",
+      "url": "https://drive.google.com/file/d/1PAZa2BG6Vbz3uHhZYZXlkIw5ZyP372rp/view?usp=drivesdk",
+      "size_bytes": 2449,
+      "verified_parent": true,
+      "remote_sha256": "66cef0a502fbb5393db4dc138e77f983a6286a830977c5341220fcc3ee03c5f6",
+      "remote_bytes_match": true
+    }
+  ],
+  "technical_suppl": {
+    "name": "C07_Pinned_Source_Supplement.csv",
+    "id": "1jZbdwS5-VhIWOiajYrLGq-vJy8g8A-7i",
+    "url": "https://drive.google.com/file/d/1jZbdwS5-VhIWOiajYrLGq-vJy8g8A-7i/view?usp=drivesdk",
+    "size_bytes": 2526,
+    "verified_parent": true,
+    "remote_sha256": "b37a938fd6eb762189c08b69121cd4e8a4c23f1d5678a266125070bc6dd04a7e",
+    "remote_bytes_match": true
+  },
+  "manifest_scope": "Initial immutable checkpoint payload. The pinned source supplement and this receipt are separate."
+}

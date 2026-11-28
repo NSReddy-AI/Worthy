@@ -1,0 +1,11 @@
+﻿check,review_class,detail,result
+Original records,Second critical self-review,All 1244 function and 1453 acceptance IDs checked against Part02 v1.6. Original titles and Given/When/Expected agree.,Verified
+C07 coverage,Second critical self-review,"90 exact function IDs, 90 exact acceptance IDs, unique and parent-linked. Six subgroup names checked against Part01 slide 16.",Verified
+Prior decisions,Second critical self-review,421 function and 427 acceptance proposals retained. B09 comparison isolates 160 function/162 acceptance row differences to C05/C06.,Verified
+Parent preservation,Second critical self-review,Existing workbook entries preserved byte-for-byte in branch ZIP package. B12 sheets and CSVs carry proposals.,Verified by packaging assertions
+Cross-family conflicts,Second critical self-review,Registry governance boundaries retained. Function-level supporting responsibility is proposed.,Partial
+Contract consistency,Second critical self-review,"Recovered D47, P04 and P05 IDs checked. Original field equivalence and authority remain open.",Partial
+Formula and dashboard,Second critical self-review,Parent formula/cached values preserved as package bytes. B12 metrics independently computed from exact records.,Verified by packaging assertions
+Workbook readability,Second critical self-review,"Workbook reopened and B12 tabs compared to CSV payload counts. Openpyxl checks worksheets, frozen headers, and filters.",Verified by packaging assertions
+Recovery,Second critical self-review,Parent and copy byte equal with CRC and manifest checks. B12 package restored in memory and compared to local artifacts.,Verified by packaging assertions
+Independent QA,Second critical self-review,Second critical self-review and reproducible structural checks.,Self-review

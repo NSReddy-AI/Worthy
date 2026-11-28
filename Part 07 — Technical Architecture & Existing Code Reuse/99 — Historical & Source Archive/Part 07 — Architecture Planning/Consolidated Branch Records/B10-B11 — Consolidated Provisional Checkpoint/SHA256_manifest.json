@@ -1,0 +1,22 @@
+{
+  "AIWO_R03_B10_B11_PROVISIONAL_Master.xlsx": "367bd1422c54a4c38b0002ca2cc94997205103dc5ad1643a632c1c341217ca90",
+  "combined_verification.json": "4bcc5cf6f61b2c921fe6353ecd2bb83587774c78a2fb7170a54671731b536663",
+  "C05_double_QA.csv": "296e84b426e8d725e185611ea27acb9dbe5a193a8e022f54765b8f152a14e496",
+  "C05_cross_part_trace.csv": "39d3a58fe27c2aa732e66193facd745cff3ec63318a3080610d8f102f7ce0685",
+  "C05_findings.csv": "1150ed6a5a0e8410fa272d50b480a4fb35f7a8a62345319b724464d71ba68ef4",
+  "C06_functions_delta.csv": "55c1b0c3f8c86fbb2e5947d8e050616b9ecb3eab66a5759f5a2dd18ae5c81c9d",
+  "C05_acceptance_delta.csv": "807ff0b48cc47e58266f2d5906fc6690bb83ffa80de4f8db087cc18414243bd9",
+  "historical_contract_evidence.csv": "843e81e50c68f567678f73d6f19163bfa1e350812d3cdf73fdde3ba0a45a152c",
+  "C06_double_QA.csv": "c8bf9ecdfb2612578610371b276bb1462e28579ddcc483c70a2a4253f51f0de4",
+  "historical_open_gates.csv": "649087570c595ccd40d219bf02a6eaf2bcdc2974cd0609023969695b31f3bd93",
+  "Part07_Audit_V0.3.txt": "63b2fbb1b4c86309abfca071d1afdff89567179b2b61c4620fde014940adc310",
+  "AIWO_R03_B10_C05_BRANCH_Master.xlsx": "ecc8e93bb3f4dbd877ae633da173dd446921afe59995062174037efea87d8c71",
+  "C06_findings.csv": "810a2c6228641785fd664c2ab7334ed7be6c3ef3fffcea67bea5e10590a6b2f3",
+  "B10_verification.json": "fd4df3bd7d67a06c14c0ca12f1b16aabf199ae98c20ae17c82dcbed27ffecd2f",
+  "C06_acceptance_delta.csv": "76d7c26aa366634619a29518ae38fddcfdbcb4a6a9f8b5c0853706fae8c3f499",
+  "C06_cross_part_trace.csv": "b7e9b34888483292c3e44a754c046afde7be81d6388967d0a55c4306133ad5d4",
+  "C05_source_register.csv": "6fcf81c4ba4522f09558afdd136368747c4e581e40da020fb0ba7784d00cf678",
+  "C06_source_register.csv": "34345b325fb4979eb7ff13a7f471eac4e38b424437a793dae431b95bdc74b5da",
+  "C05_functions_delta.csv": "ded49be0e4be432f2913ae2fdb1ee887fc13a1ce12168f557645f8b1d5d46120",
+  "Handover.md": "98c20279e3ed4a0ad5580c440e951f7759044580bf36eb131edb02faf29778f2"
+}

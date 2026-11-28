@@ -1,0 +1,911 @@
+{
+  "generated_at": "2026-11-28T04:53:32Z",
+  "parts": [
+    {
+      "name": "Part 01 — Product Vision & Identity",
+      "path": "Part 01 — Product Vision & Identity",
+      "workstreams": [
+        {
+          "name": "01.00 — Part 01 Visual Bible & Consolidated Sources",
+          "identifier": "01.00",
+          "path": "Part 01 — Product Vision & Identity/01.00 — Part 01 Visual Bible & Consolidated Sources",
+          "file_count": 1
+        },
+        {
+          "name": "01.01 — Master product vision",
+          "identifier": "01.01",
+          "path": "Part 01 — Product Vision & Identity/01.01 — Master product vision",
+          "file_count": 5
+        },
+        {
+          "name": "01.02 — Product objectives and principles",
+          "identifier": "01.02",
+          "path": "Part 01 — Product Vision & Identity/01.02 — Product objectives and principles",
+          "file_count": 5
+        },
+        {
+          "name": "01.03 — Target users and professional personas",
+          "identifier": "01.03",
+          "path": "Part 01 — Product Vision & Identity/01.03 — Target users and professional personas",
+          "file_count": 0
+        },
+        {
+          "name": "01.04 — User problems and proposed solutions",
+          "identifier": "01.04",
+          "path": "Part 01 — Product Vision & Identity/01.04 — User problems and proposed solutions",
+          "file_count": 0
+        },
+        {
+          "name": "01.05 — Product differentiation and competitive positioning",
+          "identifier": "01.05",
+          "path": "Part 01 — Product Vision & Identity/01.05 — Product differentiation and competitive positioning",
+          "file_count": 0
+        },
+        {
+          "name": "01.06 — Complete product scope and boundaries",
+          "identifier": "01.06",
+          "path": "Part 01 — Product Vision & Identity/01.06 — Complete product scope and boundaries",
+          "file_count": 0
+        },
+        {
+          "name": "01.07 — Core product capabilities",
+          "identifier": "01.07",
+          "path": "Part 01 — Product Vision & Identity/01.07 — Core product capabilities",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 02 — Complete Functionality Planning",
+      "path": "Part 02 — Complete Functionality Planning",
+      "workstreams": [
+        {
+          "name": "02.08 — Master Functionality Registry",
+          "identifier": "02.08",
+          "path": "Part 02 — Complete Functionality Planning/02.08 — Master Functionality Registry",
+          "file_count": 2
+        },
+        {
+          "name": "02.09 — Complete use-case inventory",
+          "identifier": "02.09",
+          "path": "Part 02 — Complete Functionality Planning/02.09 — Complete use-case inventory",
+          "file_count": 1
+        },
+        {
+          "name": "02.10 — Inputs, intentions and output possibilities",
+          "identifier": "02.10",
+          "path": "Part 02 — Complete Functionality Planning/02.10 — Inputs, intentions and output possibilities",
+          "file_count": 1
+        },
+        {
+          "name": "02.11 — Functionality hierarchy and dependencies",
+          "identifier": "02.11",
+          "path": "Part 02 — Complete Functionality Planning/02.11 — Functionality hierarchy and dependencies",
+          "file_count": 1
+        },
+        {
+          "name": "02.12 — Core, advanced and future functionalities",
+          "identifier": "02.12",
+          "path": "Part 02 — Complete Functionality Planning/02.12 — Core, advanced and future functionalities",
+          "file_count": 1
+        },
+        {
+          "name": "02.13 — Functionality-to-screen mapping",
+          "identifier": "02.13",
+          "path": "Part 02 — Complete Functionality Planning/02.13 — Functionality-to-screen mapping",
+          "file_count": 1
+        },
+        {
+          "name": "02.14 — Functionality-to-engine mapping",
+          "identifier": "02.14",
+          "path": "Part 02 — Complete Functionality Planning/02.14 — Functionality-to-engine mapping",
+          "file_count": 1
+        },
+        {
+          "name": "02.15 — Feature acceptance criteria",
+          "identifier": "02.15",
+          "path": "Part 02 — Complete Functionality Planning/02.15 — Feature acceptance criteria",
+          "file_count": 2
+        }
+      ]
+    },
+    {
+      "name": "Part 03 — Website & User Experience",
+      "path": "Part 03 — Website & User Experience",
+      "workstreams": [
+        {
+          "name": "03.16 — Four-screen website architecture",
+          "identifier": "03.16",
+          "path": "Part 03 — Website & User Experience/03.16 — Four-screen website architecture",
+          "file_count": 0
+        },
+        {
+          "name": "03.17 — Home screen structure",
+          "identifier": "03.17",
+          "path": "Part 03 — Website & User Experience/03.17 — Home screen structure",
+          "file_count": 2
+        },
+        {
+          "name": "03.18 — Strategy screen structure",
+          "identifier": "03.18",
+          "path": "Part 03 — Website & User Experience/03.18 — Strategy screen structure",
+          "file_count": 2
+        },
+        {
+          "name": "03.19 — Studio screen structure",
+          "identifier": "03.19",
+          "path": "Part 03 — Website & User Experience/03.19 — Studio screen structure",
+          "file_count": 2
+        },
+        {
+          "name": "03.20 — Library screen structure",
+          "identifier": "03.20",
+          "path": "Part 03 — Website & User Experience/03.20 — Library screen structure",
+          "file_count": 2
+        },
+        {
+          "name": "03.21 — Universal AI assistant experience",
+          "identifier": "03.21",
+          "path": "Part 03 — Website & User Experience/03.21 — Universal AI assistant experience",
+          "file_count": 2
+        },
+        {
+          "name": "03.22 — Navigation and contextual tool organization",
+          "identifier": "03.22",
+          "path": "Part 03 — Website & User Experience/03.22 — Navigation and contextual tool organization",
+          "file_count": 2
+        },
+        {
+          "name": "03.23 — Professional editor and its four modes",
+          "identifier": "03.23",
+          "path": "Part 03 — Website & User Experience/03.23 — Professional editor and its four modes",
+          "file_count": 2
+        },
+        {
+          "name": "03.24 — Design system, typography, colors and components",
+          "identifier": "03.24",
+          "path": "Part 03 — Website & User Experience/03.24 — Design system, typography, colors and components",
+          "file_count": 2
+        },
+        {
+          "name": "03.25 — Responsive design and accessibility",
+          "identifier": "03.25",
+          "path": "Part 03 — Website & User Experience/03.25 — Responsive design and accessibility",
+          "file_count": 2
+        },
+        {
+          "name": "03.26 — Empty, loading, error, recovery and success states",
+          "identifier": "03.26",
+          "path": "Part 03 — Website & User Experience/03.26 — Empty, loading, error, recovery and success states",
+          "file_count": 2
+        }
+      ]
+    },
+    {
+      "name": "Part 04 — Complete Workflow Architecture",
+      "path": "Part 04 — Complete Workflow Architecture",
+      "workstreams": [
+        {
+          "name": "04.27 — Universal creative workflow",
+          "identifier": "04.27",
+          "path": "Part 04 — Complete Workflow Architecture/04.27 — Universal creative workflow",
+          "file_count": 5
+        },
+        {
+          "name": "04.28 — Intelligent input and intent routing",
+          "identifier": "04.28",
+          "path": "Part 04 — Complete Workflow Architecture/04.28 — Intelligent input and intent routing",
+          "file_count": 0
+        },
+        {
+          "name": "04.29 — Reference poster and video workflows",
+          "identifier": "04.29",
+          "path": "Part 04 — Complete Workflow Architecture/04.29 — Reference poster and video workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.30 — Idea-to-creative workflows",
+          "identifier": "04.30",
+          "path": "Part 04 — Complete Workflow Architecture/04.30 — Idea-to-creative workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.31 — Script-to-video workflow",
+          "identifier": "04.31",
+          "path": "Part 04 — Complete Workflow Architecture/04.31 — Script-to-video workflow",
+          "file_count": 0
+        },
+        {
+          "name": "04.32 — Scene-by-scene video generation",
+          "identifier": "04.32",
+          "path": "Part 04 — Complete Workflow Architecture/04.32 — Scene-by-scene video generation",
+          "file_count": 0
+        },
+        {
+          "name": "04.33 — Raw-footage-to-reel workflow",
+          "identifier": "04.33",
+          "path": "Part 04 — Complete Workflow Architecture/04.33 — Raw-footage-to-reel workflow",
+          "file_count": 0
+        },
+        {
+          "name": "04.34 — Poster, carousel and motion workflows",
+          "identifier": "04.34",
+          "path": "Part 04 — Complete Workflow Architecture/04.34 — Poster, carousel and motion workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.35 — Rebranding and inspired creation workflows",
+          "identifier": "04.35",
+          "path": "Part 04 — Complete Workflow Architecture/04.35 — Rebranding and inspired creation workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.36 — Content repurposing and transformation",
+          "identifier": "04.36",
+          "path": "Part 04 — Complete Workflow Architecture/04.36 — Content repurposing and transformation",
+          "file_count": 0
+        },
+        {
+          "name": "04.37 — Campaign, advertising and calendar workflows",
+          "identifier": "04.37",
+          "path": "Part 04 — Complete Workflow Architecture/04.37 — Campaign, advertising and calendar workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.38 — Creative advice and coaching workflows",
+          "identifier": "04.38",
+          "path": "Part 04 — Complete Workflow Architecture/04.38 — Creative advice and coaching workflows",
+          "file_count": 0
+        },
+        {
+          "name": "04.39 — Review, approval, export and publishing",
+          "identifier": "04.39",
+          "path": "Part 04 — Complete Workflow Architecture/04.39 — Review, approval, export and publishing",
+          "file_count": 1
+        },
+        {
+          "name": "04.40 — Intelligent recipe composition",
+          "identifier": "04.40",
+          "path": "Part 04 — Complete Workflow Architecture/04.40 — Intelligent recipe composition",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 05 — AI & Creative Intelligence",
+      "path": "Part 05 — AI & Creative Intelligence",
+      "workstreams": [
+        {
+          "name": "05.41 — Master Creative Intelligence architecture",
+          "identifier": "05.41",
+          "path": "Part 05 — AI & Creative Intelligence/05.41 — Master Creative Intelligence architecture",
+          "file_count": 0
+        },
+        {
+          "name": "05.42 — Eight professional AI expert lenses",
+          "identifier": "05.42",
+          "path": "Part 05 — AI & Creative Intelligence/05.42 — Eight professional AI expert lenses",
+          "file_count": 0
+        },
+        {
+          "name": "05.43 — AI reasoning and decision-making",
+          "identifier": "05.43",
+          "path": "Part 05 — AI & Creative Intelligence/05.43 — AI reasoning and decision-making",
+          "file_count": 0
+        },
+        {
+          "name": "05.44 — Graphic design intelligence",
+          "identifier": "05.44",
+          "path": "Part 05 — AI & Creative Intelligence/05.44 — Graphic design intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.45 — Video and motion intelligence",
+          "identifier": "05.45",
+          "path": "Part 05 — AI & Creative Intelligence/05.45 — Video and motion intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.46 — Reference and media analysis intelligence",
+          "identifier": "05.46",
+          "path": "Part 05 — AI & Creative Intelligence/05.46 — Reference and media analysis intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.47 — Brand intelligence",
+          "identifier": "05.47",
+          "path": "Part 05 — AI & Creative Intelligence/05.47 — Brand intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.48 — Marketing and social media intelligence",
+          "identifier": "05.48",
+          "path": "Part 05 — AI & Creative Intelligence/05.48 — Marketing and social media intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.49 — Scriptwriting and storytelling intelligence",
+          "identifier": "05.49",
+          "path": "Part 05 — AI & Creative Intelligence/05.49 — Scriptwriting and storytelling intelligence",
+          "file_count": 0
+        },
+        {
+          "name": "05.50 — Creative evaluation and self-improvement",
+          "identifier": "05.50",
+          "path": "Part 05 — AI & Creative Intelligence/05.50 — Creative evaluation and self-improvement",
+          "file_count": 0
+        },
+        {
+          "name": "05.51 — Creative memory and personalization",
+          "identifier": "05.51",
+          "path": "Part 05 — AI & Creative Intelligence/05.51 — Creative memory and personalization",
+          "file_count": 0
+        },
+        {
+          "name": "05.52 — AI context awareness and Creative Intent Lock",
+          "identifier": "05.52",
+          "path": "Part 05 — AI & Creative Intelligence/05.52 — AI context awareness and Creative Intent Lock",
+          "file_count": 0
+        },
+        {
+          "name": "05.53 — Generative model and tool orchestration",
+          "identifier": "05.53",
+          "path": "Part 05 — AI & Creative Intelligence/05.53 — Generative model and tool orchestration",
+          "file_count": 0
+        },
+        {
+          "name": "05.54 — Human control and AI approval boundaries",
+          "identifier": "05.54",
+          "path": "Part 05 — AI & Creative Intelligence/05.54 — Human control and AI approval boundaries",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 06 — Creative Production Engineering",
+      "path": "Part 06 — Creative Production Engineering",
+      "workstreams": [
+        {
+          "name": "06.55 — Unified creative document model",
+          "identifier": "06.55",
+          "path": "Part 06 — Creative Production Engineering/06.55 — Unified creative document model",
+          "file_count": 4
+        },
+        {
+          "name": "06.56 — Editable multilayer design architecture",
+          "identifier": "06.56",
+          "path": "Part 06 — Creative Production Engineering/06.56 — Editable multilayer design architecture",
+          "file_count": 0
+        },
+        {
+          "name": "06.57 — Scene graph and composition architecture",
+          "identifier": "06.57",
+          "path": "Part 06 — Creative Production Engineering/06.57 — Scene graph and composition architecture",
+          "file_count": 0
+        },
+        {
+          "name": "06.58 — Typography and multilingual text engine",
+          "identifier": "06.58",
+          "path": "Part 06 — Creative Production Engineering/06.58 — Typography and multilingual text engine",
+          "file_count": 0
+        },
+        {
+          "name": "06.59 — Image and graphics generation pipeline",
+          "identifier": "06.59",
+          "path": "Part 06 — Creative Production Engineering/06.59 — Image and graphics generation pipeline",
+          "file_count": 0
+        },
+        {
+          "name": "06.60 — Reference reconstruction and segmentation",
+          "identifier": "06.60",
+          "path": "Part 06 — Creative Production Engineering/06.60 — Reference reconstruction and segmentation",
+          "file_count": 0
+        },
+        {
+          "name": "06.61 — Carousel production architecture",
+          "identifier": "06.61",
+          "path": "Part 06 — Creative Production Engineering/06.61 — Carousel production architecture",
+          "file_count": 0
+        },
+        {
+          "name": "06.62 — Motion, keyframe and animation architecture",
+          "identifier": "06.62",
+          "path": "Part 06 — Creative Production Engineering/06.62 — Motion, keyframe and animation architecture",
+          "file_count": 0
+        },
+        {
+          "name": "06.63 — Video generation and Reel Studio integration",
+          "identifier": "06.63",
+          "path": "Part 06 — Creative Production Engineering/06.63 — Video generation and Reel Studio integration",
+          "file_count": 0
+        },
+        {
+          "name": "06.64 — Audio, narration, captions and synchronization",
+          "identifier": "06.64",
+          "path": "Part 06 — Creative Production Engineering/06.64 — Audio, narration, captions and synchronization",
+          "file_count": 0
+        },
+        {
+          "name": "06.65 — Rendering, preview and export architecture",
+          "identifier": "06.65",
+          "path": "Part 06 — Creative Production Engineering/06.65 — Rendering, preview and export architecture",
+          "file_count": 0
+        },
+        {
+          "name": "06.66 — Cross-format creative transformation",
+          "identifier": "06.66",
+          "path": "Part 06 — Creative Production Engineering/06.66 — Cross-format creative transformation",
+          "file_count": 0
+        },
+        {
+          "name": "06.67 — Non-destructive editing and version history",
+          "identifier": "06.67",
+          "path": "Part 06 — Creative Production Engineering/06.67 — Non-destructive editing and version history",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 07 — Technical Architecture & Existing Code Reuse",
+      "path": "Part 07 — Technical Architecture & Existing Code Reuse",
+      "workstreams": [
+        {
+          "name": "07.68 — Complete IDEAFRAME branch and source-code audit",
+          "identifier": "07.68",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.68 — Complete IDEAFRAME branch and source-code audit",
+          "file_count": 1
+        },
+        {
+          "name": "07.69 — Existing capabilities and technical gap analysis",
+          "identifier": "07.69",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.69 — Existing capabilities and technical gap analysis",
+          "file_count": 0
+        },
+        {
+          "name": "07.70 — Reuse, refactor, replace or build decisions",
+          "identifier": "07.70",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.70 — Reuse, refactor, replace or build decisions",
+          "file_count": 0
+        },
+        {
+          "name": "07.71 — Master system architecture",
+          "identifier": "07.71",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.71 — Master system architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.72 — Frontend architecture",
+          "identifier": "07.72",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.72 — Frontend architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.73 — Backend architecture",
+          "identifier": "07.73",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.73 — Backend architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.74 — Engine and module boundaries",
+          "identifier": "07.74",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.74 — Engine and module boundaries",
+          "file_count": 0
+        },
+        {
+          "name": "07.75 — API and communication contracts",
+          "identifier": "07.75",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.75 — API and communication contracts",
+          "file_count": 0
+        },
+        {
+          "name": "07.76 — Database and storage architecture",
+          "identifier": "07.76",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.76 — Database and storage architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.77 — Background jobs and orchestration",
+          "identifier": "07.77",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.77 — Background jobs and orchestration",
+          "file_count": 0
+        },
+        {
+          "name": "07.78 — Local and cloud deployment architecture",
+          "identifier": "07.78",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.78 — Local and cloud deployment architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.79 — Open-source technology evaluation",
+          "identifier": "07.79",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.79 — Open-source technology evaluation",
+          "file_count": 0
+        },
+        {
+          "name": "07.80 — AI provider selection and fallback architecture",
+          "identifier": "07.80",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.80 — AI provider selection and fallback architecture",
+          "file_count": 0
+        },
+        {
+          "name": "07.81 — Project and repository folder structure",
+          "identifier": "07.81",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.81 — Project and repository folder structure",
+          "file_count": 0
+        },
+        {
+          "name": "07.82 — Development environments and configuration",
+          "identifier": "07.82",
+          "path": "Part 07 — Technical Architecture & Existing Code Reuse/07.82 — Development environments and configuration",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 08 — Brand, Library & Creative Knowledge",
+      "path": "Part 08 — Brand, Library & Creative Knowledge",
+      "workstreams": [
+        {
+          "name": "08.83 — Complete brand identity system",
+          "identifier": "08.83",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.83 — Complete brand identity system",
+          "file_count": 5
+        },
+        {
+          "name": "08.84 — Digital asset management",
+          "identifier": "08.84",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.84 — Digital asset management",
+          "file_count": 0
+        },
+        {
+          "name": "08.85 — Intelligent templates and reusable components",
+          "identifier": "08.85",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.85 — Intelligent templates and reusable components",
+          "file_count": 0
+        },
+        {
+          "name": "08.86 — Reference and inspiration management",
+          "identifier": "08.86",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.86 — Reference and inspiration management",
+          "file_count": 0
+        },
+        {
+          "name": "08.87 — Fonts, styles, music and voice management",
+          "identifier": "08.87",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.87 — Fonts, styles, music and voice management",
+          "file_count": 0
+        },
+        {
+          "name": "08.88 — Projects, campaigns and creative history",
+          "identifier": "08.88",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.88 — Projects, campaigns and creative history",
+          "file_count": 0
+        },
+        {
+          "name": "08.89 — Performance learning and creative knowledge",
+          "identifier": "08.89",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.89 — Performance learning and creative knowledge",
+          "file_count": 0
+        },
+        {
+          "name": "08.90 — Search and resource discovery",
+          "identifier": "08.90",
+          "path": "Part 08 — Brand, Library & Creative Knowledge/08.90 — Search and resource discovery",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 09 — Security, Rights & Reliability",
+      "path": "Part 09 — Security, Rights & Reliability",
+      "workstreams": [
+        {
+          "name": "09.100 — AI cost, token and generation budgets",
+          "identifier": "09.100",
+          "path": "Part 09 — Security, Rights & Reliability/09.100 — AI cost, token and generation budgets",
+          "file_count": 0
+        },
+        {
+          "name": "09.101 — Logging, monitoring and observability",
+          "identifier": "09.101",
+          "path": "Part 09 — Security, Rights & Reliability/09.101 — Logging, monitoring and observability",
+          "file_count": 0
+        },
+        {
+          "name": "09.91 — Reference ownership and usage-rights rules",
+          "identifier": "09.91",
+          "path": "Part 09 — Security, Rights & Reliability/09.91 — Reference ownership and usage-rights rules",
+          "file_count": 3
+        },
+        {
+          "name": "09.92 — Inspired creation vs. authorized reconstruction",
+          "identifier": "09.92",
+          "path": "Part 09 — Security, Rights & Reliability/09.92 — Inspired creation vs. authorized reconstruction",
+          "file_count": 0
+        },
+        {
+          "name": "09.93 — Asset licensing and provenance",
+          "identifier": "09.93",
+          "path": "Part 09 — Security, Rights & Reliability/09.93 — Asset licensing and provenance",
+          "file_count": 0
+        },
+        {
+          "name": "09.94 — Authentication, permissions and collaboration",
+          "identifier": "09.94",
+          "path": "Part 09 — Security, Rights & Reliability/09.94 — Authentication, permissions and collaboration",
+          "file_count": 0
+        },
+        {
+          "name": "09.95 — Privacy and data protection",
+          "identifier": "09.95",
+          "path": "Part 09 — Security, Rights & Reliability/09.95 — Privacy and data protection",
+          "file_count": 0
+        },
+        {
+          "name": "09.96 — AI safety and responsible generation",
+          "identifier": "09.96",
+          "path": "Part 09 — Security, Rights & Reliability/09.96 — AI safety and responsible generation",
+          "file_count": 0
+        },
+        {
+          "name": "09.97 — Backup, recovery and disaster prevention",
+          "identifier": "09.97",
+          "path": "Part 09 — Security, Rights & Reliability/09.97 — Backup, recovery and disaster prevention",
+          "file_count": 2
+        },
+        {
+          "name": "09.98 — Error handling, retries and provider failures",
+          "identifier": "09.98",
+          "path": "Part 09 — Security, Rights & Reliability/09.98 — Error handling, retries and provider failures",
+          "file_count": 0
+        },
+        {
+          "name": "09.99 — Performance and resource management",
+          "identifier": "09.99",
+          "path": "Part 09 — Security, Rights & Reliability/09.99 — Performance and resource management",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 10 — Quality Assurance & Validation",
+      "path": "Part 10 — Quality Assurance & Validation",
+      "workstreams": [
+        {
+          "name": "10.102 — Master testing strategy",
+          "identifier": "10.102",
+          "path": "Part 10 — Quality Assurance & Validation/10.102 — Master testing strategy",
+          "file_count": 0
+        },
+        {
+          "name": "10.103 — Functionality-to-test traceability",
+          "identifier": "10.103",
+          "path": "Part 10 — Quality Assurance & Validation/10.103 — Functionality-to-test traceability",
+          "file_count": 0
+        },
+        {
+          "name": "10.104 — Graphic design quality standards",
+          "identifier": "10.104",
+          "path": "Part 10 — Quality Assurance & Validation/10.104 — Graphic design quality standards",
+          "file_count": 0
+        },
+        {
+          "name": "10.105 — Video, motion and audio quality standards",
+          "identifier": "10.105",
+          "path": "Part 10 — Quality Assurance & Validation/10.105 — Video, motion and audio quality standards",
+          "file_count": 0
+        },
+        {
+          "name": "10.106 — Brand consistency validation",
+          "identifier": "10.106",
+          "path": "Part 10 — Quality Assurance & Validation/10.106 — Brand consistency validation",
+          "file_count": 0
+        },
+        {
+          "name": "10.107 — AI output evaluation and reliability",
+          "identifier": "10.107",
+          "path": "Part 10 — Quality Assurance & Validation/10.107 — AI output evaluation and reliability",
+          "file_count": 0
+        },
+        {
+          "name": "10.108 — Reference reconstruction accuracy",
+          "identifier": "10.108",
+          "path": "Part 10 — Quality Assurance & Validation/10.108 — Reference reconstruction accuracy",
+          "file_count": 0
+        },
+        {
+          "name": "10.109 — User experience and accessibility testing",
+          "identifier": "10.109",
+          "path": "Part 10 — Quality Assurance & Validation/10.109 — User experience and accessibility testing",
+          "file_count": 0
+        },
+        {
+          "name": "10.110 — Integration and regression testing",
+          "identifier": "10.110",
+          "path": "Part 10 — Quality Assurance & Validation/10.110 — Integration and regression testing",
+          "file_count": 0
+        },
+        {
+          "name": "10.111 — Performance and security testing",
+          "identifier": "10.111",
+          "path": "Part 10 — Quality Assurance & Validation/10.111 — Performance and security testing",
+          "file_count": 0
+        },
+        {
+          "name": "10.112 — Release acceptance and approval gates",
+          "identifier": "10.112",
+          "path": "Part 10 — Quality Assurance & Validation/10.112 — Release acceptance and approval gates",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 11 — Development & Implementation Planning",
+      "path": "Part 11 — Development & Implementation Planning",
+      "workstreams": [
+        {
+          "name": "11.113 — P0 technical feasibility experiments",
+          "identifier": "11.113",
+          "path": "Part 11 — Development & Implementation Planning/11.113 — P0 technical feasibility experiments",
+          "file_count": 0
+        },
+        {
+          "name": "11.114 — P1, P2 and P3 priority classification",
+          "identifier": "11.114",
+          "path": "Part 11 — Development & Implementation Planning/11.114 — P1, P2 and P3 priority classification",
+          "file_count": 0
+        },
+        {
+          "name": "11.115 — Target-release slicing",
+          "identifier": "11.115",
+          "path": "Part 11 — Development & Implementation Planning/11.115 — Target-release slicing",
+          "file_count": 0
+        },
+        {
+          "name": "11.116 — Master development sequence",
+          "identifier": "11.116",
+          "path": "Part 11 — Development & Implementation Planning/11.116 — Master development sequence",
+          "file_count": 0
+        },
+        {
+          "name": "11.117 — Module-wise implementation plan",
+          "identifier": "11.117",
+          "path": "Part 11 — Development & Implementation Planning/11.117 — Module-wise implementation plan",
+          "file_count": 0
+        },
+        {
+          "name": "11.118 — Sprint and milestone planning",
+          "identifier": "11.118",
+          "path": "Part 11 — Development & Implementation Planning/11.118 — Sprint and milestone planning",
+          "file_count": 0
+        },
+        {
+          "name": "11.119 — Risk, assumptions and unresolved dependencies",
+          "identifier": "11.119",
+          "path": "Part 11 — Development & Implementation Planning/11.119 — Risk, assumptions and unresolved dependencies",
+          "file_count": 0
+        },
+        {
+          "name": "11.120 — Required resources, hardware and costs",
+          "identifier": "11.120",
+          "path": "Part 11 — Development & Implementation Planning/11.120 — Required resources, hardware and costs",
+          "file_count": 0
+        },
+        {
+          "name": "11.121 — Development standards and engineering rules",
+          "identifier": "11.121",
+          "path": "Part 11 — Development & Implementation Planning/11.121 — Development standards and engineering rules",
+          "file_count": 0
+        },
+        {
+          "name": "11.122 — Definition of Ready and Definition of Done",
+          "identifier": "11.122",
+          "path": "Part 11 — Development & Implementation Planning/11.122 — Definition of Ready and Definition of Done",
+          "file_count": 0
+        },
+        {
+          "name": "11.123 — Deployment and production release plan",
+          "identifier": "11.123",
+          "path": "Part 11 — Development & Implementation Planning/11.123 — Deployment and production release plan",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 12 — Project Governance & Documentation",
+      "path": "Part 12 — Project Governance & Documentation",
+      "workstreams": [
+        {
+          "name": "12.124 — Master architecture decision registry",
+          "identifier": "12.124",
+          "path": "Part 12 — Project Governance & Documentation/12.124 — Master architecture decision registry",
+          "file_count": 0
+        },
+        {
+          "name": "12.125 — Requirement approval and change control",
+          "identifier": "12.125",
+          "path": "Part 12 — Project Governance & Documentation/12.125 — Requirement approval and change control",
+          "file_count": 0
+        },
+        {
+          "name": "12.126 — Single source of truth architecture",
+          "identifier": "12.126",
+          "path": "Part 12 — Project Governance & Documentation/12.126 — Single source of truth architecture",
+          "file_count": 0
+        },
+        {
+          "name": "12.127 — Registry, mind map and workflow synchronization",
+          "identifier": "12.127",
+          "path": "Part 12 — Project Governance & Documentation/12.127 — Registry, mind map and workflow synchronization",
+          "file_count": 0
+        },
+        {
+          "name": "12.128 — Planning completeness verification",
+          "identifier": "12.128",
+          "path": "Part 12 — Project Governance & Documentation/12.128 — Planning completeness verification",
+          "file_count": 0
+        },
+        {
+          "name": "12.129 — Future extensibility and upgrade strategy",
+          "identifier": "12.129",
+          "path": "Part 12 — Project Governance & Documentation/12.129 — Future extensibility and upgrade strategy",
+          "file_count": 0
+        },
+        {
+          "name": "12.130 — Final planning approval checklist",
+          "identifier": "12.130",
+          "path": "Part 12 — Project Governance & Documentation/12.130 — Final planning approval checklist",
+          "file_count": 0
+        }
+      ]
+    },
+    {
+      "name": "Part 13 — Technology Intelligence & Research",
+      "path": "Part 13 — Technology Intelligence & Research",
+      "workstreams": [
+        {
+          "name": "13.01 — Technology Intelligence Master",
+          "identifier": "13.01",
+          "path": "Part 13 — Technology Intelligence & Research/13.01 — Technology Intelligence Master",
+          "file_count": 1
+        },
+        {
+          "name": "13.02 — Detailed Research Reports",
+          "identifier": "13.02",
+          "path": "Part 13 — Technology Intelligence & Research/13.02 — Detailed Research Reports",
+          "file_count": 10
+        },
+        {
+          "name": "13.03 — Technical Evidence",
+          "identifier": "13.03",
+          "path": "Part 13 — Technology Intelligence & Research/13.03 — Technical Evidence",
+          "file_count": 12
+        },
+        {
+          "name": "13.04 — Requirement Traceability",
+          "identifier": "13.04",
+          "path": "Part 13 — Technology Intelligence & Research/13.04 — Requirement Traceability",
+          "file_count": 6
+        },
+        {
+          "name": "13.05 — Proof of Concept & Testing",
+          "identifier": "13.05",
+          "path": "Part 13 — Technology Intelligence & Research/13.05 — Proof of Concept & Testing",
+          "file_count": 6
+        },
+        {
+          "name": "13.06 — Architecture & Decisions",
+          "identifier": "13.06",
+          "path": "Part 13 — Technology Intelligence & Research/13.06 — Architecture & Decisions",
+          "file_count": 1
+        },
+        {
+          "name": "13.07 — Version Archive",
+          "identifier": "13.07",
+          "path": "Part 13 — Technology Intelligence & Research/13.07 — Version Archive",
+          "file_count": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source_hashes": 16,
+  "function_ids": 1244,
+  "acceptance_ids": 1453,
+  "title_decisions": 80,
+  "counts": {
+    "59": 1,
+    "56": 9,
+    "58": 1,
+    "61": 1,
+    "62": 13,
+    "63": 2,
+    "64": 13,
+    "60": 2,
+    "67": 1,
+    "55": 16,
+    "66": 3,
+    "65": 18
+  },
+  "remaining": 1164,
+  "acceptance_flags": 1069,
+  "acceptance_adjudicated": 0,
+  "originals_unchanged": true
+}

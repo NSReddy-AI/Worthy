@@ -1,0 +1,12 @@
+﻿Source / coverage,State,Reason / action
+"PRO v1.1, original scope, WDC-001",Consulted,"Previously verified governing source copies; PRO §§27, 34–40 and Appendix A; WDC §§2–6"
+Project folder and historical source handover,Consulted,Folder listing and dated handover retrieved; historical C12 counts conflict
+RepoMind catalog,Consulted,Repository Master rows 2–13; recommendations remain secondary evidence
+RepoMind 4.0 guide,Consulted,"https://docs.google.com/document/d/1iPqr4xYatxvQ6DeXoyROSNUoB3WGJXlxXq--P3eb2D4/edit | Sections 01–02: personal usage assumptions, phased validation and evidence ladder. Device preferences are working assumptions."
+AIWO Universal Operating Protocol,Unrecovered,Exact-title Drive search returned no result
+Independent Resource Atlas v0.3,Unrecovered,Resource Atlas Drive title search returned no result
+Protected register and consolidated workbook,Consulted,"Local verified predecessor artifact; 2,697 IDs structurally rechecked against Part02"
+D69–D82 authority and eight expert lenses,Unrecovered,Exact source definitions unavailable
+Full Git ancestry and exhaustive source-body qualification,Partial,"Git direct path blocked by proxy; connector provided complete branch trees and head parents, selective bodies"
+File digests and submodule/LFS qualification,Partial,"Git object digest for each occurrence; raw-byte SHA256 of fetched text; LFS backing objects, pointer detection and submodule content pending"
+Dependency resolution and licenses,Partial,"Selected declarations inspected; lockfiles, transitive, vulnerability and license checks outstanding"

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "workbook_sha256": "a87bb66b95216f10ebea860c37fbc32f7feff0a9bf435895f6443aae7f9aa61f",
+  "worksheet_nonempty_cell_matches": {
+    "Functions": 15478,
+    "Acceptance": 16408,
+    "Sources": 42,
+    "Findings": 184,
+    "C02 Trace": 914,
+    "B07 QA": 28,
+    "C03 Trace": 1109,
+    "B08 QA": 24,
+    "C04 Trace": 1501,
+    "B09 QA": 24
+  },
+  "dashboard_values": {
+    "B4": "1244",
+    "C4": "261",
+    "D4": "983",
+    "B5": "1453",
+    "C5": "265",
+    "D5": "1188"
+  },
+  "dashboard_formulas": {
+    "B4": "COUNTA(Functions!A2:A1245)",
+    "C4": "COUNTIF(Functions!K2:K1245,\"Reviewed \u2014 proposed\")",
+    "D4": "B4-C4",
+    "B5": "COUNTA(Acceptance!A2:A1454)",
+    "C5": "COUNTIF(Acceptance!J2:J1454,\"Reviewed \u2014 proposed\")",
+    "D5": "B5-C5"
+  },
+  "reviewed_functions": 261,
+  "reviewed_acceptance": 265,
+  "prior_payloads_verified": 18,
+  "prior_non_C04_rows_unchanged": true,
+  "six_source_fingerprints_match": true,
+  "QA1": "Original record preservation and lineage checked",
+  "QA2": "Independent dashboard count from CSV matched cached formula cells; exact formulas checked; all non-dashboard cells compared; no error cells",
+  "limitation": "Static OOXML readback and independent formula arithmetic, not Excel runtime testing. No product tests."
+}

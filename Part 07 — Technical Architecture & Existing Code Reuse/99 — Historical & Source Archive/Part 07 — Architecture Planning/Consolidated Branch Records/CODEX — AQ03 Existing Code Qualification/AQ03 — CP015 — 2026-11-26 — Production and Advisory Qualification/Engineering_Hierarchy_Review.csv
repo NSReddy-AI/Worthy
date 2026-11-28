@@ -1,0 +1,121 @@
+﻿Family,Subsystem,Directory cluster,Distinct candidate bodies,Basis
+Creative production,"Canvas, layout and typography",app,2,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/e2e,3,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/public,18,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/src/design-system/legacy,2,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/src/ui,21,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/src/ui/journey,1,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",app/web/src,1,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",m5/tools,2,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",m5/visual_poster_studio,36,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",m5/visual_poster_tests,9,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/e1-editor-benchmark,4,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/gate5-hello-editor,2,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/gate5-hello-editor/scripts,3,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/gate5-hello-editor/src,3,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/gate5-hello-editor/src-tauri,1,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",research/gate5-hello-editor/src-tauri/src,2,Path triage; engine boundary unresolved
+Creative production,"Canvas, layout and typography",src/app,1,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app,1,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app/e2e,6,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app/src/core,4,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app/src/ui,17,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app/src/ui/journey,5,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,app/web/src,2,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,engine,2,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,m5/poster_render,4,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,m5/visual_poster_studio,1,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,motion-engine/prototype,1,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,motion-engine/supervisor/src,2,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,prototype,1,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,src/reel_studio,5,Path triage; engine boundary unresolved
+Creative production,Media production and delivery,tools,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/e2e,5,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/public,3,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/core,3,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/design-system,4,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/design-system/components,14,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/design-system/legacy,9,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/ui,91,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/ui/journey,18,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/src/ui/pages,18,Path triage; engine boundary unresolved
+Experience,Workspace and design system,app/web/src,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,design/tokens,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,m5/studio_manual_ui,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,m5/studio_png_sandbox,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,prototype,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,src/app,1,Path triage; engine boundary unresolved
+Experience,Workspace and design system,styles,2,Path triage; engine boundary unresolved
+Experience,Workspace and design system,tools/css,1,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app,1,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/e2e,3,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src-tauri/src,3,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src/ai,1,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src/ai/aiwo,11,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src/core,17,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src/ui,10,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,app/src/ui/pages,2,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,m5/media_analysis_agent,8,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,m5/media_analysis_agent_v2,5,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,m5/style_recipes,7,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,m5/tools,2,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,m5/visual_poster_studio,1,Path triage; engine boundary unresolved
+Intelligence,Provider and agent integration,tools,9,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/public,1,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/src/design-system/legacy,2,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/src/ui,12,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/src/ui/journey,1,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/src/ui/pages,4,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,app/web/src,4,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,brand/05_Brand_Tokens,1,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,m5/tools,3,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,prototype,4,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,styles,1,Path triage; engine boundary unresolved
+Knowledge,Brand and asset resources,tools,2,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",app/src/core,4,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",app/src/ui,2,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",app/web/src,3,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",m5/creative_core,5,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",m5/visual_poster_studio,4,Path triage; engine boundary unresolved
+Shared foundations,"Document, revision and storage",projects/2026-11-03_reel_002_development/source,4,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,.,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,app,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,app/src-tauri,6,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,app/src-tauri/src,13,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,app/web,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,engine,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,m5/tools,26,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,research/gate6-audit,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,tools,32,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,tools/css,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,tools/site,2,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,tools/tokens,1,Path triage; engine boundary unresolved
+Shared foundations,Platform and support,tools/visual,2,Path triage; engine boundary unresolved
+Unassigned,Unassigned,.,3,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app,13,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/e2e,77,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/e2e/visual,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/scripts,9,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src,13,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src/ai,4,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src/core,31,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src/design,2,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src/design-system,3,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/src/storage,5,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/web,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,app/web/src,18,Path triage; engine boundary unresolved
+Unassigned,Unassigned,design/qa,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,design/tokens,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,engine,27,Path triage; engine boundary unresolved
+Unassigned,Unassigned,m5/r1_tests,3,Path triage; engine boundary unresolved
+Unassigned,Unassigned,m5/studio_manual_ui,6,Path triage; engine boundary unresolved
+Unassigned,Unassigned,m5/studio_media_workflow,5,Path triage; engine boundary unresolved
+Unassigned,Unassigned,m5/studio_png_sandbox,8,Path triage; engine boundary unresolved
+Unassigned,Unassigned,prototype,14,Path triage; engine boundary unresolved
+Unassigned,Unassigned,prototype/docs,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,research/gate6-audit,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,src/app,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,src/app/api/ideas,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,src/app/api/ideas/[id],1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,src/app/api/plans,1,Path triage; engine boundary unresolved
+Unassigned,Unassigned,src/lib,2,Path triage; engine boundary unresolved

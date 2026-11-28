@@ -1,0 +1,1 @@
+CP012 adds six pinned findings on portable library rights, draft export, audio, subtitle timing, creative approval and coaching. The approved-reviewer and final render-profile receipt issuance remain open. Draft export has a separate one-time revision-bound token. The new source links are scoped observations and carry no runtime qualification. Technical approval remains HOLD.

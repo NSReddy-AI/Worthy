@@ -1,0 +1,27 @@
+{
+  "mandate": "WORTHY-P07-CODEX-AQ03-001",
+  "checkpoint": "WORTHY-P07-IAQ-CP005",
+  "status": "PARTIAL",
+  "technical_approval": "HOLD",
+  "branches": {
+    "Ideafrme": 11,
+    "WORTHY_CREATIVE_STUDIO": 5,
+    "worthy-ai-studio": 47
+  },
+  "occurrences": 24908,
+  "distinct_git_blobs": 1775,
+  "cross_repo_blobs": 233,
+  "pinned_files_read": 74,
+  "unique_bodies_read": 69,
+  "new_unique_bodies": 48,
+  "dependency_filename_pattern_blobs": 36,
+  "dependency_blobs_read": 36,
+  "npm_lock_entries": 1285,
+  "E3_evidence_rows": 29,
+  "requirement_links": 15,
+  "acceptance_direct_links": 0,
+  "preserved_functionality": 1244,
+  "preserved_acceptance": 1453,
+  "runtime_tests": 0,
+  "next": "WORTHY-P07-IAQ-CP006"
+}

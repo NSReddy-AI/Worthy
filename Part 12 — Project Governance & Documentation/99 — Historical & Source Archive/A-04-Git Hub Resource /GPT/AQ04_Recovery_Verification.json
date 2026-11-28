@@ -1,0 +1,53 @@
+{
+  "approval": "AIWO-AQ04-AUTH-001",
+  "approved_zip_sha256": "e44f907413d6a1a439a80fd0fb0f4302e8a1b958de21a7c3dd0e5b265eaa6db4",
+  "approved_document_sha256": {
+    "AIWO-P07-INDEX-R1.0.docx": "565334187f50433e78ac7c8c0fff27584034b831891b9bdbb5f826e42b123606",
+    "AIWO-AQ04-MEP-v1.1.docx": "cb10f2c26f1ae2cf7cebc177ef1125c58e4a94f85e3aecf5b80418d7627bda34"
+  },
+  "archive_sha256": "b2732169371588f1ea7ddb171d19f99e1ffce2b5788584da313d140ca466b59c",
+  "archive_bytes": 667654296,
+  "manifest_entries_verified": 461,
+  "prior_archive_sha256": "c60458bc9e962ab0011425640d7fd6076c81eb3de8022b4380e21ef0a0fbdff2",
+  "prior_archive_copy": "Six unchanged prior parts plus prior part07 saved before update",
+  "parts": {
+    "AQ04_Recovery_Package.zip.part01": "d0ade6b640c86c7eee52315ad234f85113b1a5bd642260863b4f26f89018a5d6",
+    "AQ04_Recovery_Package.zip.part02": "0bead94281e970f5cca8b491ca13e86918a5f6297bcbe1545a558b70d857ca32",
+    "AQ04_Recovery_Package.zip.part03": "0fe30af82e865a17b884a59118571870582830ebf0c05c930bedcf2ef11379ee",
+    "AQ04_Recovery_Package.zip.part04": "9e6f622ba5a23020cedec61ae335bfadce61e35a161ec297d9a3e0f676ded4cf",
+    "AQ04_Recovery_Package.zip.part05": "28deed34ae5da92278f217335c6a84dd618fef777349ef7cf439e2f30e823701",
+    "AQ04_Recovery_Package.zip.part06": "489b4cb1867239bb5508f78bda960195478678ad3fb55ecc99c9bbb2d451d148",
+    "AQ04_Recovery_Package.zip.part07": "0104c4983f0e3a5000d63d985895c50237820b4f23238011eaf1fbeb6848ba17"
+  },
+  "phase": "AQ04 research closed under approved MEP v1.1. Full technical qualification and outstanding original historical recovery remain open.",
+  "drive_files": {
+    "AQ04_Recovery_Package.zip.sha256": "1Hj66mvanwEa9Z7DRNBPdnWRWfDMRRJRF",
+    "AQ04_Recovery_Parts.sha256": "1bBDfvMcvij4yuYb1_ExV9rRh9EMs0XKd",
+    "AQ04_Outstanding_Qualification_and_Closure_Register.xlsx": "1WfDkC9fNvLCO0KYtyXv1ueDCgX_lcUTx",
+    "AQ04_Technical_Decision_Register.xlsx": "182Ma_GxMdOu40--VLk_jcBJ6wusJ_y-h",
+    "AQ04_Recovery_Package.zip.part07": "1bERs44V4b4H9AqI6Chur2s_hiHqhfa3i",
+    "AQ04_Final_Excel_Master.xlsx": "1JJEJ2MRms5aZU1urV_6XvE9xrt99wBiN",
+    "AQ04_Final_PowerPoint_Visual_Master.pptx": "1BqoiJ_bJAINqNuEdh6MMC2wWAC9Ly32s",
+    "AIWO-AQ04-Approved-Authority-Recovery.zip": "1vYRIJvlpzuLZuGS_u1iZv-soNcBrR8_B",
+    "AQ04_Recovery_Verification.json": "1yiE1BhUVmCrDsiKNgCjYr3h5AQsW8F42",
+    "AQ04_Recovery_Package.zip.part06": "1lk2Ok8y_4-uquBGE4S2TTJtYbqjSQIS7",
+    "AQ04_Recovery_Package.zip.part04": "1ANfR-9JxEPHEDbuZTK3qEwNPkI9JqIYp",
+    "AQ04_Recovery_Package.zip.part02": "14az1CpbWxZyGGci-zqDFayl4ZYSWNwm7",
+    "AQ04_Recovery_Package.zip.part03": "1mI9gRjfYR8Am_NpVysOvkviM3Qujc86e",
+    "AQ04_Recovery_Package.zip.part05": "1zm3l5tYfLPE_SXgOi-0hvjH581rGcPQv",
+    "AQ04_Recovery_Package.zip.part01": "1uvZaWVaID5b8o84BoDcZfrvLck00F7HX"
+  },
+  "restored_git_refs": {
+    "Ideafrme": 16,
+    "WORTHY_CREATIVE_STUDIO": 9,
+    "worthy-ai-studio": 90
+  },
+  "office_sha256": {
+    "AQ04_Outstanding_Qualification_and_Closure_Register.xlsx": "89c99a4e6fd98a57f88c7f13f65de0f7c31e318613050a75b7a9d1be1708318c",
+    "AQ04_Technical_Decision_Register.xlsx": "4dd6745446b5af47d9d078783d5af5e87cf0d1e29305e3fe72f700a94f01136b",
+    "AQ04_Final_Excel_Master.xlsx": "bcaff62ce893a2f08dcffdca1d7e45b84126f64395d8d6ce21bd0099b14823e3",
+    "AQ04_Final_PowerPoint_Visual_Master.pptx": "a722640b1e273fc92a22869b3257cf8ef39a08336866a89d2bb7fafde2cdef1d"
+  },
+  "verified_utc": "2026-11-26T16:53:36.961107+00:00",
+  "verification_scope": "Fresh Drive readback of approved package and all seven recovery parts. Six unchanged parts were streamed and hashed again and their verified cached bytes joined with the newly retrieved seventh part. Reassembly matched the published digest, all member SHA-256 entries verified, and the exact byte-equivalent archive restored into isolated Office and Git fixtures. Application rebuild, independent storage, production and device validation are outside this proof."
+}

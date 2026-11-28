@@ -1,0 +1,143 @@
+﻿ID,Resource,Category,Canonical link,Origin,Research stage,Test stage,Install stage,License verification,Duplicate verification,Approval
+WT-001,Hermes Agent,AI assistant,https://github.com/NousResearch/hermes-agent,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-002,OpenClaw,AI assistant,https://github.com/openclaw/openclaw,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-003,Nod,Automation,https://github.com/n8n-io/nod,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-004,OpenPencil,Design editor,https://github.com/open-pencil/open-pencil,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-005,HarfBuzz,Shaping,https://github.com/harfbuzz/harfbuzz,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-006,FFmpeg,Media,https://github.com/FFmpeg/FFmpeg,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-007,MarkItDown,Documents,https://github.com/microsoft/markitdown,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-008,API Anything,Automation,https://github.com/goodnight000/api-anything,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-009,cstack,Learning,https://github.com/goodnight000/cstack,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-010,FFmpeg Skill,Media automation,https://github.com/kajisho5/ffmpeg-skill,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-011,Stickman Video Director,Animation,https://github.com/kaomei/stickman-video-director,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-012,OpenMontage,Video,https://github.com/OpenMontageInc/OpenMontage,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-013,ProseMirror,Rich text,https://github.com/ProseMirror,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-014,Fontkit,Font inspection,https://github.com/foliojs/fontkit,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-015,Penpot,Design editor,https://github.com/penpot/penpot,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-016,Fabric.js,Canvas,https://github.com/fabricjs/fabric.js,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-017,Konva,Canvas,https://github.com/konvajs/konva,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-018,Skia,Rendering,https://github.com/google/skia,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-019,PixiJS,Rendering,https://github.com/pixijs/pixijs,Original 35,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-020,Lottie,Animation,https://github.com/airbnb/lottie-web,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-021,Theatre.js,Animation,https://github.com/theatre-js/theatre,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-022,OpenTimelineIO,Video,https://github.com/AcademySoftwareFoundation/OpenTimelineIO,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-023,Kdenlive,Video editor,https://kdenlive.org/,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-024,Blender,3D,https://github.com/blender/blender,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-025,Whisper,Speech,https://github.com/openai/whisper,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-026,SAM2,Segmentation,https://github.com/facebookresearch/sam2,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-027,rembg,Background removal,https://github.com/danielgatis/rembg,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-028,ComfyUI,Generation,https://github.com/Comfy-Org/ComfyUI,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-029,OpenCV,Vision,https://github.com/opencv/opencv,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-030,Yjs,Sync,https://github.com/yjs/yjs,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-031,SQLite,Storage,https://sqlite.org/,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-032,LanceDB,Storage,https://github.com/lancedb/lancedb,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-033,Tauri,App shell,https://github.com/tauri-apps/tauri,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-034,Radix UI,UI,https://github.com/radix-ui/primitives,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-035,Lucide,Icons,https://github.com/lucide-icons/lucide,Original 35,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-036,LangGraph,Orchestration,https://github.com/langchain-ai/langgraph,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-037,Pydantic AI,Orchestration,https://github.com/pydantic/pydantic-ai,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-038,MLX-VLM,Local AI,https://github.com/Neywa-Labs/mlx-vlm,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-039,MLX LM,Local AI,https://github.com/ml-explore/mlx-lm,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-040,Graphite,Procedural design,https://github.com/GraphiteEditor/Graphite,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-041,Inkscape,Vector,https://inkscape.org/,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-042,Scribus,Print,https://www.scribus.net/,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-043,GIMP,Raster,https://www.gimp.org/,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-044,Krita,Raster,https://krita.org/,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-045,SVGEdit,Vector,https://github.com/SVG-Edit/svgedit,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-046,Suika,Vector,https://github.com/F-star/suika,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-047,Excalidraw,Sketching,https://github.com/excalidraw/excalidraw,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-048,Tiptap,Rich text,https://github.com/ueberdosis/tiptap,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-049,FreeType,Fonts,https://freetype.org/,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-050,ICU,Unicode,https://github.com/unicode-org/icu,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-051,Pango,Layout,https://gitlab.gnome.org/GNOME/pango,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-052,Raqm,Layout,https://github.com/HOST-Oman/libraqm,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-053,FontTools,Fonts,https://github.com/fonttools/fonttools,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-054,FontBakery,Font QA,https://github.com/fonttools/fontbakery,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-055,Noto Fonts,Fonts,https://github.com/notofonts,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-056,Typst,Typesetting,https://github.com/typst/typst,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-057,libass,Subtitles,https://github.com/libass/libass,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-058,FontForge,Fonts,https://github.com/fontforge/fontforge,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-059,FriBiDi,Unicode,https://github.com/fribidi/fribidi,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-060,SkParagraph,Layout,https://github.com/google/skia/tree/main/modules/skparagraph,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-061,Playwright,Automation,https://github.com/microsoft/playwright,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-062,MLT,Video,https://github.com/mltframework/mlt,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-063,whisper.cpp,Speech,https://github.com/ggml-org/whisper.cpp,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-064,Docling,Documents,https://github.com/docling-project/docling,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-065,Reka UI,UI,https://github.com/unovue/reka-ui,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-066,llama.cpp,Local AI,https://github.com/ggml-org/llama.cpp,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-067,MLX,Local AI,https://github.com/ml-explore/mlx,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-068,OpenColorIO,Color,https://github.com/AcademySoftwareFoundation/OpenColorIO,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-069,resvg,Vector,https://github.com/linebender/resvg,Additional discovery,Researched,Not tested,Not installed,Pending,Pending,HOLD
+WT-070,OpenUSD,3D,https://github.com/PixarAnimationStudios/OpenUSD,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-071,PaddleOCR,OCR,https://github.com/PaddlePaddle/PaddleOCR,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-072,Piper,Speech,https://github.com/OHF-Voice/piper1-gpl,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-073,libvips,Raster,https://github.com/libvips/libvips,Additional discovery,Preliminary lead,Not tested,Not installed,Pending,Pending,HOLD
+WT-074,FLUX.2,Image model,https://github.com/black-forest-labs/flux2,B04 discovery,Researched,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-075,MFlux,Mac runtime,https://github.com/mflux-community/mflux,B04 discovery,Researched,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-076,ComfyUI-RMBG,Workflow extension,https://github.com/1038lab/ComfyUI-RMBG,B04 discovery,Researched,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-077,Diffusers,Model runtime,https://github.com/huggingface/diffusers,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-078,SAM3,Segmentation,https://github.com/facebookresearch/sam3,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-079,BiRefNet,Matting,https://github.com/ZhengPeng7/BiRefNet,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-080,GEGL,Raster processing,https://gegl.org/,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-081,Krita AI Diffusion,AI editing,https://github.com/Acly/krita-ai-diffusion,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-082,Real-ESRGAN,Restoration,https://github.com/xinntao/Real-ESRGAN,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-083,LaMa,Inpainting,https://github.com/advimman/lama,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-084,Grounding DINO,Visual grounding,https://github.com/IDEA-Research/GroundingDINO,B04 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook identity checked; catalog pending,HOLD
+WT-085,OpenVideo,Browser editor,https://docs.openvideo.dev/,B05 discovery,Researched documentation,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-086,Cutiva,Browser editor,https://github.com/cutiva-dev/cutiva,B05 discovery,Researched documentation,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-087,Mediabunny,Browser media,https://github.com/Vanilagy/mediabunny,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-088,Motion Canvas,Motion graphics,https://github.com/motion-canvas/motion-canvas,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-089,Wan2.2,Video model,https://github.com/Wan-Video/Wan2.2,B05 discovery,Researched documentation,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-090,LTX-2,Video model,https://github.com/Lightricks/LTX-2,B05 discovery,Researched documentation,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-091,HunyuanVideo 1.5,Video model,https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-092,LongCat-Video,Video model,https://github.com/meituan-longcat/LongCat-Video,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-093,PySceneDetect,Footage analysis,https://github.com/Breakthrough/PySceneDetect,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-094,RNNoise,Audio,https://github.com/xiph/rnnoise,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-095,Demucs,Audio,https://github.com/facebookresearch/demucs,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-096,Indic Parler-TTS,Speech,https://huggingface.co/ai4bharat/indic-parler-tts,B05 discovery,Discovery lead,Not tested,Not installed,Pending,Existing workbook/catalog name and URL screened; aliases pending,HOLD
+WT-097,Docling.rs,Documents,https://github.com/docling-project/docling.rs,B06 discovery,Researched,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-098,MinerU,Documents,https://github.com/opendatalab/MinerU,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-099,Marker,Documents,https://github.com/datalab-to/marker,B06 discovery,Researched,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-100,Surya,OCR,https://github.com/datalab-to/surya,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-101,olmOCR,OCR,https://github.com/allenai/olmocr,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-102,Pandoc,Conversion,https://github.com/jgm/pandoc,B06 discovery,Researched,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-103,LibreOffice,Office,https://github.com/LibreOffice/core,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-104,PDF.js,Viewer,https://github.com/mozilla/pdf.js,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-105,Tesseract,OCR,https://github.com/tesseract-ocr/tesseract,B06 discovery,Researched,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-106,OCRmyPDF,OCR,https://github.com/ocrmypdf/OCRmyPDF,B06 discovery,Researched,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-107,Zotero,Research,https://github.com/zotero/zotero,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-108,Paperless-ngx,Archive,https://github.com/paperless-ngx/paperless-ngx,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-109,Haystack,Retrieval,https://github.com/deepset-ai/haystack,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-110,LightRAG,Retrieval,https://github.com/HKUDS/LightRAG,B06 discovery,Discovery lead,Not tested,Not installed,Pending,Workbook URL/name screened; alias audit pending,HOLD
+WT-111,MCP,Protocol,https://github.com/modelcontextprotocol/modelcontextprotocol,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-112,OpenAPI,Protocol,https://github.com/OAI/OpenAPI-Specification,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-113,Agent Skills,Skills,https://agentskills.io/,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-114,Stagehand,Browser,https://github.com/browserbase/stagehand,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-115,Browser Use,Browser,https://github.com/browser-use/browser-use,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-116,Temporal,Workflow,https://github.com/temporalio/temporal,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-117,DBOS,Workflow,https://github.com/dbos-inc/dbos-transact-py,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-118,Restate,Workflow,https://github.com/restatedev/restate,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-119,Prefect,Workflow,https://github.com/PrefectHQ/prefect,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-120,Node-RED,Workflow,https://github.com/node-red/node-red,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-121,Activepieces,Workflow,https://github.com/activepieces/activepieces,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-122,n8n,Workflow,https://github.com/n8n-io/n8n,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-123,Windmill,Workflow,https://github.com/windmill-labs/windmill,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-124,FastMCP,Protocol SDK,https://github.com/jlowin/fastmcp,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-125,Open Policy Agent,Security,https://github.com/open-policy-agent/opa,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-126,MCP Registry,Discovery,https://github.com/modelcontextprotocol/registry,B07 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-127,Capacitor,App shell,https://github.com/ionic-team/capacitor,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-128,Vue,UI,https://github.com/vuejs/core,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-129,Svelte,UI,https://github.com/sveltejs/svelte,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-130,Automerge,Sync,https://github.com/automerge/automerge,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-131,PowerSync,Sync,https://github.com/powersync-ja,B08 discovery,Researched,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-132,ElectricSQL,Sync,https://github.com/electric-sql/electric,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-133,Dexie.js,Storage,https://github.com/dexie/Dexie.js,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-134,sqlite-vec,Storage,https://github.com/asg017/sqlite-vec,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-135,PostgreSQL,Storage,https://www.postgresql.org/,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-136,DuckDB,Analytics,https://github.com/duckdb/duckdb,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-137,MLX Swift,Local AI,https://github.com/ml-explore/mlx-swift,B08 discovery,Researched,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-138,Ollama,Local AI,https://github.com/ollama/ollama,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-139,ONNX Runtime,Local AI,https://github.com/microsoft/onnxruntime,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-140,FastAPI,Backend,https://github.com/fastapi/fastapi,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-141,restic,Backup,https://github.com/restic/restic,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD
+WT-142,OpenTelemetry,Diagnostics,https://github.com/open-telemetry/opentelemetry-specification,B08 discovery,Discovery lead,Not tested,Not installed,Pending,Exact URL/name screened; aliases pending,HOLD

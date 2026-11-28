@@ -1,0 +1,410 @@
+/* Worthy app design system — copied verbatim from app/src/design-system (feature/m0-helper-prototype @5244446): tokens.css, base.css, controls.css, .ds-next from frame.css */
+/* ==========================================================================
+   WORTHY DESIGN SYSTEM · TOKENS — the single source of truth for the interface.
+
+   Every colour, font, size, corner, shadow, glass effect and motion speed the
+   app uses is defined HERE, once, for light and dark. Components and screens
+   only ever read these variables.
+
+   Interface only: posters, videos and exports are drawn on the canvas from the
+   project's own data and never read these tokens.
+
+   Where to change things (plain words) — see design-system/README.md:
+     Global font ......... --ds-font-base
+     Text sizes .......... --ds-fs-*      (one scale; roles below)
+     Colours ............. section 2 (light) and 3 (dark)
+     Selected look ....... --ds-sel-*
+     Glass ............... --ds-glass-*, --ds-bar-*
+     Corners ............. --ds-r-*
+     Motion .............. --ds-dur-*, --ds-ease*
+   ========================================================================== */
+
+/* 1. FOUNDATION (same in both themes) ------------------------------------ */
+:root {
+  /* Typography — change --ds-font-base and every element follows
+     (headings, body, controls, menus, dialogs, form fields). */
+  --ds-font-base: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Telugu', sans-serif;
+  --ds-font-heading: var(--ds-font-base);
+  --ds-font-body: var(--ds-font-base);
+  --ds-font-control: var(--ds-font-base);
+  --ds-font-telugu: 'Noto Sans Telugu', var(--ds-font-base);
+  --ds-font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Type scale (rem; the root size is --ds-root) */
+  --ds-root: 107.5%;
+  --ds-fs-floor: .8125rem;    /* 13 · smallest text anywhere */
+  --ds-fs-caption: .8125rem;  /* 13 · captions, badges */
+  --ds-fs-label: .875rem;     /* 14 · labels, controls */
+  --ds-fs-body: .9375rem;     /* 15 · body */
+  --ds-fs-em: 1rem;           /* 16 · emphasised body */
+  --ds-fs-section: 1.25rem;   /* 20 · panel titles */
+  --ds-fs-title: 1.75rem;     /* 28 · page titles */
+  --ds-fs-hero: clamp(2.6rem, 4.6vw, 4.1rem); /* Home headline */
+  --ds-fw-light: 300; --ds-fw-reg: 400; --ds-fw-med: 500; --ds-fw-bold: 600;
+  --ds-lh-tight: 1.1; --ds-lh-snug: 1.3; --ds-lh-body: 1.5;
+  --ds-track-hero: -.025em; --ds-track-title: -.015em; --ds-track-caps: .22em;
+
+  /* Space (4px base) */
+  --ds-s1: 4px; --ds-s2: 8px; --ds-s3: 12px; --ds-s4: 16px; --ds-s5: 24px; --ds-s6: 32px; --ds-s7: 48px; --ds-s8: 72px;
+
+  /* Control and layout sizes */
+  --ds-ctl-sm: 30px;          /* small buttons, tokens */
+  --ds-ctl: 36px;             /* default control */
+  --ds-ctl-lg: 44px;          /* primary actions */
+  --ds-bar-h: 52px;           /* floating bars */
+  --ds-bar-pad: 6px;
+  --ds-bar-item: 40px;
+  --ds-dock-item: 44px;
+  --ds-ribbon-h: 54px;
+  --ds-frame-top: 86px;       /* content starts below the top bars */
+  --ds-frame-side: 104px;     /* content starts right of the dock */
+  --ds-frame-gap: 16px;       /* gap between panels and edges */
+  --ds-frame-bottom: 96px;    /* content ends above the next-action bar */
+  --ds-panel-side: 380px;     /* right-hand panel width */
+  --ds-panel-dock: 360px;     /* docked editor panels (AIWO, Brand) */
+
+  /* Corners */
+  --ds-r-xs: 8px; --ds-r-sm: 10px; --ds-r-ctl: 12px; --ds-r-md: 16px; --ds-r-card: 18px;
+  --ds-r-panel: 22px; --ds-r-bar: 26px; --ds-r-lg: 28px; --ds-r-pill: 999px;
+
+  /* Icons — one family (Lucide), one stroke */
+  --ds-icon-sm: 18px; --ds-icon-md: 20px; --ds-icon-lg: 24px; --ds-icon-stroke: 1.6; --ds-icon-stroke-fine: 1.35;
+  --ds-icon-scale: 1.125;
+
+  /* Motion — calm, settled, a little slow; never pops */
+  --ds-ease: cubic-bezier(.22, 1, .36, 1);       /* entrances, hovers */
+  --ds-ease-exit: cubic-bezier(.4, 0, 1, 1);     /* exits */
+  --ds-ease-spring: cubic-bezier(.2, 1.25, .35, 1);
+  --ds-dur-hover: 180ms;
+  --ds-dur-grow: 160ms;   /* text fields growing line by line */
+  --ds-dur-in: 320ms;
+  --ds-dur-out: 220ms;
+  --ds-dur-panel: 380ms;
+  --ds-dur-glide: 460ms;
+  --ds-dur-tooltip-delay: 320ms;
+  --ds-shift: 8px;
+  --ds-scale-in: .97;
+
+  /* Shadows under artwork previews and small raised things (same in both themes) */
+  --ds-art-shadow: 0 2px 6px rgba(0,0,0,.12), 0 18px 40px -16px rgba(0,0,0,.35);
+  --ds-art-shadow-sm: 0 3px 8px rgba(0,0,0,.18);
+  --ds-knob-shadow: 0 1px 3px rgba(0,0,0,.25);
+  --ds-tile-shadow: 0 1px 2px rgba(0,0,0,.05), 0 8px 18px -10px rgba(0,0,0,.18);
+  --ds-veil: rgba(127,127,127,.25);
+  --ds-dot-ring: 0 0 0 2px rgba(0,0,0,.15);
+
+  /* Layers */
+  --ds-z-flow: 16; --ds-z-fade: 15; --ds-z-top: 25; --ds-z-menu: 30; --ds-z-dialog: 60; --ds-z-toast: 80;
+
+  /* Status (same hue in both themes; dark lifts them below) */
+  --ds-ok: #1F8A4C; --ds-warn: #B26A00; --ds-err: #B42318; --ds-rec: #E5484D;
+}
+
+/* 2. LIGHT THEME ---------------------------------------------------------- */
+:root, .at[data-theme="light"] {
+  --ds-page: #F5F5F5;
+  --ds-panel: #FFFFFF;
+  --ds-raised: #FFFFFF;
+  --ds-menu: #FFFFFF;
+  --ds-sunken: #EFEFEF;
+  --ds-canvas: #E9E9E9;
+  --ds-text: #111111;
+  --ds-text-2: #4D4D4D;
+  --ds-text-3: #666666;
+  --ds-icon: #111111;
+  --ds-line: rgba(0,0,0,.18);
+  --ds-line-soft: rgba(0,0,0,.07);
+  --ds-fill: #EAEAEA;
+  --ds-fill-hover: #E0E0E0;
+  --ds-hover: rgba(0,0,0,.05);
+  --ds-scrim: rgba(10,10,10,.32);
+  --ds-ring: #111111;
+  --ds-quiet: #F4F4F5;
+  --ds-quiet-line: #D4D4D8;
+
+  /* Selected + primary (glossy black) */
+  --ds-sel-bg: linear-gradient(180deg, #3a3a3a 0%, #111 60%, #000 100%);
+  --ds-sel-ink: #FFFFFF;
+  --ds-sel-edge: inset 0 1px 0 rgba(255,255,255,.22), 0 2px 6px rgba(0,0,0,.22);
+  --ds-sel-soft: rgba(10,10,10,.05);
+  --ds-sel-tint: rgba(10,10,10,.08);
+  --ds-sel-line: #0A0A0A;
+  --ds-primary-hover: #2A2A2A;
+  --ds-cta-bg: var(--ds-sel-bg); --ds-cta-ink: var(--ds-sel-ink); --ds-cta-edge: var(--ds-sel-edge);
+
+  /* Glass: floating bars and panels */
+  --ds-bar-bg: linear-gradient(180deg, rgba(255,255,255,.97) 0%, rgba(250,250,250,.93) 100%);
+  --ds-bar-edge: inset 0 1px 0 rgba(255,255,255,1), inset 0 -1px 0 rgba(0,0,0,.04), 0 0 0 1px rgba(0,0,0,.06);
+  --ds-bar-line: rgba(0,0,0,.07);
+  --ds-bar-shadow: 0 1px 1px rgba(0,0,0,.04), 0 6px 14px rgba(0,0,0,.06), 0 18px 36px -12px rgba(0,0,0,.12);
+  --ds-glass-bg: rgba(255,255,255,.96);
+  --ds-glass-blur: blur(24px) saturate(1.6);
+  --ds-panel-shadow: 0 1px 1px rgba(0,0,0,.04), 0 12px 40px rgba(0,0,0,.10);
+  --ds-pop-shadow: 0 2px 4px rgba(0,0,0,.06), 0 18px 40px -14px rgba(0,0,0,.2);
+  --ds-stage-dots: radial-gradient(rgba(0,0,0,.07) 1px, transparent 1.2px) 0 0 / 18px 18px;
+  --ds-ok-ink: #1F8A4C; --ds-warn-ink: #B26A00; --ds-err-ink: #B42318;
+}
+
+/* 3. DARK THEME (deep black, never grey) ---------------------------------- */
+html[data-theme="dark"], [data-theme="dark"], .at[data-theme="dark"] {
+  /* Premium black: true black page, panels lifted only slightly, hairline edges (owner, 19 Nov) */
+  --ds-page: #050505;
+  --ds-panel: #0E0E0F;
+  --ds-raised: #151516;
+  --ds-menu: #161617;
+  --ds-sunken: #000000;
+  --ds-canvas: #000000;
+  --ds-text: #F5F5F5;
+  --ds-text-2: #BDBDC2;
+  --ds-text-3: #94949A;
+  --ds-icon: #F5F5F5;
+  --ds-line: rgba(255,255,255,.14);
+  --ds-line-soft: rgba(255,255,255,.07);
+  --ds-fill: rgba(255,255,255,.06);
+  --ds-fill-hover: rgba(255,255,255,.10);
+  --ds-hover: rgba(255,255,255,.07);
+  --ds-scrim: rgba(0,0,0,.72);
+  --ds-ring: #F5F5F5;
+  --ds-quiet: #121214;
+  --ds-quiet-line: #2A2A2E;
+
+  /* Selected = a lifted dark surface with white text. White is kept for the one main action (CTA). */
+  --ds-sel-bg: linear-gradient(180deg, #2C2C2F 0%, #1D1D20 100%);
+  --ds-sel-ink: #FFFFFF;
+  --ds-sel-edge: inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px rgba(255,255,255,.10);
+  --ds-sel-soft: rgba(250,250,250,.05);
+  --ds-sel-tint: rgba(250,250,250,.08);
+  --ds-sel-line: #FAFAFA;
+  --ds-primary-hover: #E6E6E6;
+  --ds-cta-bg: linear-gradient(180deg, #FFFFFF 0%, #ECECEC 100%);
+  --ds-cta-ink: #0A0A0A;
+  --ds-cta-edge: inset 0 1px 0 #FFFFFF, 0 2px 10px rgba(0,0,0,.6);
+
+  --ds-bar-bg: linear-gradient(180deg, rgba(22,22,24,.94) 0%, rgba(12,12,13,.94) 100%);
+  --ds-bar-edge: inset 0 1px 0 rgba(255,255,255,.06), 0 0 0 1px rgba(255,255,255,.08);
+  --ds-bar-line: rgba(255,255,255,.08);
+  --ds-bar-shadow: 0 1px 1px rgba(0,0,0,.6), 0 10px 24px rgba(0,0,0,.6);
+  --ds-glass-bg: rgba(16,16,17,.97);
+  --ds-panel-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 16px 48px rgba(0,0,0,.6);
+  --ds-pop-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 20px 44px -16px rgba(0,0,0,.9);
+  --ds-stage-dots: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1.2px) 0 0 / 18px 18px;
+  --ds-ok-ink: #3CCB7F; --ds-warn-ink: #F0A43A; --ds-err-ink: #F97066;
+  color-scheme: dark;
+}
+
+/* 4. REDUCED MOTION — every animation in the app reads these durations ---- */
+@media (prefers-reduced-motion: reduce) {
+  :root, [data-theme] { --ds-dur-hover: 0ms; --ds-dur-grow: 0ms; --ds-dur-in: 0ms; --ds-dur-out: 0ms; --ds-dur-panel: 0ms; --ds-dur-glide: 0ms; --ds-shift: 0px; --ds-scale-in: 1; }
+}
+
+/* 5. BRIDGE — older stylesheets use these names. They are NOT values of their
+   own: every one points at a design-system token above, so the older screens
+   follow the system automatically. Do not add literal values here. -------- */
+:root, [data-theme], .at, .glass-shell {
+  --font: var(--ds-font-base); --font-display: var(--ds-font-heading); --font-display-weight: var(--ds-fw-bold);
+  --fs-2xs: var(--ds-fs-floor); --fs-xs: var(--ds-fs-body); --fs-sm: var(--ds-fs-body); --fs-md: var(--ds-fs-em); --fs-lg: var(--ds-fs-section); --fs-xl: var(--ds-fs-title); --fs-hero: clamp(2rem, 4vw, 2.5rem);
+  --fw-light: var(--ds-fw-light); --fw-reg: var(--ds-fw-reg); --fw-med: var(--ds-fw-med);
+  --w-root: var(--ds-root); --w-type-floor: var(--ds-fs-floor); --w-ctl: var(--ds-ctl); --w-ctl-primary: var(--ds-ctl-lg); --w-bar: 46px; --w-ribbon: var(--ds-ribbon-h); --w-icon-scale: var(--ds-icon-scale);
+  --s1: var(--ds-s1); --s2: var(--ds-s2); --s3: var(--ds-s3); --s4: var(--ds-s4); --s5: var(--ds-s5); --s6: var(--ds-s6); --s7: var(--ds-s7); --s8: var(--ds-s8);
+  --r-sm: var(--ds-r-sm); --r-ctl: var(--ds-r-ctl); --r-md: var(--ds-r-md); --r-lg: var(--ds-r-lg); --r-pill: var(--ds-r-pill); --r-round: 50%;
+  --icon-sm: var(--ds-icon-sm); --icon-md: var(--ds-icon-md); --icon-lg: var(--ds-icon-lg); --icon-size: var(--ds-icon-md); --icon-stroke: var(--ds-icon-stroke); --stroke: 1.75;
+  --ease: var(--ds-ease); --hc-ease: cubic-bezier(.2,.8,.2,1); --ws-ease: var(--ds-ease);
+  --t-fast: var(--ds-dur-hover); --t-base: var(--ds-dur-in); --t-glide: var(--ds-dur-glide);
+  --mo-in: var(--ds-dur-in); --mo-out: var(--ds-dur-out); --mo-shift: var(--ds-shift); --mo-scale: var(--ds-scale-in);
+  --v3-spring: var(--ds-ease-spring); --v3-out: var(--ds-ease-exit);
+  --ws-hover-ms: var(--ds-dur-hover); --ws-in-ms: var(--ds-dur-in); --ws-out-ms: var(--ds-dur-out); --ws-panel-ms: var(--ds-dur-panel); --ws-shift: var(--ds-shift);
+  --ws-bar-h: var(--ds-bar-h); --ws-bar-pad: var(--ds-bar-pad); --ws-bar-r: var(--ds-r-bar); --ws-item: var(--ds-bar-item); --ws-panel-r: var(--ds-r-panel); --ws-blur: var(--ds-glass-blur);
+  --pop-pad: 14px; --pop-r: var(--ds-r-card); --dock-w: 62px;
+  --z-flow: var(--ds-z-flow); --z-fade: var(--ds-z-fade); --z-top: var(--ds-z-top); --z-menu: var(--ds-z-menu);
+  --at-rec: var(--ds-rec); --at-font-art: 'Fraunces Variable', Georgia, serif;
+
+  /* colours: all point at the theme tokens */
+  --base: var(--ds-page); --bg: var(--ds-page); --p-bg: var(--ds-page);
+  --surface: var(--ds-panel); --panel-bg: var(--ds-panel); --p-card: var(--ds-panel); --at-float: var(--ds-panel);
+  --menu-bg: var(--ds-menu);
+  --text: var(--ds-text); --p-ink: var(--ds-text); --text-soft: var(--ds-text-2); --p-soft: var(--ds-text-2); --text-mute: var(--ds-text-3); --p-faint: var(--ds-text-3);
+  --icon: var(--ds-icon); --dock-ink: var(--ds-text);
+  --line: var(--ds-line); --p-line: var(--ds-line); --line-strong: var(--ds-line); --at-edge: var(--ds-quiet-line);
+  --fill: var(--ds-fill); --p-chip: var(--ds-fill); --fill-hover: var(--ds-fill-hover);
+  --ring: var(--ds-ring); --focus-edge: var(--ds-sel-line); --scrim: var(--ds-scrim);
+  --accent: var(--ds-text); --active-bg: var(--ds-text); --active-ink: var(--ds-panel); --p-accent: var(--ds-text); --p-accent-ink: var(--ds-panel);
+  --primary-bg: var(--ds-text); --primary-ink: var(--ds-panel); --primary-hover: var(--ds-primary-hover);
+  --grad-btn: var(--ds-cta-bg); --btn-gloss: none; --btn-edge: rgba(255,255,255,.34); --gloss: none; --glow-in: 0 0 0 0 transparent;
+  --ai-soft: var(--ds-quiet); --ai-ink: var(--ds-text); --ai-line: var(--ds-quiet-line);
+  --brand: var(--ds-text); --brand-ink: var(--ds-text); --brand-soft: var(--ds-quiet); --brand-line: var(--ds-quiet-line);
+  --glass-bg: var(--ds-glass-bg); --p-glass: var(--ds-glass-bg); --glass-hover: var(--ds-quiet); --glass-blur: none; --glass-edge: 0 0 0 0 transparent;
+  --shadow-float: var(--ds-panel-shadow); --shadow-panel: var(--ds-panel-shadow); --p-shadow: var(--ds-panel-shadow); --at-shadow: var(--ds-panel-shadow); --v3-shadow: var(--ds-panel-shadow);
+  --shadow-pop: var(--ds-pop-shadow); --v3-shadow-pop: var(--ds-pop-shadow); --shadow-send: var(--ds-pop-shadow);
+  --pane: var(--ds-quiet); --pane-edge: transparent; --sel-bg: var(--ds-panel); --sel-line: var(--ds-sel-line);
+  --sel-ring: inset 0 0 0 1.5px var(--ds-sel-line); --sel-soft: var(--ds-sel-soft); --sel-tint: var(--ds-sel-tint);
+  --sel-canvas: var(--ds-text-3); --sel-canvas-fill: var(--ds-panel); --switch-on: var(--ds-sel-line);
+  --v3-ink: var(--ds-text); --v3-acc: #27272A; --v3-acc-soft: var(--ds-quiet); --v3-acc-text: var(--ds-text);
+  --at-stage: var(--ds-stage-dots);
+  --ws-bar-bg: var(--ds-bar-bg); --ws-bar-edge: var(--ds-bar-edge); --ws-bar-line: var(--ds-bar-line); --ws-bar-shadow: var(--ds-bar-shadow);
+  --ws-sel-bg: var(--ds-sel-bg); --ws-sel-ink: var(--ds-sel-ink); --ws-sel-edge: var(--ds-sel-edge); --ws-hover: var(--ds-hover);
+  --on-ink: var(--ds-panel); --tile-scrim: rgba(1,37,70,.5); --fade-tint: transparent;
+  /* palette names some older rules still use (neutral, matching the approved black-and-white look) */
+  --navy: #0A0A0A; --ocean: #27272A; --teal: #3F3F46; --steel: #71717A; --platinum: #E4E4E7; --ice: #F4F4F5; --cloud: #FAFAFA; --white: #FFFFFF;
+}
+html[data-theme="dark"] .glass-shell, html[data-theme="dark"], [data-theme="dark"], .at[data-theme="dark"] { --steel: #A1A1AA; --dock-ink: var(--ds-text); }
+
+/* 4. GLASS FINISH (Worthy's own bars and buttons, never designs) -------------
+   Set by Settings › Appearance › Glass finish → html[data-finish]. Default: subtle. */
+:root { --ds-sweep: linear-gradient(105deg, transparent 30%, rgba(255,255,255,.5) 50%, transparent 70%); --ds-sheen: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,0) 60%); --ds-top-light: inset 0 1px 0 rgba(255,255,255,.10); }
+html[data-theme="dark"]:not([data-finish="off"]) { --ds-bar-bg: rgba(14,14,15,.66); --ds-glass-bg: rgba(16,16,17,.80); }
+html[data-theme="dark"][data-finish="rich"] { --ds-bar-bg: rgba(20,20,22,.46); --ds-top-light: inset 0 1px 0 rgba(255,255,255,.18); --ds-sheen: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,0) 62%);
+  --ds-bar-edge: inset 0 1px 0 rgba(255,255,255,.16), inset 0 -1px 0 rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.10); }
+html:not([data-theme="dark"])[data-finish="rich"] { --ds-bar-bg: rgba(255,255,255,.58); }
+html[data-finish="off"] { --ds-glass-blur: none; --ds-sheen: none; --ds-top-light: inset 0 0 0 0 transparent; }
+html[data-theme="dark"][data-finish="off"] { --ds-bar-bg: var(--ds-panel); }
+
+/* 5. ELEVATION SCALE (item 17): three levels, used everywhere
+   1 = bars and chips (--ds-bar-shadow) · 2 = panels and cards (--ds-panel-shadow) · 3 = menus and dialogs (--ds-pop-shadow) */
+.pw-card, .card, .kit-card, .ds-panel { box-shadow: var(--ds-panel-shadow); }
+/* Base: one font for the whole interface. Changing --ds-font-base in tokens.css updates
+   headings, body, menus, dialogs and every form control (they inherit; nothing sets its own). */
+html { font-size: var(--ds-root); }
+html, body, .at, .glass-shell { font-family: var(--ds-font-base); }
+button, input, select, textarea, optgroup, option, dialog, [role="dialog"], [role="menu"], [role="tooltip"] { font-family: inherit; font-size: inherit; letter-spacing: inherit; }
+h1, h2, h3, h4, .pw-display { font-family: var(--ds-font-heading); }
+:lang(te), .te { font-family: var(--ds-font-telugu); }
+::selection { background: var(--ds-sel-tint); }
+/* Shared controls — buttons, icon buttons, segmented switch, panel, dropdown, toggle, rows, checklist, facts.
+   Reads tokens only (no literal colours, sizes or speeds). */
+
+/* Icons */
+.wi { width: var(--ds-icon-md); height: var(--ds-icon-md); stroke-width: var(--ds-icon-stroke); flex: none; }
+
+/* Buttons */
+.ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--ds-s2); height: var(--ds-ctl); padding: 0 var(--ds-s4);
+  border: 0; border-radius: var(--ds-r-pill); font: inherit; font-size: var(--ds-fs-label); font-weight: var(--ds-fw-med); color: var(--ds-text); cursor: pointer; white-space: nowrap;
+  transition: background var(--ds-dur-hover) var(--ds-ease), box-shadow var(--ds-dur-hover) var(--ds-ease), transform var(--ds-dur-hover) var(--ds-ease), opacity var(--ds-dur-hover) var(--ds-ease); }
+.ds-btn .wi { width: var(--ds-icon-sm); height: var(--ds-icon-sm); }
+.ds-btn.ds-sm { height: var(--ds-ctl-sm); padding: 0 var(--ds-s3); font-size: var(--ds-fs-caption); }
+.ds-btn.ds-lg { height: var(--ds-ctl-lg); padding: 0 var(--ds-s5); font-size: var(--ds-fs-body); }
+.ds-btn-primary { background: var(--ds-cta-bg); color: var(--ds-cta-ink); box-shadow: var(--ds-cta-edge); }
+.ds-btn-primary:hover { transform: translateY(-1px); }
+.ds-btn-quiet { background: var(--ds-fill); box-shadow: inset 0 0 0 1px var(--ds-line-soft); }
+.ds-btn-quiet:hover { background: var(--ds-fill-hover); }
+.ds-btn-ghost { background: transparent; color: var(--ds-text-2); padding: 0 var(--ds-s3); }
+.ds-btn-ghost:hover { background: var(--ds-hover); color: var(--ds-text); }
+.ds-btn:active { transform: translateY(0) scale(.98); }
+.ds-btn:disabled, .ds-btn[aria-disabled="true"] { opacity: .45; cursor: default; transform: none; }
+.ds-btn.is-busy { opacity: .7; cursor: progress; }
+.ds-soon { display: inline-flex; align-items: center; height: 18px; padding: 0 7px; border-radius: var(--ds-r-pill); background: var(--ds-fill); color: var(--ds-text-3); font-size: 11px; font-weight: var(--ds-fw-med); letter-spacing: .02em; }
+.ds-btn-primary .ds-soon { background: var(--ds-veil); color: inherit; }
+
+.ds-ib { width: var(--ds-ctl); height: var(--ds-ctl); display: inline-grid; place-items: center; border: 0; border-radius: var(--ds-r-pill); background: transparent; color: var(--ds-icon); cursor: pointer;
+  transition: background var(--ds-dur-hover) var(--ds-ease), color var(--ds-dur-hover) var(--ds-ease); }
+.ds-ib:hover { background: var(--ds-hover); }
+.ds-ib.is-on { background: var(--ds-sel-bg); color: var(--ds-sel-ink); box-shadow: var(--ds-sel-edge); }
+
+/* Segmented switch */
+.ds-seg { display: inline-flex; gap: 2px; padding: 3px; border-radius: var(--ds-r-pill); background: var(--ds-fill); }
+.ds-seg button { height: 30px; padding: 0 var(--ds-s4); border: 0; border-radius: var(--ds-r-pill); background: transparent; color: var(--ds-text-2); font: inherit; font-size: var(--ds-fs-label); cursor: pointer;
+  transition: background var(--ds-dur-in) var(--ds-ease), color var(--ds-dur-in) var(--ds-ease), box-shadow var(--ds-dur-in) var(--ds-ease); }
+.ds-seg button:hover { color: var(--ds-text); }
+.ds-seg button.is-on { background: var(--ds-sel-bg); color: var(--ds-sel-ink); box-shadow: var(--ds-sel-edge); }
+
+/* Panel */
+.ds-panel { display: flex; flex-direction: column; min-height: 0; min-width: 0; background: var(--ds-glass-bg); border-radius: var(--ds-r-panel); box-shadow: var(--ds-bar-edge), var(--ds-panel-shadow);
+  -webkit-backdrop-filter: var(--ds-glass-blur); backdrop-filter: var(--ds-glass-blur); animation: ds-in var(--ds-dur-panel) var(--ds-ease) both; }
+.ds-panel-hd { display: flex; align-items: center; gap: var(--ds-s2); padding: var(--ds-s4) var(--ds-s5) var(--ds-s2); min-height: 60px; }
+.ds-panel-hd h2 { font-size: var(--ds-fs-section); font-weight: var(--ds-fw-reg); letter-spacing: -.01em; color: var(--ds-text); }
+.ds-note { font-size: var(--ds-fs-label); color: var(--ds-text-3); }
+.ds-sp { flex: 1; }
+.ds-panel-bd { flex: 1; min-height: 0; overflow: auto; padding: var(--ds-s2) var(--ds-s5) var(--ds-s5); display: flex; flex-direction: column; gap: var(--ds-s3); }
+.ds-label { font-size: var(--ds-fs-caption); color: var(--ds-text-3); }
+
+/* Rows, toggle */
+.ds-row { display: flex; align-items: center; gap: var(--ds-s3); min-height: 48px; padding: var(--ds-s2) var(--ds-s4); border-radius: var(--ds-r-card); background: var(--ds-sunken); box-shadow: inset 0 0 0 1px var(--ds-line-soft); }
+.ds-row-t { flex: 1; display: flex; flex-direction: column; font-size: var(--ds-fs-body); color: var(--ds-text); }
+.ds-row-t small { font-size: var(--ds-fs-caption); color: var(--ds-text-3); }
+.ds-toggle { position: relative; width: 38px; height: 22px; border: 0; border-radius: var(--ds-r-pill); background: var(--ds-fill-hover); cursor: pointer; transition: background var(--ds-dur-in) var(--ds-ease); flex: none; }
+.ds-toggle::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--ds-panel); box-shadow: var(--ds-knob-shadow); transition: transform var(--ds-dur-in) var(--ds-ease); }
+.ds-toggle[aria-checked="true"] { background: var(--ds-sel-line); }
+.ds-toggle[aria-checked="true"]::after { transform: translateX(16px); }
+
+/* Dropdown */
+.ds-dd { position: relative; }
+.ds-dd-btn { width: 100%; display: flex; align-items: center; gap: var(--ds-s2); min-height: 48px; padding: 0 var(--ds-s3) 0 var(--ds-s4); border: 0; border-radius: var(--ds-r-card); background: var(--ds-sunken);
+  box-shadow: inset 0 0 0 1px var(--ds-line-soft); color: var(--ds-text); font: inherit; font-size: var(--ds-fs-body); cursor: pointer; text-align: left;
+  transition: box-shadow var(--ds-dur-hover) var(--ds-ease), background var(--ds-dur-hover) var(--ds-ease); }
+.ds-dd-btn:hover, .ds-dd.is-open .ds-dd-btn { box-shadow: inset 0 0 0 1px var(--ds-line); }
+.ds-dd-l { flex: 1; }
+.ds-dd-v { display: inline-flex; align-items: center; gap: 6px; color: var(--ds-text); font-weight: var(--ds-fw-med); max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-dd-v .wi { width: var(--ds-icon-sm); height: var(--ds-icon-sm); }
+.ds-dd-chev { width: 16px !important; height: 16px !important; color: var(--ds-text-3); transition: transform var(--ds-dur-in) var(--ds-ease); }
+.ds-dd.is-open .ds-dd-chev { transform: rotate(180deg); }
+.ds-dd.is-compact .ds-dd-btn { min-height: 34px; width: auto; border-radius: var(--ds-r-pill); padding: 0 var(--ds-s3); background: var(--ds-fill); box-shadow: none; font-size: var(--ds-fs-label); }
+.ds-dd.is-compact .ds-dd-v { max-width: none; }
+.ds-menu { position: absolute; z-index: var(--ds-z-menu); top: calc(100% + 6px); min-width: 100%; max-height: 340px; overflow: auto; padding: 6px; border-radius: var(--ds-r-card); background: var(--ds-menu);
+  box-shadow: var(--ds-bar-edge), var(--ds-pop-shadow); transform-origin: top; animation: ds-pop-in var(--ds-dur-in) var(--ds-ease) both; }
+.ds-menu.is-end { right: 0; } .ds-menu.is-start { left: 0; }
+.ds-menu.is-closing { animation: ds-pop-out var(--ds-dur-out) var(--ds-ease-exit) both; }
+.ds-mi { display: flex; align-items: center; gap: var(--ds-s2); min-height: 40px; padding: 0 var(--ds-s3); border-radius: var(--ds-r-ctl); font-size: var(--ds-fs-body); color: var(--ds-text); cursor: pointer; white-space: nowrap;
+  transition: background var(--ds-dur-hover) var(--ds-ease); }
+.ds-mi:hover, .ds-mi:focus-visible { background: var(--ds-hover); outline: none; }
+.ds-mi.is-on { background: transparent; } /* the tick shows what is chosen; grey is only for hover (item 22) */
+.ds-mi .ds-mi-tick { margin-left: auto; } /* ticks always on the right (item 45) */
+.ds-mi.is-disabled { opacity: .5; cursor: default; }
+.ds-mi .wi { width: var(--ds-icon-sm); height: var(--ds-icon-sm); color: var(--ds-text-2); }
+.ds-mi-t { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.ds-mi-t small { font-size: var(--ds-fs-caption); color: var(--ds-text-3); }
+.ds-mi-tick { color: var(--ds-text) !important; }
+.ds-mi-act { height: 26px; padding: 0 10px; border: 0; border-radius: var(--ds-r-pill); background: var(--ds-fill); color: var(--ds-text); font: inherit; font-size: var(--ds-fs-caption); cursor: pointer; }
+.ds-mi-act:hover { background: var(--ds-fill-hover); }
+.ds-badge { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--ds-fill); font-size: 10px; font-weight: var(--ds-fw-bold); letter-spacing: .02em; color: var(--ds-text); flex: none; }
+.ds-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--ds-text-3); opacity: .7; }
+.ds-dot.is-ok { background: var(--ds-ok-ink); opacity: 1; }
+.ds-dot.is-warn { background: var(--ds-warn-ink); opacity: 1; }
+.ds-dot.is-soon { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ds-text-3); }
+
+/* Checklist */
+.ds-checks { list-style: none; display: flex; flex-direction: column; gap: 6px; padding: 0; margin: 0; font-size: var(--ds-fs-body); }
+.ds-checks li { display: flex; gap: var(--ds-s2); align-items: baseline; }
+.ds-checks li::before { flex: none; width: 1em; text-align: center; font-weight: var(--ds-fw-bold); }
+.ds-checks li.is-ok { color: var(--ds-ok-ink); } .ds-checks li.is-ok::before { content: '✓'; }
+.ds-checks li.is-hint { color: var(--ds-text-2); } /* optional = quiet, not a warning (item 169) */ .ds-checks li.is-hint::before { content: '○'; font-weight: var(--ds-fw-reg); }
+.ds-checks li.is-warn { color: var(--ds-warn-ink); } .ds-checks li.is-warn::before { content: '!'; }
+.ds-checks button { border: 0; background: none; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color var(--ds-dur-hover) var(--ds-ease); }
+.ds-checks button:hover { text-decoration-color: currentColor; }
+
+/* Fact cards */
+.ds-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-s2); }
+.ds-fact { display: flex; flex-direction: column; gap: 4px; padding: var(--ds-s3) var(--ds-s4); border-radius: var(--ds-r-card); background: var(--ds-sunken); box-shadow: inset 0 0 0 1px var(--ds-line-soft); min-width: 0; }
+.ds-fact-l { font-size: var(--ds-fs-caption); color: var(--ds-text-3); }
+.ds-fact b { font-weight: var(--ds-fw-reg); font-size: var(--ds-fs-em); color: var(--ds-text); display: flex; align-items: center; gap: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-lock { width: 14px !important; height: 14px !important; color: var(--ds-text-3); }
+.ds-fact-add { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 0; color: var(--ds-text-2); font: inherit; font-size: var(--ds-fs-body); cursor: pointer; }
+.ds-fact-add:hover { color: var(--ds-text); }
+
+/* Shared motion */
+@keyframes ds-in { from { opacity: 0; transform: translateY(var(--ds-shift)); } to { opacity: 1; transform: none; } }
+@keyframes ds-pop-in { from { opacity: 0; transform: translateY(-4px) scale(var(--ds-scale-in)); } to { opacity: 1; transform: none; } }
+@keyframes ds-pop-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-4px) scale(var(--ds-scale-in)); } }
+@keyframes ds-slide-l { from { opacity: 0; transform: translateX(calc(var(--ds-shift) * 2)); } to { opacity: 1; transform: none; } }
+@keyframes ds-slide-r { from { opacity: 0; transform: translateX(calc(var(--ds-shift) * -2)); } to { opacity: 1; transform: none; } }
+
+/* Glass finish: a faint top light and sheen on buttons and pills (shape unchanged) */
+.ds-btn, .tok, .ppill, .ds-chip, .dock-item, .ds-ib { background-image: var(--ds-sheen); }
+.ds-btn, .tok, .ppill, .ds-chip { box-shadow: var(--ds-top-light), inset 0 0 0 1px var(--ds-line-soft); }
+.ds-btn-primary { background-image: var(--ds-sheen), var(--ds-cta-bg); }
+.ds-btn-primary, .pw-go { position: relative; overflow: hidden; }
+.ds-btn-primary::after, .pw-go::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--ds-sweep); transform: translateX(-120%); transition: transform 700ms var(--ds-ease); }
+html:not([data-finish="off"]) .ds-btn-primary:hover::after, html:not([data-finish="off"]) .pw-go:hover::after { transform: translateX(120%); }
+@media (prefers-reduced-motion: reduce) { .ds-btn-primary::after, .pw-go::after { display: none; } }
+
+/* Destructive actions read as such: red text, filled red once armed (item 69) */
+.btn.is-danger { color: var(--ds-err-ink) !important; }
+.btn.is-danger.is-armed { background: var(--ds-err-ink) !important; color: var(--ds-page) !important; box-shadow: none !important; }
+.ds-next { position: fixed; right: 16px; bottom: 16px; left: auto; z-index: var(--ds-z-flow); display: flex; align-items: center; gap: var(--ds-s2); height: 60px; padding: 8px;
+  border-radius: var(--ds-r-pill); background: var(--ds-bar-bg); box-shadow: var(--ds-bar-edge), var(--ds-bar-shadow); -webkit-backdrop-filter: var(--ds-glass-blur); backdrop-filter: var(--ds-glass-blur);
+  animation: ds-in var(--ds-dur-panel) var(--ds-ease) both; transform: none !important; width: auto !important; }
+.ds-next-back { width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--ds-fill); color: var(--ds-text); cursor: pointer; transition: background var(--ds-dur-hover) var(--ds-ease); }
+.ds-next-back:hover { background: var(--ds-fill-hover); }
+.ds-next-saved { display: inline-flex; align-items: center; gap: 8px; padding: 0 10px; font-size: var(--ds-fs-label); color: var(--ds-text-2); }
+.ds-next-go { height: 44px !important; padding: 0 22px !important; font-size: var(--ds-fs-body) !important; }
+.ds-next-go .wi { width: 17px; height: 17px; transition: transform var(--ds-dur-hover) var(--ds-ease); }
+.ds-next-go:hover .wi { transform: translateX(2px); }
+.ds-next{position:static} body{margin:0;background:var(--ds-page);color:var(--ds-text)} svg.wi{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}

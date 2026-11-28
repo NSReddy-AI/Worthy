@@ -1,0 +1,17 @@
+﻿Evidence,Module,Provisional disposition,Qualification gate,Source
+EVD-01,Recipe interface,Adapt,Approval callback and execution authority require inspection,https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/ui/pages/Robot.tsx
+EVD-02,Document operations,Adapt,D55/D67 authority and exact mutation fidelity open,https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/core/model.ts
+EVD-03,Undo and redo,Extract,Inspect save callers and crash persistence,https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/core/history.ts
+EVD-04,Timeline interpolation,Refactor,"Qualify Telugu conjuncts, emoji and other grapheme boundaries using a future authorized fixture",https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/core/timeline.ts
+EVD-05,Serialization,Adapt,Compare document identity and normalization across models,https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/m5/creative_core/document.py
+EVD-06,Revision travel and approval,Adapt,Actor authentication and approval transport remain unqualified,https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/m5/creative_core/operations.py
+EVD-07,Save and recovery,Adapt,"Concurrent writers, fsync coverage and all caller policies remain unqualified",https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/m5/creative_core/persistence.py
+EVD-08,Job workspace,Wrap,Qualify job ownership and required manifest semantics,https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/app/engine_jobs.py
+EVD-09,Safe-area checks,Wrap,"Source evidence covers output QA path, not Studio preview capability",https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/engine/qa.py
+EVD-10,Palette application,Defer,Compare Robot and integration behavior before deciding policy,https://github.com/NSReddy-AI/worthy-ai-studio/blob/1ec46917a9e3d1596615b8b5b6a726034b342b48/app/src/core/journey.ts
+EVD-11,Palette application,Defer,Resolve owner intent and which policy applies under scope locks,https://github.com/NSReddy-AI/WORTHY_CREATIVE_STUDIO/blob/524444619d5a71461e2da3f3f2b0bd8dc85be785/app/src/core/journey.ts
+EVD-12,Fonts and motion,Adapt,"Verify loaded fonts, theme contrast and computed styles later",https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/design-system/tokens.css
+EVD-13,Capability declarations,Defer,Trace Rust command handlers and access checks,https://github.com/NSReddy-AI/WORTHY_CREATIVE_STUDIO/blob/524444619d5a71461e2da3f3f2b0bd8dc85be785/app/src-tauri/capabilities/default.json
+EVD-14,Preview / approval,Reuse,Test definitions read only; no results claimed,https://github.com/NSReddy-AI/WORTHY_CREATIVE_STUDIO/blob/524444619d5a71461e2da3f3f2b0bd8dc85be785/app/src/ui/pages/Robot.regression.test.tsx
+EVD-15,Job isolation tests,Reuse,No execution or pass claim,https://github.com/NSReddy-AI/Ideafrme/blob/3b0889cef89fc530bb79921b7dbb0f476dd4e5e6/tests/test_engine_jobs.py
+EVD-16,Structured validation,Adapt,"Field-level scope, complete recipe workflow and execution authority remain open",https://github.com/NSReddy-AI/worthy-ai-studio/blob/a1f56777b128c3f727bc4ce157677a0ed8a26dec/app/src/core/recipe.ts

@@ -1,0 +1,17 @@
+﻿Evidence,Component,Provisional action,Rationale,Required proof
+EVD-01,Recipe interface,Adapt,"Browser handoff enabled; other method choices disabled in this page; parser and preview called, then optional approval callback",Approval callback and execution authority require inspection
+EVD-02,Document operations,Adapt,Typed media and output structures; dispatcher includes move and resize paths,D55/D67 authority and exact mutation fidelity open
+EVD-03,Undo and redo,Extract,Past/future stacks expose reversal; persistence of new versions requires caller evidence,Inspect save callers and crash persistence
+EVD-04,Timeline interpolation,Refactor,"Frame evaluator interpolates keys; reveal slices by JS string index, a potential grapheme-split issue","Qualify Telugu conjuncts, emoji and other grapheme boundaries using a future authorized fixture"
+EVD-05,Serialization,Adapt,"Defines canonical serialization, content selection and fingerprint helper",Compare document identity and normalization across models
+EVD-06,Revision travel and approval,Adapt,Validates document during revision travel and exposes approval and snapshot operations,Actor authentication and approval transport remain unqualified
+EVD-07,Save and recovery,Adapt,"Project-confined reads, optional expected digest, temporary-file replacement and explicit previous-state recovery","Concurrent writers, fsync coverage and all caller policies remain unqualified"
+EVD-08,Job workspace,Wrap,Constructs a job-local root and collects brand/source context for rendering,Qualify job ownership and required manifest semantics
+EVD-09,Safe-area checks,Wrap,Branches between blocking check and warning based on mode,"Source evidence covers output QA path, not Studio preview capability"
+EVD-10,Palette application,Defer,Main can patch output background when applying kit colors,Compare Robot and integration behavior before deciding policy
+EVD-11,Palette application,Defer,Integration leaves chosen background and samples it for text color,Resolve owner intent and which policy applies under scope locks
+EVD-12,Fonts and motion,Adapt,"Hanken Grotesk and Noto Sans Telugu declarations, reduced-motion media selector and neutral compatibility palette","Verify loaded fonts, theme contrast and computed styles later"
+EVD-13,Capability declarations,Defer,Declares project/export and IDEAFRAME render command permissions; names alone do not establish runtime enforcement,Trace Rust command handlers and access checks
+EVD-14,Preview / approval,Reuse,Source contains UI validity / approval-state test definitions,Test definitions read only; no results claimed
+EVD-15,Job isolation tests,Reuse,Test definitions check job copy isolation and refusal of unknown project,No execution or pass claim
+EVD-16,Structured validation,Adapt,Code defines parser and preview functions invoked from Robot,"Field-level scope, complete recipe workflow and execution authority remain open"

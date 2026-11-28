@@ -1,0 +1,5 @@
+SOURCE HANDOVER ONLY — 2026-11-24 — v0.1
+No Part 03; no competing consolidated registry.
+937 C01–C11 records verified unique in local v0.11. CF01 90 rows. Acceptance 77 + 19 rows. C12 86-row Drive supplement conflicts with reported 126 original; original full descriptions not recovered. Preserve separately. Part 01 PDF/PPTX explicitly reconstructed baseline. CF02–10 missing. Deliverables 09–14 found in Drive; 15 partial. QA-01 applied proportionately; unresolved defects prevent full verification. AI review only. Central chat owns corrections and approval.
+Drive source handover folder: https://drive.google.com/drive/folders/1bcENL7H8D0NO55Vz0QiQ8ssSOtG9x9vp
+Local bundle includes mounted source files and new handover indexes; Drive-only files are in the folder, not this local bundle.

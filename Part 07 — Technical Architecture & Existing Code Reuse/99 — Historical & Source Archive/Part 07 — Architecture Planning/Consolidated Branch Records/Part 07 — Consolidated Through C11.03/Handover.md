@@ -1,0 +1,17 @@
+# WORTHY Master Planning Bible
+
+## Part 07 consolidated reconciliation · Provisional checkpoint
+
+The separate master retains all 2,697 original records and inherited B12 worksheet parts byte-for-byte. The verified later checkpoints remain referenced in Verification.json. The combined register stages every outstanding C10, C11, C12 and CF01–CF10 record with its exact working identity and available cross-part evidence.
+
+| Position | Functionality | Acceptance |
+| --- | ---: | ---: |
+| Previously recorded proposals | 732 | 740 |
+| New C10.02–06 and C11.01–03 individual proposals | 145 | 167 |
+| Total with individual proposals | 877 | 907 |
+| Staged drafts awaiting individual review | 367 | 546 |
+| Original total | 1,244 | 1,453 |
+
+C12 working keys, aliases, input/output behavior, constraints and ownership text are reproduced from the specific Part 02 contract rows and remain provisional. CF02–CF10 proposed criteria and CF01 historical criteria retain their original source authority and text. An exact row match is evidence of preservation. It does not establish semantic adjudication, executable test readiness or approval.
+
+C10 now has individual proposals for all 103 functions and 104 acceptance records. This release adds 34 functions and 35 acceptance records beyond the earlier consolidated checkpoint, including the separate V11-AC-006 criterion. C11.01 adds 18 functions and 23 acceptance proposals, including six separate historical criteria linked to F-C11.01.006. C11.02 adds 24 functions and 34 acceptance records, including 12 distinct historical classification and selective-acceptance criteria. C11.03 adds 18 functions and 24 acceptance proposals, including seven separate historical aspect-ratio criteria. The next exact function for individual adjudication is F-C11.04.001. Source-backed drafts with missing failure fixtures are explicitly flagged. D69–D82 authoritative definitions and the historical contract and document-model gates remain open. No runtime tests, production implementation or technology selection were undertaken.

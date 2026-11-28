@@ -1,0 +1,7 @@
+# Part 04 reconciliation v0.6
+Planning correction package; no product implementation.
+Preserved v0.4 tabs/slides and v0.5 candidate evidence. Added 210 state records, 448 guarded transitions, 70 acceptance scenarios, 56 candidate dispositions, 12 shared policies and 14 editable workflow maps.
+Graph checks: unique states, resolved endpoints, reachability from intake, terminal no outgoing edges, reachable terminal from every state, unknown cannot directly retry. All 14 pass structural checks; guards are prose, not executable predicates. Cross-workflow call/return contracts remain conceptual.
+QA-01: V01–V09 partial; V10 counts verified; V11 visual target not measured; V12 structural checks; V13 policy specification only; V14 local archive restore checked separately; Drive pending; V15 limitations recorded.
+All 25 historical findings addressed by proposed policy/specification additions or retained as dependencies: D01 personal; D02 memory; D03 lock; D04 resource; D05 fallback; D06 hybrid; D07 legacy open; D08 modes; D09 graph partial; D10 recovery; D11 quality; D12 fidelity thresholds open; D13 authority; D14 rights; D15 invalidation; D16 call/return open; D17 acceptance partial; D18 preserve aliases; D19 QA separation; D20 backup sync open; D21 state graph; D22 memory consent; D23 WDC; D24 visual review pending; D25 typed recipe instances open.
+No claim of exhaustive semantic equivalence, independent review, product testing or final owner approval. HOLD for unresolved material dependencies.

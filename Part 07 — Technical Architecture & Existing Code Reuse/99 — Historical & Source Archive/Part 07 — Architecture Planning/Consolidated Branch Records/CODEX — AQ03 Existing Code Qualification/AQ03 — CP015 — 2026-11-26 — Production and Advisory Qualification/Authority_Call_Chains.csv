@@ -1,0 +1,4 @@
+﻿Chain,Observed route,Evidence,Open gate
+Cloud dispatch,Muse confirmation → cloudRefinement → aiwoNative.chat → aiwo_chat → chat_at,"EVD-39, EVD-49, EVD-51",Native command validates provider and shape; explicit consent receipt and revision correlation absent at this boundary
+External proposal intake,bridgeTick → bridge_sync → take_inbox → receive/gate → panel,"EVD-43, EVD-52, EVD-53","Mounted source verified in EVD-56. Acknowledgement, authorization and document navigation remain open"
+Poster export,run_phase2 → check_export (draft); asset workflow emits studio-qualified-png receipt,"EVD-45, EVD-54, EVD-55",Production final-mode caller and render receipt issuance unrecovered

@@ -1,0 +1,88 @@
+﻿Family,Protected subgroup,Functions,Pinned mapped functions,Unresolved functions,Acceptance rows,Linked E3,Qualification
+C01,C01.01,15,0,15,16,,Per-record follow-through remains open
+C01,C01.02,14,0,14,14,,Per-record follow-through remains open
+C01,C01.03,13,0,13,14,,Per-record follow-through remains open
+C01,C01.04,21,0,21,21,,Per-record follow-through remains open
+C01,C01.05,12,0,12,13,,Per-record follow-through remains open
+C01,C01.06,10,0,10,11,,Per-record follow-through remains open
+C02,C02.01,8,0,8,8,,Per-record follow-through remains open
+C02,C02.02,9,0,9,9,,Per-record follow-through remains open
+C02,C02.03,11,1,10,11,EVD-42,Per-record follow-through remains open
+C02,C02.04,10,0,10,10,,Per-record follow-through remains open
+C02,C02.05,8,0,8,8,,Per-record follow-through remains open
+C02,C02.06,9,0,9,9,,Per-record follow-through remains open
+C03,C03.01,10,0,10,10,,Per-record follow-through remains open
+C03,C03.02,10,0,10,10,,Per-record follow-through remains open
+C03,C03.03,8,0,8,8,,Per-record follow-through remains open
+C03,C03.04,10,0,10,10,,Per-record follow-through remains open
+C03,C03.05,9,0,9,9,,Per-record follow-through remains open
+C03,C03.06,8,0,8,8,,Per-record follow-through remains open
+C04,C04.01,12,0,12,12,,Per-record follow-through remains open
+C04,C04.02,12,0,12,12,,Per-record follow-through remains open
+C04,C04.03,12,0,12,12,,Per-record follow-through remains open
+C04,C04.04,10,0,10,10,,Per-record follow-through remains open
+C04,C04.05,11,0,11,11,,Per-record follow-through remains open
+C04,C04.06,9,0,9,9,,Per-record follow-through remains open
+C05,C05.01,14,0,14,15,,Per-record follow-through remains open
+C05,C05.02,14,0,14,14,,Per-record follow-through remains open
+C05,C05.03,14,0,14,15,,Per-record follow-through remains open
+C05,C05.04,13,0,13,13,,Per-record follow-through remains open
+C05,C05.05,12,1,11,12,EVD-60; EVD-67,Per-record follow-through remains open
+C05,C05.06,14,0,14,14,,Per-record follow-through remains open
+C06,C06.01,13,0,13,13,,Per-record follow-through remains open
+C06,C06.02,14,0,14,14,,Per-record follow-through remains open
+C06,C06.03,12,0,12,12,,Per-record follow-through remains open
+C06,C06.04,18,0,18,18,,Per-record follow-through remains open
+C06,C06.05,11,0,11,11,,Per-record follow-through remains open
+C06,C06.06,11,0,11,11,,Per-record follow-through remains open
+C07,C07.01,16,0,16,16,,Per-record follow-through remains open
+C07,C07.02,13,0,13,13,,Per-record follow-through remains open
+C07,C07.03,16,1,15,16,EVD-10; EVD-11,Per-record follow-through remains open
+C07,C07.04,18,0,18,18,,Per-record follow-through remains open
+C07,C07.05,12,0,12,12,,Per-record follow-through remains open
+C07,C07.06,15,0,15,15,,Per-record follow-through remains open
+C08,C08.01,16,0,16,16,,Per-record follow-through remains open
+C08,C08.02,16,0,16,16,,Per-record follow-through remains open
+C08,C08.03,16,0,16,17,,Per-record follow-through remains open
+C08,C08.04,16,0,16,16,,Per-record follow-through remains open
+C08,C08.05,14,0,14,15,,Per-record follow-through remains open
+C08,C08.06,15,0,15,15,,Per-record follow-through remains open
+C09,C09.01,20,2,18,20,EVD-02; EVD-57,Per-record follow-through remains open
+C09,C09.02,19,0,19,19,,Per-record follow-through remains open
+C09,C09.03,18,0,18,18,,Per-record follow-through remains open
+C09,C09.04,18,0,18,18,,Per-record follow-through remains open
+C09,C09.05,18,4,14,18,EVD-03; EVD-06; EVD-19; EVD-20,Per-record follow-through remains open
+C09,C09.06,17,0,17,17,,Per-record follow-through remains open
+C10,C10.01,18,1,17,18,EVD-30,Per-record follow-through remains open
+C10,C10.02,21,0,21,21,,Per-record follow-through remains open
+C10,C10.03,16,0,16,16,,Per-record follow-through remains open
+C10,C10.04,14,0,14,14,,Per-record follow-through remains open
+C10,C10.05,16,0,16,17,,Per-record follow-through remains open
+C10,C10.06,18,0,18,18,,Per-record follow-through remains open
+C11,C11.01,18,0,18,23,,Per-record follow-through remains open
+C11,C11.02,24,0,24,34,,Per-record follow-through remains open
+C11,C11.03,18,0,18,24,,Per-record follow-through remains open
+C11,C11.04,18,0,18,18,,Per-record follow-through remains open
+C11,C11.05,24,5,19,32,EVD-01; EVD-16; EVD-17; EVD-18; EVD-25; EVD-33,Per-record follow-through remains open
+C11,C11.06,18,0,18,24,,Per-record follow-through remains open
+C12,C12.01,18,2,16,42,EVD-09; EVD-41,Per-record follow-through remains open
+C12,C12.02,16,1,15,38,EVD-40; EVD-68,Per-record follow-through remains open
+C12,C12.03,21,2,19,49,EVD-28; EVD-35,Per-record follow-through remains open
+C12,C12.04,21,0,21,49,,Per-record follow-through remains open
+C12,C12.05,17,1,16,40,EVD-34,Per-record follow-through remains open
+C12,C12.06,16,0,16,39,,Per-record follow-through remains open
+CF01,Access and permissions,15,0,15,17,,Per-record follow-through remains open
+CF01,External integration security,15,1,14,17,EVD-23; EVD-50,Per-record follow-through remains open
+CF01,Identity and authentication,15,0,15,17,,Per-record follow-through remains open
+CF01,Project and resource isolation,15,0,15,18,,Per-record follow-through remains open
+CF01,Secure creative operations,15,0,15,17,,Per-record follow-through remains open
+CF01,Security monitoring and response,15,0,15,17,,Per-record follow-through remains open
+CF02,Privacy & data protection,12,1,11,12,EVD-31,Per-record follow-through remains open
+CF03,Rights licensing & provenance,12,0,12,12,,Per-record follow-through remains open
+CF04,Human authority,12,1,11,12,EVD-38; EVD-49,Per-record follow-through remains open
+CF05,Quality assurance,12,1,11,12,EVD-32,Per-record follow-through remains open
+CF06,Accessibility,12,1,11,12,EVD-69,Per-record follow-through remains open
+CF07,Reliability & recovery,12,5,7,14,EVD-07; EVD-21; EVD-51; EVD-58; EVD-59; EVD-64; EVD-65,Per-record follow-through remains open
+CF08,Cost & resources,12,1,11,14,EVD-36,Per-record follow-through remains open
+CF09,Performance,12,0,12,12,,Per-record follow-through remains open
+CF10,Auditability,12,0,12,12,,Per-record follow-through remains open

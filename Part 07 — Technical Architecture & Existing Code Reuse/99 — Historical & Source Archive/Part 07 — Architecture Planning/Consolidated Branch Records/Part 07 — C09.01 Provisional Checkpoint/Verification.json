@@ -1,0 +1,63 @@
+{
+  "parent_sha256": "0605e330400708f871c1946b9d2e94eb8a1760d04be9750ec76a944eb8bda30a",
+  "retained_records": [
+    1244,
+    1453
+  ],
+  "total_proposals": [
+    624,
+    632
+  ],
+  "remaining_initial_proposals": [
+    620,
+    821
+  ],
+  "new_function_ids": [
+    "F-C09.01.001",
+    "F-C09.01.002",
+    "F-C09.01.003",
+    "F-C09.01.004",
+    "F-C09.01.005",
+    "F-C09.01.006",
+    "F-C09.01.007",
+    "F-C09.01.008",
+    "F-C09.01.009",
+    "F-C09.01.010",
+    "F-C09.01.011",
+    "F-C09.01.012",
+    "F-C09.01.013",
+    "F-C09.01.014",
+    "F-C09.01.015",
+    "F-C09.01.016",
+    "F-C09.01.017",
+    "F-C09.01.018",
+    "F-C09.01.019",
+    "F-C09.01.020"
+  ],
+  "new_acceptance_ids": [
+    "SEED-F-C09.01.001-01",
+    "SEED-F-C09.01.002-01",
+    "SEED-F-C09.01.003-01",
+    "SEED-F-C09.01.004-01",
+    "SEED-F-C09.01.005-01",
+    "SEED-F-C09.01.006-01",
+    "SEED-F-C09.01.007-01",
+    "SEED-F-C09.01.008-01",
+    "SEED-F-C09.01.009-01",
+    "SEED-F-C09.01.010-01",
+    "SEED-F-C09.01.011-01",
+    "SEED-F-C09.01.012-01",
+    "SEED-F-C09.01.013-01",
+    "SEED-F-C09.01.014-01",
+    "SEED-F-C09.01.015-01",
+    "SEED-F-C09.01.016-01",
+    "SEED-F-C09.01.017-01",
+    "SEED-F-C09.01.018-01",
+    "SEED-F-C09.01.019-01",
+    "SEED-F-C09.01.020-01"
+  ],
+  "qa": "Semantic self-review and critical structural self-review",
+  "runtime_tests": 0,
+  "next_function": "F-C09.02.001",
+  "c08_coverage_verification_sha256": "b43de55afd7316f98d0a37ecaa4aa540bac9aa9bd432731e8bae660c7bcd1114"
+}

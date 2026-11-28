@@ -1,0 +1,69 @@
+{
+  "algorithm": "SHA256",
+  "files": {
+    "AIWO_R03_B12_C07_Master.xlsx": {
+      "sha256": "0605e330400708f871c1946b9d2e94eb8a1760d04be9750ec76a944eb8bda30a",
+      "bytes": 527653
+    },
+    "B12_Handover.md": {
+      "sha256": "81e71da8b4f8abd35363a30bc889a38f11a4d260f8b45385b33c7441fdd8b625",
+      "bytes": 3422
+    },
+    "B12_Verification.json": {
+      "sha256": "914160e073d782ac013f0533f24966bb755e2f49e04689f9fc96e509cb1767aa",
+      "bytes": 7071
+    },
+    "C07_Acceptance_Delta.csv": {
+      "sha256": "44e2855ec5d289440eea0705f6157ef68a570bbf9c18881981424eae1b563edf",
+      "bytes": 138360
+    },
+    "C07_CPI_Contract_Applicability.csv": {
+      "sha256": "10b8858fa925c8e7927abcc1bc5e86c624938b0a2c4ff46962561d60caf82c83",
+      "bytes": 71146
+    },
+    "C07_Cross_Part_Traceability.csv": {
+      "sha256": "0a39ad40369a743e95b3ad42edf853f27c8b0020366b5ad9a0e24440941344ca",
+      "bytes": 453853
+    },
+    "C07_Findings_and_Open_Gates.csv": {
+      "sha256": "f8463f060d5256aa341443680cd586f42cff75fa2d9462f87bf72b840a93f33a",
+      "bytes": 2404
+    },
+    "C07_Function_Delta.csv": {
+      "sha256": "f1fd06dadc2451784893c2a2527467f98ee13a4653a8518e7990d47e34337215",
+      "bytes": 167324
+    },
+    "C07_Function_Inventory.csv": {
+      "sha256": "31ad3cf1388d5de2913861aa3f2e54d686491712d89f92a180a0384a1ed1ecc9",
+      "bytes": 90726
+    },
+    "C07_Historical_Reconciliation.csv": {
+      "sha256": "a0300997a9707566f27d84b76c97238195ac331e4ca1ce80044e714388b7d8c8",
+      "bytes": 110146
+    },
+    "C07_Individual_Semantic_Adjudication.csv": {
+      "sha256": "0db6acdf353b4a2156b404875e5ddba0ed0f6e55f6e407561c79abab52694fb2",
+      "bytes": 214480
+    },
+    "C07_Part07_Engineering_Evidence.csv": {
+      "sha256": "db51386f2a33c704c9a8f0bde64a549363b0577bbb162e622408317f99cc78f9",
+      "bytes": 50813
+    },
+    "C07_Positive_Negative_Acceptance_Oracles.csv": {
+      "sha256": "112462a625c70549ffe53339fc52bc84cd3cc4ccbb6ddeb62fa0ff4d9db0c2a5",
+      "bytes": 145161
+    },
+    "C07_QA_Pass01.csv": {
+      "sha256": "0c8b28a8ae3c8d2b98f19d15f208ce332d8593a6af7c3ba5f1bf9ebcf5ca4f8a",
+      "bytes": 33660
+    },
+    "C07_QA_Pass02.csv": {
+      "sha256": "22dbe8253a21ef07f16735645c8b5af4f31e59f51b38aefde1aa24a6bd1323f8",
+      "bytes": 1789
+    },
+    "Inherited_B10_B11_Open_Gates.csv": {
+      "sha256": "649087570c595ccd40d219bf02a6eaf2bcdc2974cd0609023969695b31f3bd93",
+      "bytes": 5014
+    }
+  }
+}

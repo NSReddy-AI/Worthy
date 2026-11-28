@@ -1,0 +1,5 @@
+# v0.6 release manifest
+- Worthy_P04_Workflow_Architecture_Master_v0.6.xlsx: 66276 bytes; SHA256 b7511cfa7cad900863b1abbfd254d6e06d17bfa5658ac2914bb64cb363300788
+- Worthy_P04_Visual_Architecture_Master_v0.6.pptx: 104541 bytes; SHA256 98dde018116b27309928b79e4d874fa0b025c1dd0f9d728089ca7da739714594
+- Worthy_P04_Verification_Report_v0.6.md: 1515 bytes; SHA256 96ed58df0efbc662daa781cecef862005ea546dc4a6bcaad688bc118330ff807
+Historical masters preserved. Drive status pending.

@@ -1,0 +1,8 @@
+﻿Gate,Status,Evidence / continuation
+C12 historical identity,Open,Keep 109 working IDs. Crosswalk aliases and conflicting historical inventory counts still unresolved.
+Shared safeguard authority,Open,CF01 original requirements and 19 historical criteria retained. CF02–CF10 are proposed specifications.
+Individual semantic review,Open,108 function drafts and 112 acceptance drafts await individual review. Next exact function P-CF02.001.
+Architecture deliverables,Open,D68 bounded static evidence; authoritative D69–D82 titles and criteria unavailable.
+Contract identity and testability,Open,"Reconcile CPI originals, typed guard authority, D55/D67 document authority and end-to-end qualification."
+QA,Partial,Structural QA covers 512 functions and 713 acceptance. Two self-review perspectives applied to the 404 new individual proposals.
+Runtime and owner status,Open,"No runtime execution, technical approval or owner approval inferred."

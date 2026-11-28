@@ -1,0 +1,75 @@
+{
+  "manifestVersion": 3,
+  "name": "Worthy",
+  "namespace": "Worthy",
+  "files": [
+    "components/Button/README.md",
+    "components/Checklist/README.md",
+    "components/Dropdown/README.md",
+    "components/Fact/README.md",
+    "components/IconButton/README.md",
+    "components/NextBar/README.md",
+    "components/Panel/README.md",
+    "components/Row/README.md",
+    "components/Seg/README.md",
+    "components/Toggle/README.md",
+    "components/bundle.css",
+    "fonts/HankenGrotesk-Italic-VariableFont_wght.ttf",
+    "fonts/HankenGrotesk-VariableFont_wght.ttf",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "— primary (glossy black in light, white in dark), quiet (soft fill) or ghost (text only)."
+    },
+    {
+      "name": "Checklist",
+      "group": "Status",
+      "summary": "— readiness and checks."
+    },
+    {
+      "name": "Dropdown",
+      "group": "Selection",
+      "summary": "— the one recipe for every choice: formats, quality, destinations, publishers, accounts."
+    },
+    {
+      "name": "Fact",
+      "group": "Status",
+      "summary": "— a small label over a value (Goal, Audience…), in a 3-column grid."
+    },
+    {
+      "name": "IconButton",
+      "group": "Actions",
+      "summary": "— 36px round icon-only button."
+    },
+    {
+      "name": "NextBar",
+      "group": "Navigation",
+      "summary": "— the next-action bar, fixed bottom-right on every stage."
+    },
+    {
+      "name": "Panel",
+      "group": "Surfaces",
+      "summary": "— the glass panel every stage, Continue and AIWO use."
+    },
+    {
+      "name": "Row",
+      "group": "Forms",
+      "summary": "— label on the left, any control on the right."
+    },
+    {
+      "name": "Seg",
+      "group": "Selection",
+      "summary": "— segmented switch (Grid / Compare, Export / Publish)."
+    },
+    {
+      "name": "Toggle",
+      "group": "Forms",
+      "summary": "— a 38×22 switch inside a labelled row."
+    }
+  ],
+  "assetGroups": []
+}

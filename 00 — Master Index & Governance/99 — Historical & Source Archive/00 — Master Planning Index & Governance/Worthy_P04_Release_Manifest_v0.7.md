@@ -1,0 +1,5 @@
+# Release manifest v0.7
+Worthy_P04_Workflow_Architecture_Master_v0.7.xlsx: 78804 bytes; SHA256 dfccac4ac26da4622bff5fd726e995e992680a930d144ab0214462df25383bec
+Worthy_P04_Visual_Architecture_Master_v0.7.pptx: 109114 bytes; SHA256 5d67fc2f7074378042aa0c232d28d8703893940496c62f3b081cfff166e9d51f
+Worthy_P04_Verification_Report_v0.7.md: 403 bytes; SHA256 d0664e825a38144767b9766d54457f147dc088022cc870de6d9d803e7d8b62bf
+Drive workbook 1bQxhBqOmGB01Me7wI0HGDfB4FDM5b76S; deck 1Oj8kNterHfYutXBwk3UiQHnuZzLEuxuF; raw retrieval sizes match.
