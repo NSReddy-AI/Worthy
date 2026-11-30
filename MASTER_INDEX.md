@@ -75,3 +75,7 @@ The numbered workstreams are intentionally retained. They are the product's func
 ## Reconciliation notice
 
 The local source inventory is not a certification of full cloud Drive recovery. The governing scope and local structure currently disagree (12 domains / 130 baseline deliverables versus 13 Parts / 138 numbered workstreams); preserve all IDs and Part 13 until authoritative reconciliation resolves this. Status claims remain unknown unless supported by linked evidence and authority. See the WORTHY CONTROL master for the evidence protocol and open gates.
+
+## Consolidated architecture and development blueprint
+
+[Definitive Product & Technical Architecture Bible V1.0](https://docs.google.com/document/d/1ygdQPUYMcANzcrNJVl08zLEaufeg9oyeR65sm67i1X0/edit) — Stages 01–03 architectural direction owner approved; Stage 04 blueprint submitted for review. Documentation-release obligations and Part 07 technical HOLD remain; no production implementation authorized. Existing registry IDs and all qualification gates remain authoritative.
