@@ -3453,3 +3453,135 @@ Critical review 1 — authority and architecture: distinguish operation from rev
 Critical review 2 — failure and regression: test lost acknowledgement, concurrent operations, retries, partial external success, stale approval after restore, missing provider reference, tampered/reordered/missing records, cross-project read/export, raw response/error secret leakage, deletion-aware restore and interrupted evidence export. Record unknown explicitly, never infer provider completion or settlement from timeout or local success; CF07/08 reconciliation before retry. Redaction must not silently alter protected evidence; record authorized transformation and provenance without retaining prohibited raw data. Retention/deletion must not revive removed private content or destroy protected revision evidence; unresolved policy conflict requires owner decision. Fail closed for consequential actions when required evidence cannot be persisted, reconcile already-dispatched effects. Two critical self-reviews not independent; no runtime tests; independent backup/restore outstanding. Findings bounded to inspected source.
 
 Cumulative planning slots 1141/1244 (1129 + 12 provisional CF10); 108 CF02–10 provisional. Master Control V2 unchanged; qualification 8 PASS/10 PARTIAL; POC-058 PARTIAL; production HOLD.
+
+
+## Master Functionality Coverage Reconciliation — C12 counting correction
+
+Parent e5344f30dab678414024106f4261dd7420df60f1; blob f1d0b5032602c72e3c49624408942e12db17fa3d. Scope PRO v1.1 Appendix A and §§35–38; Universal Protocol §§13,18,21; Architecture Bible G02 and Registry V1.6. Registry working keys are provisional structural denominator, not original historical inventory. Direct assignment row scan deduplicates repeated corrective rows and yields 1141 unique keys; all 103 unmatched keys are C12. Existing C12 Contract: and QA: rows each enumerate 109 unique keys, matched by exact key and title against dedicated C12 V1.1 consolidated contract export. Six C12 keys already counted in direct rows; 103 existing contracts excluded by historical canonical/provisional counting distinction. No new functions or contracts created. Revised structural planning evidence coverage 1244/1244, of which 1141 previously counted and 103 newly recognized existing provisional contracts. Do not equate this with approved historical identity coverage or semantic/test readiness. Preserve prior metrics as historical counting convention.
+
+| C12 group | Registry | Already counted | Existing provisional newly recognized |
+|---|---:|---:|---:|
+| C12.01 | 18 | 1 | 17 |
+| C12.02 | 16 | 1 | 15 |
+| C12.03 | 21 | 1 | 20 |
+| C12.04 | 21 | 1 | 20 |
+| C12.05 | 17 | 1 | 16 |
+| C12.06 | 16 | 1 | 15 |
+
+| Existing working key | Exact contract title | Registry export index | Counting disposition | Existing ledger evidence anchors |
+|---|---|---:|---|---|
+| T-C12.01.001 | Static composition production preview | 937 | Existing provisional contract; newly counted only | Contract: T-C12.01.001; QA: T-C12.01.001 |
+| T-C12.01.002 | Multi-page final output inspection | 938 | Existing provisional contract; newly counted only | Contract: T-C12.01.002; QA: T-C12.01.002 |
+| T-C12.01.003 | Motion production playback | 939 | Existing provisional contract; newly counted only | Contract: T-C12.01.003; QA: T-C12.01.003 |
+| T-C12.01.004 | Video and audio production preview | 940 | Existing provisional contract; newly counted only | Contract: T-C12.01.004; QA: T-C12.01.004 |
+| T-C12.01.005 | Full-screen production preview | 941 | Existing provisional contract; newly counted only | Contract: T-C12.01.005; QA: T-C12.01.005 |
+| T-C12.01.006 | Platform-specific preview | 942 | Existing provisional contract; newly counted only | Contract: T-C12.01.006; QA: T-C12.01.006 |
+| T-C12.01.007 | Safe-area inspection | 943 | Existing provisional contract; newly counted only | Contract: T-C12.01.007; QA: T-C12.01.007 |
+| T-C12.01.008 | Resolution and scaling inspection | 944 | Existing provisional contract; newly counted only | Contract: T-C12.01.008; QA: T-C12.01.008 |
+| T-C12.01.009 | Transparency inspection | 945 | Existing provisional contract; newly counted only | Contract: T-C12.01.009; QA: T-C12.01.009 |
+| T-C12.01.010 | Typography rendering inspection | 946 | Existing provisional contract; newly counted only | Contract: T-C12.01.010; QA: T-C12.01.010 |
+| T-C12.01.011 | Audio synchronization inspection | 947 | Existing provisional contract; newly counted only | Contract: T-C12.01.011; QA: T-C12.01.011 |
+| T-C12.01.012 | Preview quality controls | 948 | Existing provisional contract; newly counted only | Contract: T-C12.01.012; QA: T-C12.01.012 |
+| T-C12.01.013 | Preview-to-export comparison | 949 | Existing provisional contract; newly counted only | Contract: T-C12.01.013; QA: T-C12.01.013 |
+| T-C12.01.014 | Output defect inspection | 950 | Existing provisional contract; newly counted only | Contract: T-C12.01.014; QA: T-C12.01.014 |
+| F-C12.01.018 | Compare production preview against approved composition | 951 | Already counted (protected) | Contract: F-C12.01.018; QA: F-C12.01.018 |
+| GAP-C12.01.01 | Bind preview to exact source version and settings | 952 | Existing provisional contract; newly counted only | Contract: GAP-C12.01.01; QA: GAP-C12.01.01 |
+| GAP-C12.01.02 | Detect stale previews after material changes | 953 | Existing provisional contract; newly counted only | Contract: GAP-C12.01.02; QA: GAP-C12.01.02 |
+| GAP-C12.01.04 | Preserve inspection findings for review | 954 | Existing provisional contract; newly counted only | Contract: GAP-C12.01.04; QA: GAP-C12.01.04 |
+| T-C12.02.001 | Creative review checklist aggregation | 955 | Existing provisional contract; newly counted only | Contract: T-C12.02.001; QA: T-C12.02.001 |
+| T-C12.02.002 | Technical review checklist | 956 | Existing provisional contract; newly counted only | Contract: T-C12.02.002; QA: T-C12.02.002 |
+| T-C12.02.003 | Brand compliance review aggregation | 957 | Existing provisional contract; newly counted only | Contract: T-C12.02.003; QA: T-C12.02.003 |
+| T-C12.02.004 | Accessibility review coordination | 958 | Existing provisional contract; newly counted only | Contract: T-C12.02.004; QA: T-C12.02.004 |
+| T-C12.02.005 | Rights and licensing review coordination | 959 | Existing provisional contract; newly counted only | Contract: T-C12.02.005; QA: T-C12.02.005 |
+| T-C12.02.006 | Final creative approval | 960 | Existing provisional contract; newly counted only | Contract: T-C12.02.006; QA: T-C12.02.006 |
+| T-C12.02.008 | Output-specific approval | 961 | Existing provisional contract; newly counted only | Contract: T-C12.02.008; QA: T-C12.02.008 |
+| T-C12.02.009 | Approval version binding | 962 | Existing provisional contract; newly counted only | Contract: T-C12.02.009; QA: T-C12.02.009 |
+| T-C12.02.011 | Production review annotations | 963 | Existing provisional contract; newly counted only | Contract: T-C12.02.011; QA: T-C12.02.011 |
+| T-C12.02.012 | Production revision requests | 964 | Existing provisional contract; newly counted only | Contract: T-C12.02.012; QA: T-C12.02.012 |
+| T-C12.02.013 | Production approval history | 965 | Existing provisional contract; newly counted only | Contract: T-C12.02.013; QA: T-C12.02.013 |
+| T-C12.02.014 | Production readiness validation | 966 | Existing provisional contract; newly counted only | Contract: T-C12.02.014; QA: T-C12.02.014 |
+| F-C12.02.014 | Invalidate affected approval scope after material changes | 967 | Already counted (protected) | Contract: F-C12.02.014; QA: F-C12.02.014 |
+| GAP-C12.02.01 | Determine applicable mandatory review conditions | 968 | Existing provisional contract; newly counted only | Contract: GAP-C12.02.01; QA: GAP-C12.02.01 |
+| GAP-C12.02.04 | Support authorized withdrawal of existing approval | 969 | Existing provisional contract; newly counted only | Contract: GAP-C12.02.04; QA: GAP-C12.02.04 |
+| GAP-C12.02.05 | Prevent stale or concurrent approval decisions | 970 | Existing provisional contract; newly counted only | Contract: GAP-C12.02.05; QA: GAP-C12.02.05 |
+| T-C12.03.001 | Static image rendering | 971 | Existing provisional contract; newly counted only | Contract: T-C12.03.001; QA: T-C12.03.001 |
+| T-C12.03.002 | Vector output rendering | 972 | Existing provisional contract; newly counted only | Contract: T-C12.03.002; QA: T-C12.03.002 |
+| T-C12.03.003 | Multi-page document rendering | 973 | Existing provisional contract; newly counted only | Contract: T-C12.03.003; QA: T-C12.03.003 |
+| T-C12.03.004 | Animated composition rendering | 974 | Existing provisional contract; newly counted only | Contract: T-C12.03.004; QA: T-C12.03.004 |
+| T-C12.03.005 | Video rendering | 975 | Existing provisional contract; newly counted only | Contract: T-C12.03.005; QA: T-C12.03.005 |
+| T-C12.03.006 | Audio mix rendering | 976 | Existing provisional contract; newly counted only | Contract: T-C12.03.006; QA: T-C12.03.006 |
+| T-C12.03.007 | Layer compositing for output | 977 | Existing provisional contract; newly counted only | Contract: T-C12.03.007; QA: T-C12.03.007 |
+| T-C12.03.008 | Font rendering consistency | 978 | Existing provisional contract; newly counted only | Contract: T-C12.03.008; QA: T-C12.03.008 |
+| T-C12.03.009 | Render job queue | 979 | Existing provisional contract; newly counted only | Contract: T-C12.03.009; QA: T-C12.03.009 |
+| T-C12.03.010 | Render progress monitoring | 980 | Existing provisional contract; newly counted only | Contract: T-C12.03.010; QA: T-C12.03.010 |
+| T-C12.03.011 | Render cancellation | 981 | Existing provisional contract; newly counted only | Contract: T-C12.03.011; QA: T-C12.03.011 |
+| T-C12.03.012 | Failed render retry | 982 | Existing provisional contract; newly counted only | Contract: T-C12.03.012; QA: T-C12.03.012 |
+| T-C12.03.013 | Interrupted render recovery | 983 | Existing provisional contract; newly counted only | Contract: T-C12.03.013; QA: T-C12.03.013 |
+| T-C12.03.014 | Batch rendering | 984 | Existing provisional contract; newly counted only | Contract: T-C12.03.014; QA: T-C12.03.014 |
+| T-C12.03.015 | Render resource estimation | 985 | Existing provisional contract; newly counted only | Contract: T-C12.03.015; QA: T-C12.03.015 |
+| F-C12.03.022 | Verify rendered output against approved source and configuration | 986 | Already counted (protected) | Contract: F-C12.03.022; QA: F-C12.03.022 |
+| GAP-C12.03.01 | Immutable production input manifest | 987 | Existing provisional contract; newly counted only | Contract: GAP-C12.03.01; QA: GAP-C12.03.01 |
+| GAP-C12.03.02 | Rendering prerequisites | 988 | Existing provisional contract; newly counted only | Contract: GAP-C12.03.02; QA: GAP-C12.03.02 |
+| GAP-C12.03.03 | Duplicate-execution prevention | 989 | Existing provisional contract; newly counted only | Contract: GAP-C12.03.03; QA: GAP-C12.03.03 |
+| GAP-C12.03.05 | Incomplete or temporary artifact reconciliation | 990 | Existing provisional contract; newly counted only | Contract: GAP-C12.03.05; QA: GAP-C12.03.05 |
+| GAP-C12.03.07 | Diagnostics and verification evidence | 991 | Existing provisional contract; newly counted only | Contract: GAP-C12.03.07; QA: GAP-C12.03.07 |
+| T-C12.04.001 | Output format selection | 992 | Existing provisional contract; newly counted only | Contract: T-C12.04.001; QA: T-C12.04.001 |
+| T-C12.04.002 | Resolution configuration | 993 | Existing provisional contract; newly counted only | Contract: T-C12.04.002; QA: T-C12.04.002 |
+| T-C12.04.003 | Aspect ratio configuration | 994 | Existing provisional contract; newly counted only | Contract: T-C12.04.003; QA: T-C12.04.003 |
+| T-C12.04.004 | Frame rate configuration | 995 | Existing provisional contract; newly counted only | Contract: T-C12.04.004; QA: T-C12.04.004 |
+| T-C12.04.005 | Video codec configuration | 996 | Existing provisional contract; newly counted only | Contract: T-C12.04.005; QA: T-C12.04.005 |
+| T-C12.04.006 | Audio codec configuration | 997 | Existing provisional contract; newly counted only | Contract: T-C12.04.006; QA: T-C12.04.006 |
+| T-C12.04.007 | Bitrate configuration | 998 | Existing provisional contract; newly counted only | Contract: T-C12.04.007; QA: T-C12.04.007 |
+| T-C12.04.008 | Compression configuration | 999 | Existing provisional contract; newly counted only | Contract: T-C12.04.008; QA: T-C12.04.008 |
+| T-C12.04.009 | Transparency configuration | 1000 | Existing provisional contract; newly counted only | Contract: T-C12.04.009; QA: T-C12.04.009 |
+| T-C12.04.010 | Color profile configuration | 1001 | Existing provisional contract; newly counted only | Contract: T-C12.04.010; QA: T-C12.04.010 |
+| T-C12.04.011 | Page and scene range selection | 1002 | Existing provisional contract; newly counted only | Contract: T-C12.04.011; QA: T-C12.04.011 |
+| T-C12.04.012 | File naming configuration | 1003 | Existing provisional contract; newly counted only | Contract: T-C12.04.012; QA: T-C12.04.012 |
+| T-C12.04.013 | Export presets | 1004 | Existing provisional contract; newly counted only | Contract: T-C12.04.013; QA: T-C12.04.013 |
+| T-C12.04.014 | Batch export configuration | 1005 | Existing provisional contract; newly counted only | Contract: T-C12.04.014; QA: T-C12.04.014 |
+| T-C12.04.015 | Editable project packaging | 1006 | Existing provisional contract; newly counted only | Contract: T-C12.04.015; QA: T-C12.04.015 |
+| T-C12.04.016 | Export size estimation | 1007 | Existing provisional contract; newly counted only | Contract: T-C12.04.016; QA: T-C12.04.016 |
+| F-C12.04.017 | Configure metadata inclusion and removal | 1008 | Already counted (protected) | Contract: F-C12.04.017; QA: F-C12.04.017 |
+| GAP-C12.04.01 | Compatibility validation | 1009 | Existing provisional contract; newly counted only | Contract: GAP-C12.04.01; QA: GAP-C12.04.01 |
+| GAP-C12.04.02 | Compatible-setting recommendations | 1010 | Existing provisional contract; newly counted only | Contract: GAP-C12.04.02; QA: GAP-C12.04.02 |
+| GAP-C12.04.04 | Version binding | 1011 | Existing provisional contract; newly counted only | Contract: GAP-C12.04.04; QA: GAP-C12.04.04 |
+| GAP-C12.04.06 | Configuration-difference inspection | 1012 | Existing provisional contract; newly counted only | Contract: GAP-C12.04.06; QA: GAP-C12.04.06 |
+| T-C12.05.001 | Destination platform selection | 1013 | Existing provisional contract; newly counted only | Contract: T-C12.05.001; QA: T-C12.05.001 |
+| T-C12.05.002 | Platform specification profiles | 1014 | Existing provisional contract; newly counted only | Contract: T-C12.05.002; QA: T-C12.05.002 |
+| T-C12.05.003 | Platform compatibility validation | 1015 | Existing provisional contract; newly counted only | Contract: T-C12.05.003; QA: T-C12.05.003 |
+| T-C12.05.007 | Destination-specific export variants | 1016 | Existing provisional contract; newly counted only | Contract: T-C12.05.007; QA: T-C12.05.007 |
+| T-C12.05.008 | Multi-platform delivery packages | 1017 | Existing provisional contract; newly counted only | Contract: T-C12.05.008; QA: T-C12.05.008 |
+| T-C12.05.009 | Caption and subtitle packaging | 1018 | Existing provisional contract; newly counted only | Contract: T-C12.05.009; QA: T-C12.05.009 |
+| T-C12.05.010 | Thumbnail packaging | 1019 | Existing provisional contract; newly counted only | Contract: T-C12.05.010; QA: T-C12.05.010 |
+| T-C12.05.011 | Delivery metadata preparation | 1020 | Existing provisional contract; newly counted only | Contract: T-C12.05.011; QA: T-C12.05.011 |
+| T-C12.05.012 | Local file delivery | 1021 | Existing provisional contract; newly counted only | Contract: T-C12.05.012; QA: T-C12.05.012 |
+| T-C12.05.013 | Authorized cloud destination delivery | 1022 | Existing provisional contract; newly counted only | Contract: T-C12.05.013; QA: T-C12.05.013 |
+| T-C12.05.014 | Delivery history | 1023 | Existing provisional contract; newly counted only | Contract: T-C12.05.014; QA: T-C12.05.014 |
+| F-C12.05.017 | Verify delivery package completeness | 1024 | Already counted (protected) | Contract: F-C12.05.017; QA: F-C12.05.017 |
+| GAP-C12.05.01 | Generate identifiable delivery manifest | 1025 | Existing provisional contract; newly counted only | Contract: GAP-C12.05.01; QA: GAP-C12.05.01 |
+| GAP-C12.05.02 | Verify destination access before transfer | 1026 | Existing provisional contract; newly counted only | Contract: GAP-C12.05.02; QA: GAP-C12.05.02 |
+| GAP-C12.05.03 | Confirm delivery outcome using available evidence | 1027 | Existing provisional contract; newly counted only | Contract: GAP-C12.05.03; QA: GAP-C12.05.03 |
+| GAP-C12.05.04 | Recover failed and partial deliveries | 1028 | Existing provisional contract; newly counted only | Contract: GAP-C12.05.04; QA: GAP-C12.05.04 |
+| GAP-C12.05.05 | Prevent unintended duplicate transfers or overwrites | 1029 | Existing provisional contract; newly counted only | Contract: GAP-C12.05.05; QA: GAP-C12.05.05 |
+| T-C12.06.001 | Publishing destination authorization | 1030 | Existing provisional contract; newly counted only | Contract: T-C12.06.001; QA: T-C12.06.001 |
+| T-C12.06.002 | Connected account permission validation | 1031 | Existing provisional contract; newly counted only | Contract: T-C12.06.002; QA: T-C12.06.002 |
+| T-C12.06.003 | Publishing preview | 1032 | Existing provisional contract; newly counted only | Contract: T-C12.06.003; QA: T-C12.06.003 |
+| T-C12.06.004 | Explicit publishing confirmation | 1033 | Existing provisional contract; newly counted only | Contract: T-C12.06.004; QA: T-C12.06.004 |
+| T-C12.06.005 | Caption and metadata confirmation | 1034 | Existing provisional contract; newly counted only | Contract: T-C12.06.005; QA: T-C12.06.005 |
+| T-C12.06.006 | Scheduled publishing configuration | 1035 | Existing provisional contract; newly counted only | Contract: T-C12.06.006; QA: T-C12.06.006 |
+| T-C12.06.007 | Publishing job monitoring | 1036 | Existing provisional contract; newly counted only | Contract: T-C12.06.007; QA: T-C12.06.007 |
+| T-C12.06.008 | Publishing cancellation where supported | 1037 | Existing provisional contract; newly counted only | Contract: T-C12.06.008; QA: T-C12.06.008 |
+| T-C12.06.009 | Publishing failure handling | 1038 | Existing provisional contract; newly counted only | Contract: T-C12.06.009; QA: T-C12.06.009 |
+| T-C12.06.010 | Publishing result verification | 1039 | Existing provisional contract; newly counted only | Contract: T-C12.06.010; QA: T-C12.06.010 |
+| T-C12.06.011 | Published content reference tracking | 1040 | Existing provisional contract; newly counted only | Contract: T-C12.06.011; QA: T-C12.06.011 |
+| T-C12.06.012 | Publishing audit history | 1041 | Existing provisional contract; newly counted only | Contract: T-C12.06.012; QA: T-C12.06.012 |
+| F-C12.06.012 | Bind authorization to exact output and publishing parameters | 1042 | Already counted (protected) | Contract: F-C12.06.012; QA: F-C12.06.012 |
+| GAP-C12.06.01 | Execute explicitly authorized publication | 1043 | Existing provisional contract; newly counted only | Contract: GAP-C12.06.01; QA: GAP-C12.06.01 |
+| GAP-C12.06.02 | Prevent duplicate external publication | 1044 | Existing provisional contract; newly counted only | Contract: GAP-C12.06.02; QA: GAP-C12.06.02 |
+| GAP-C12.06.03 | Reconcile uncertain external publication outcomes | 1045 | Existing provisional contract; newly counted only | Contract: GAP-C12.06.03; QA: GAP-C12.06.03 |
+
+Historical distinctions: 937 C01–11 frozen historical candidates; 90 CF01 source candidates; six protected C12 assignments; 108 provisional CF02–10; 103 additional C12 provisional contracts. C12 original 126 inventory not recovered; alternative 86 inventory is not additive; 109 working keys are consolidated provisional inventory, not proof that exactly 17 historical requirements are missing. 38 historical C12 acceptance records and 218 drafts = 256; Architecture Bible 257 discrepancy remains open. G02 owner-approved resolution before affected implementation, not automatic Stage 01 closure blocker. H03/MR-040 original CF02–10 inventory unresolved. No new IDs, merges, canonical promotions, acceptance or runtime qualification.
+
+Critical review 1 — counting and provenance: direct rows alone exclude prefixed contracts; deduplicate by exact registry key, not title or row occurrence; six protected C12 keys overlap contract/QA sets and count once. 195 earlier corrective rows do not add slots. Verify 1244 unique registry keys, 1141 direct unique keys, 109 unique contract and QA keys, 103 exact unmatched keys all C12; each matched exact dedicated workbook key/title. Distinguish historical authority from structural coverage and preserve denominator provenance.
+
+Critical review 2 — release and failure: 100% working-key evidence presence is not complete planning Bible, approved acceptance, source semantic completeness, test-ready or production status. Existing C12 corrective QA is planning only; no new source inspection or runtime tests in this reconciliation. Alternative 86 and original 126 are not additional slots; no forced arithmetic remap. Preserve G02 and historical acceptance discrepancy, H03/MR-040, all CF safeguards and Master Control V2, 8 PASS/10 PARTIAL, POC-058 PARTIAL. Stage 01 not declared complete; production HOLD. Two self-reviews, independent backup restoration not tested. Master Planning Bible Appendix A consulted; standalone full original not positively identified in Drive search; 12 domains/130 deliverables/eight volumes preserved; separate deliverable-level reconciliation required.
